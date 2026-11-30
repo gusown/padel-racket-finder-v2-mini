@@ -259,13 +259,13 @@ let LANG = storedLang === "de" || storedLang === "en"
 
 const UI = {
   de: {
-    "hero.badge": "PADEL RACKET FINDER",
+    "hero.badge": "Padel Racket Finder",
     "hero.title1": "Finde deinen",
-    "hero.title2": "perfekten Schläger.",
+    "hero.title2": "perfekten Schläger",
     "hero.desc": "Ein kurzer Racket-Fit-Test analysiert deinen Spielstil, deine Technik, deine Wünsche und dein Budget.",
     "hero.cta": "Test starten",
     "hero.meta": "Quick oder Pro · unabhängig · persönliches Matching",
-    "mode.badge": "WÄHLE DEINEN TEST",
+    "mode.badge": "Wähle deinen Test",
     "mode.title": "Quick oder Pro?",
     "mode.desc": "Beide Tests matchen dich gegen dieselbe kuratierte Schläger-Auswahl — der Pro-Test stellt nur mehr und tiefere Fragen für eine präzisere Empfehlung.",
     "mode.quickTitle": "Quick Test",
@@ -279,13 +279,13 @@ const UI = {
     "mode.back": "← Zurück",
     "q.back": "← Zurück",
     "q.next": "Weiter →",
-    "q.multiTag": " · MEHRFACHAUSWAHL",
-    "q.frage": "FRAGE",
+    "q.multiTag": " · Mehrfachauswahl",
+    "q.frage": "Frage",
     "q.skip": "Überspringen",
-    "results.badge": "DEIN PADEL RACKET FIT",
-    "results.quickLabel": "QUICK-ANALYSE",
-    "results.proLabel": "PRO-ANALYSE",
-    "results.title": "Dein Match.",
+    "results.badge": "Dein Padel Racket Fit",
+    "results.quickLabel": "Quick-Analyse",
+    "results.proLabel": "Pro-Analyse",
+    "results.title": "Dein Match",
     "results.desc": n => `Auf Basis deiner Antworten haben wir dein Profil gegen ${n} Modelle im Finder bewertet.`,
     "results.control": "Kontrolle",
     "results.power": "Power",
@@ -307,7 +307,7 @@ const UI = {
     "stat.maneuver": "Handling",
     "stat.effect": "Effet",
     "stat.weight": "Gewicht",
-    "card.rank": n => `#${n} BEST MATCH`,
+    "card.rank": n => n === 1 ? "Top-Match" : `Platz ${n}`,
     "card.priceLabel": "Preis",
     "card.priceText": price => `Shop-Preis <b>${price} €</b> (Stand: September 2026). Preise können sich ändern — bitte vor dem Kauf im Shop prüfen.`,
     "card.overBudget": " <b>Liegt über deinem Budget</b> — im Finder gibt es nicht genug passende Modelle in deiner Preisklasse.",
@@ -339,7 +339,7 @@ const UI = {
     "alt.cheaper": diff => `rund ${diff} € günstiger`,
     "alt.pricier": diff => `rund ${diff} € teurer`,
     "alt.shape": (a, b) => `Kopfform ${a} statt ${b}`,
-    "player.badge": "SPIELERPROFIL IM DETAIL",
+    "player.badge": "Spielerprofil im Detail",
     "player.typeTitle": name => `Dein Spielertyp: ${name}`,
     "player.stageLabel": "Entwicklungsstand",
     "player.nextStep": "Nächster Schritt:",
@@ -376,8 +376,8 @@ const UI = {
     "share.desc": "Der Link öffnet dein Ergebnis exakt so, wie du es siehst — inklusive aller drei Schläger.",
     "share.button": "Teilen",
     "share.copyLink": "Link kopieren",
-    "share.copiedLink": "Link kopiert!",
-    "share.copiedText": "Ergebnis kopiert — einfach einfügen!",
+    "share.copiedLink": "Link kopiert",
+    "share.copiedText": "Ergebnis kopiert, zum Einfügen bereit",
     "share.textIntro": n => `🎾 Mein Padel Racket Fit (${n}/100 Top-Match):`,
     "share.textLine": (rank, name, score) => `#${rank} ${name} — ${score}/100`,
     "share.textOutro": "Mach den Test selbst:",
@@ -393,13 +393,13 @@ const UI = {
     "history.clear": "Verlauf löschen",
     "history.entry": (date, mode, name, score) => `${date} · ${mode} · ${name} (${score}/100)`,
 
-    "partner.badge": "DOPPEL-CHECK",
+    "partner.badge": "Doppel-Check",
     "partner.title": "Wie passt ihr als Team zusammen?",
     "partner.desc": n => `Padel wird zu zweit gespielt. Lass deinen Partner / deine Partnerin einen kurzen ${n}-Fragen-Check machen — wir zeigen euch, wie sich eure Profile ergänzen und wer eher Netz oder hinten spielen sollte.`,
     "partner.start": "Partner-Check starten →",
     "partner.inviteLink": "Einladungslink für Partner kopieren",
-    "invite.badge": "DOPPEL-CHECK EINLADUNG",
-    "invite.title": "Du wurdest eingeladen.",
+    "invite.badge": "Einladung zum Doppel-Check",
+    "invite.title": "Du wurdest eingeladen",
     "invite.desc": "Ein:e Freund:in hat dir seinen/ihren Padel-Profil-Check geschickt. Mach den kurzen Check und seht, wie gut ihr als Doppel zusammenpasst.",
     "invite.start": "Check starten",
     "partner.stepLabel": "Partner-Frage",
@@ -415,7 +415,7 @@ const UI = {
     "compat.powerControl": "Gute Ergänzung: Eine:r bringt mehr Power, der/die andere mehr Kontrolle — nutzt das gezielt beim Punktabschluss.",
 
     "browse.link": "Schläger vergleichen",
-    "browse.badge": "SCHLÄGER-DATENBANK",
+    "browse.badge": "Schläger-Datenbank",
     "browse.title": n => `Alle ${n} Schläger`,
     "browse.desc": "Filtere, sortiere und vergleiche bis zu 3 Schläger direkt nebeneinander — ganz ohne Quiz.",
     "browse.searchPlaceholder": "Modell oder Marke suchen…",
@@ -457,7 +457,7 @@ const UI = {
     "refine.reset": "Zurücksetzen",
     "confidence.clear": gap => `Klarer Favorit — ${gap} Punkte Vorsprung auf Platz 2.`,
     "confidence.close": "Kopf-an-Kopf-Rennen — Platz 1 und 2 passen fast gleich gut. Entscheide nach Preis, Optik oder Verfügbarkeit.",
-    "current.badge": "UPGRADE-CHECK",
+    "current.badge": "Upgrade-Check",
     "current.title": "Welchen Schläger spielst du gerade?",
     "current.desc": "Wähle dein aktuelles Modell aus der Liste — wir zeigen dir, was sich mit deinem Top-Match konkret verbessern würde.",
     "current.placeholder": "Aktuellen Schläger eingeben…",
@@ -490,7 +490,7 @@ const UI = {
     "radar.aria": "Netzdiagramm: Kontrolle, Power, Sweet Spot, Komfort, Netzspiel, Defensive",
     "refine.aria": label => `Gewichtung ${label}`,
     "q.rangeAria": "Wichtigkeit von 1 bis 10",
-    "acc.badge": "PASST DAZU",
+    "acc.badge": "Passt dazu",
     "acc.title": "Zubehör, das zu deinem Profil passt",
     "acc.desc": "Ausgewählt anhand deiner Antworten — pro Kategorie das passendste Produkt.",
     "acc.why": "Passt, weil",
@@ -512,13 +512,13 @@ const UI = {
     "need.court_grip_footwear": "du auf dem Platz sicheren Halt brauchst"
   },
   en: {
-    "hero.badge": "PADEL RACKET FINDER",
+    "hero.badge": "Padel Racket Finder",
     "hero.title1": "Find your",
-    "hero.title2": "perfect racket.",
+    "hero.title2": "perfect racket",
     "hero.desc": "A short racket-fit test analyzes your playing style, technique, preferences and budget.",
     "hero.cta": "Start test",
     "hero.meta": "Quick or Pro · independent · personal matching",
-    "mode.badge": "CHOOSE YOUR TEST",
+    "mode.badge": "Choose your test",
     "mode.title": "Quick or Pro?",
     "mode.desc": "Both tests match you against the same curated racket selection — the Pro test just asks more, deeper questions for a more precise recommendation.",
     "mode.quickTitle": "Quick Test",
@@ -533,12 +533,12 @@ const UI = {
     "q.back": "← Back",
     "q.next": "Next →",
     "q.multiTag": " · MULTIPLE CHOICE",
-    "q.frage": "QUESTION",
+    "q.frage": "Question",
     "q.skip": "Skip",
-    "results.badge": "YOUR PADEL RACKET FIT",
-    "results.quickLabel": "QUICK ANALYSIS",
-    "results.proLabel": "PRO ANALYSIS",
-    "results.title": "Your Match.",
+    "results.badge": "Your Padel Racket Fit",
+    "results.quickLabel": "Quick analysis",
+    "results.proLabel": "Pro analysis",
+    "results.title": "Your match",
     "results.desc": n => `Based on your answers, we scored your profile against ${n} models in the finder.`,
     "results.control": "Control",
     "results.power": "Power",
@@ -560,7 +560,7 @@ const UI = {
     "stat.maneuver": "Handling",
     "stat.effect": "Spin",
     "stat.weight": "Weight",
-    "card.rank": n => `#${n} BEST MATCH`,
+    "card.rank": n => n === 1 ? "Top match" : `Rank ${n}`,
     "card.priceLabel": "Price",
     "card.priceText": price => `Shop price <b>€${price}</b> (as of September 2026). Prices can change — please check the shop before buying.`,
     "card.overBudget": " <b>Above your budget</b> — the finder doesn't have enough matching models in your price range.",
@@ -592,7 +592,7 @@ const UI = {
     "alt.cheaper": diff => `about €${diff} cheaper`,
     "alt.pricier": diff => `about €${diff} pricier`,
     "alt.shape": (a, b) => `${a} shape instead of ${b}`,
-    "player.badge": "YOUR PLAYER PROFILE IN DETAIL",
+    "player.badge": "Your player profile in detail",
     "player.typeTitle": name => `Your player type: ${name}`,
     "player.stageLabel": "Progress stage",
     "player.nextStep": "Next step:",
@@ -629,8 +629,8 @@ const UI = {
     "share.desc": "The link opens your result exactly as you see it — including all three rackets.",
     "share.button": "Share",
     "share.copyLink": "Copy link",
-    "share.copiedLink": "Link copied!",
-    "share.copiedText": "Result copied — just paste it!",
+    "share.copiedLink": "Link copied",
+    "share.copiedText": "Result copied, ready to paste",
     "share.textIntro": n => `🎾 My Padel Racket Fit (${n}/100 top match):`,
     "share.textLine": (rank, name, score) => `#${rank} ${name} — ${score}/100`,
     "share.textOutro": "Take the test yourself:",
@@ -646,13 +646,13 @@ const UI = {
     "history.clear": "Clear history",
     "history.entry": (date, mode, name, score) => `${date} · ${mode} · ${name} (${score}/100)`,
 
-    "partner.badge": "DOUBLES CHECK",
+    "partner.badge": "Doubles check",
     "partner.title": "How well do you match as a team?",
     "partner.desc": n => `Padel is played in pairs. Have your partner take a short ${n}-question check — we'll show you how your profiles complement each other and who should play net or back.`,
     "partner.start": "Start partner check →",
     "partner.inviteLink": "Copy invite link for partner",
-    "invite.badge": "DOUBLES CHECK INVITE",
-    "invite.title": "You've been invited.",
+    "invite.badge": "Doubles check invite",
+    "invite.title": "You've been invited",
     "invite.desc": "A friend sent you their padel profile check. Take the short check and see how well you match up as a doubles pair.",
     "invite.start": "Start check",
     "partner.stepLabel": "Partner question",
@@ -668,7 +668,7 @@ const UI = {
     "compat.powerControl": "Good complement: one of you brings more power, the other more control — use that deliberately when finishing points.",
 
     "browse.link": "Compare rackets",
-    "browse.badge": "RACKET DATABASE",
+    "browse.badge": "Racket database",
     "browse.title": n => `All ${n} rackets`,
     "browse.desc": "Filter, sort and compare up to 3 rackets side by side — no quiz required.",
     "browse.searchPlaceholder": "Search model or brand…",
@@ -710,7 +710,7 @@ const UI = {
     "refine.reset": "Reset",
     "confidence.clear": gap => `Clear favorite — ${gap} points ahead of #2.`,
     "confidence.close": "Neck and neck — #1 and #2 fit almost equally well. Decide by price, looks or availability.",
-    "current.badge": "UPGRADE CHECK",
+    "current.badge": "Upgrade check",
     "current.title": "Which racket do you play right now?",
     "current.desc": "Pick your current model from the list — we'll show you exactly what would improve with your top match.",
     "current.placeholder": "Enter your current racket…",
@@ -743,7 +743,7 @@ const UI = {
     "radar.aria": "Radar chart: control, power, sweet spot, comfort, net play, defense",
     "refine.aria": label => `Weighting ${label}`,
     "q.rangeAria": "Importance from 1 to 10",
-    "acc.badge": "GOES WELL WITH",
+    "acc.badge": "Goes well with",
     "acc.title": "Accessories that fit your profile",
     "acc.desc": "Picked from your answers — the best-fitting product per category.",
     "acc.why": "Fits because",
@@ -928,6 +928,7 @@ function setLang(lang) {
   safeSet("padelFinderLang", lang);
   getElement("langToggle").textContent = lang === "de" ? "EN" : "DE";
   renderHeroStats(false);
+  renderHeroFeature();
   applyStaticTranslations();
   if (!getElement("quiz").classList.contains("hidden")) {
     const range = getElement("range");
@@ -2797,18 +2798,28 @@ function renderHeroStats(animate = true) {
   });
 }
 
-function renderHeroFloatImages() {
-  const container = getElement("heroFloatImages");
+// Hero visual: one real racket from the finder on a large court-white tile
+let heroFeatureRacket = null;
+function renderHeroFeature() {
+  const container = getElement("heroFeature");
   if (!container) return;
-  const withImages = RACKETS.filter(r => r.image);
-  const shuffled = [...withImages].sort(() => Math.random() - 0.5).slice(0, 3);
-  container.innerHTML = shuffled.map((r, i) =>
-    `<img class="hero-float hero-float-${i + 1}" src="${escapeAttr(thumbnailUrl(r.image, 200))}" alt="" onerror="this.remove()">`
-  ).join("");
+  if (!heroFeatureRacket) {
+    // the Oxdog photo has a dark studio background that doesn't sit on the light tile
+    const pool = RACKETS.filter(r => r.image && r.name !== "Oxdog Ultimate Court 2026");
+    heroFeatureRacket = pool[Math.floor(Math.random() * pool.length)];
+  }
+  const r = heroFeatureRacket;
+  if (!r) return;
+  container.innerHTML = `
+    <div class="hero-feature-tile">
+      <svg viewBox="0 0 200 250" preserveAspectRatio="none"><rect x="14" y="14" width="172" height="222" rx="2"/><line x1="14" y1="125" x2="186" y2="125"/><line x1="14" y1="58" x2="186" y2="58"/><line x1="14" y1="192" x2="186" y2="192"/><line x1="100" y1="58" x2="100" y2="192"/></svg>
+      <img src="${escapeAttr(thumbnailUrl(r.image, 720))}" alt="" onerror="this.remove()">
+    </div>
+    <figcaption><b>${r.name}</b><span>${t("shape." + r.form)} · ${formatNumber(r.weight)} g · ${formatEuro(r.price)}</span></figcaption>`;
 }
 
 renderHeroStats();
-renderHeroFloatImages();
+renderHeroFeature();
 applyStaticTranslations();
 getElement("langToggle").textContent = LANG === "de" ? "EN" : "DE";
 function restoreFromHash() {

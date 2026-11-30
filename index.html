@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Padel Racket Finder · Mini</title>
   <meta name="description" content="Finde den Padel-Schläger, der am besten zu deinem Spiel, Niveau und Budget passt — inkl. visueller Profil-Analyse.">
-  <meta name="theme-color" content="#0a0a09">
+  <meta name="theme-color" content="#161513">
 
   <!-- Link preview (WhatsApp, iMessage, Slack, Discord, Facebook, …) -->
   <meta property="og:type" content="website">
@@ -29,39 +29,32 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
   <meta name="apple-mobile-web-app-title" content="Padel Finder">
+  <link rel="preload" href="fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <button id="langToggle" class="lang-toggle" aria-label="Sprache wechseln" data-i18n-aria="lang.toggle">EN</button>
   <main class="app">
     <header class="hero">
-      <div class="hero-bg" aria-hidden="true">
-        <svg class="hero-court" viewBox="0 0 200 380" preserveAspectRatio="xMidYMid meet">
-          <rect x="10" y="10" width="180" height="360" rx="3"/>
-          <line class="net" x1="10" y1="190" x2="190" y2="190"/>
-          <line x1="10" y1="65" x2="190" y2="65"/>
-          <line x1="10" y1="315" x2="190" y2="315"/>
-          <line x1="100" y1="65" x2="100" y2="315"/>
-        </svg>
-        <div class="hero-ball"></div>
-        <div id="heroFloatImages" class="hero-float-images"></div>
-      </div>
-      <div class="badge anim-in" style="animation-delay:.05s"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="racket-icon" aria-hidden="true"><ellipse cx="12" cy="9" rx="7" ry="8" stroke="currentColor" stroke-width="1.6"/><line x1="12" y1="17" x2="12" y2="23" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="9" cy="7" r="0.9" fill="currentColor"/><circle cx="12" cy="6" r="0.9" fill="currentColor"/><circle cx="15" cy="7" r="0.9" fill="currentColor"/><circle cx="9" cy="11" r="0.9" fill="currentColor"/><circle cx="12" cy="12" r="0.9" fill="currentColor"/><circle cx="15" cy="11" r="0.9" fill="currentColor"/></svg><span data-i18n="hero.badge">PADEL RACKET FINDER</span></div>
-      <h1 class="anim-in" style="animation-delay:.12s"><span data-i18n="hero.title1">Finde deinen</span><br><span class="muted" data-i18n="hero.title2">perfekten Schläger.</span></h1>
-      <p class="anim-in" style="animation-delay:.19s" data-i18n="hero.desc">Ein kurzer Racket-Fit-Test analysiert deinen Spielstil, deine Technik, deine Wünsche und dein Budget.</p>
-      <div class="hero-actions anim-in" style="animation-delay:.26s">
+      <div class="hero-copy">
+      <div class="badge anim-in" style="animation-delay:.05s"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="racket-icon" aria-hidden="true"><ellipse cx="12" cy="9" rx="7" ry="8" stroke="currentColor" stroke-width="1.6"/><line x1="12" y1="17" x2="12" y2="23" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="9" cy="7" r="0.9" fill="currentColor"/><circle cx="12" cy="6" r="0.9" fill="currentColor"/><circle cx="15" cy="7" r="0.9" fill="currentColor"/><circle cx="9" cy="11" r="0.9" fill="currentColor"/><circle cx="12" cy="12" r="0.9" fill="currentColor"/><circle cx="15" cy="11" r="0.9" fill="currentColor"/></svg><span data-i18n="hero.badge">Padel Racket Finder</span></div>
+      <h1 class="anim-in" style="animation-delay:.1s"><span data-i18n="hero.title1">Finde deinen</span><br><span class="muted" data-i18n="hero.title2">perfekten Schläger</span></h1>
+      <p class="anim-in" style="animation-delay:.15s" data-i18n="hero.desc">Ein kurzer Racket-Fit-Test analysiert deinen Spielstil, deine Technik, deine Wünsche und dein Budget.</p>
+      <div class="hero-actions anim-in" style="animation-delay:.2s">
         <button id="startBtn" class="primary"><span data-i18n="hero.cta">Test starten</span> <span class="arrow" aria-hidden="true">→</span></button>
         <button class="secondary hero-compare-btn" onclick="openBrowse()">
           <svg width="17" height="17" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M8 3v18M16 3v18M4 8l4-5 4 5M20 16l-4 5-4-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
           <span data-i18n="browse.link">Schläger vergleichen</span>
         </button>
       </div>
-      <div class="meta anim-in" style="animation-delay:.32s" data-i18n="hero.meta">Quick oder Pro · unabhängig · persönliches Matching</div>
-      <div id="heroStats" class="hero-stats anim-in" style="animation-delay:.38s"></div>
+      <div class="meta anim-in" style="animation-delay:.25s" data-i18n="hero.meta">Quick oder Pro · unabhängig · persönliches Matching</div>
+      <div id="heroStats" class="hero-stats anim-in" style="animation-delay:.3s"></div>
+      </div>
+      <figure id="heroFeature" class="hero-feature anim-in" style="animation-delay:.2s" aria-hidden="true"></figure>
     </header>
 
     <section id="modeSelect" class="hidden mode-select">
-      <div class="badge" data-i18n="mode.badge">WÄHLE DEINEN TEST</div>
+      <div class="badge" data-i18n="mode.badge">Wähle deinen Test</div>
       <h1 data-i18n="mode.title">Quick oder Pro?</h1>
       <p data-i18n="mode.desc">Beide Tests matchen dich gegen dieselbe kuratierte Schläger-Auswahl — der Pro-Test stellt nur mehr und tiefere Fragen für eine präzisere Empfehlung.</p>
       <div class="mode-grid">
@@ -92,15 +85,15 @@
     <section id="results" class="hidden"></section>
 
     <section id="partnerInvite" class="hidden partner-invite-section">
-      <div class="badge" data-i18n="invite.badge">DOPPEL-CHECK EINLADUNG</div>
-      <h1 data-i18n="invite.title">Du wurdest eingeladen.</h1>
+      <div class="badge" data-i18n="invite.badge">Einladung zum Doppel-Check</div>
+      <h1 data-i18n="invite.title">Du wurdest eingeladen</h1>
       <p data-i18n="invite.desc">Ein:e Freund:in hat dir seinen/ihren Padel-Profil-Check geschickt. Mach den kurzen Check und seht, wie gut ihr als Doppel zusammenpasst.</p>
       <div id="inviteContent"><button class="primary" onclick="startInvitedPartnerQuiz()"><span data-i18n="invite.start">Check starten</span> <span class="arrow" aria-hidden="true">→</span></button></div>
     </section>
 
     <section id="browseSection" class="hidden browse-section">
       <button class="secondary browse-back" onclick="closeBrowse()" data-i18n="browse.back">← Zurück zur Startseite</button>
-      <div class="badge" data-i18n="browse.badge">SCHLÄGER-DATENBANK</div>
+      <div class="badge" data-i18n="browse.badge">Schläger-Datenbank</div>
       <h1 data-i18n="browse.title">Alle Schläger</h1>
       <p data-i18n="browse.desc">Filtere, sortiere und vergleiche bis zu 3 Schläger direkt nebeneinander — ganz ohne Quiz.</p>
       <div class="browse-controls">

@@ -69,7 +69,10 @@ browse.js     — Browse- & Vergleichs-Modus (baut auf app.js auf)
 sw.js         — Service Worker fürs Offline-Caching
 manifest.json — PWA-Manifest
 icons/        — App-Icons und Link-Vorschaubild (generiert)
+fonts/        — Instrument Sans + Geist Mono, selbst gehostet (SIL OFL 1.1)
 ```
+
+Die Schriften liegen direkt im Repo, damit beim Öffnen der Seite keine Daten (z. B. IP-Adressen) an Google Fonts gehen.
 
 Die App ist selbstständig — alles läuft im Browser, keine externe API oder Backend nötig. Geteilte Ergebnisse werden als Link kodiert (keine Server-Speicherung), Verlauf und Spracheinstellung liegen im `localStorage` des jeweiligen Geräts.
 

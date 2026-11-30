@@ -1187,7 +1187,9 @@ select {
     height: 140px;
   }
 
+  /* scrolls away with the page instead of covering cards and text */
   .lang-toggle {
+    position: absolute;
     top: 12px;
     right: 12px;
     padding: 8px 12px;

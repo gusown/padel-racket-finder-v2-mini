@@ -300,13 +300,40 @@ const PADELREFERENCE_DATA = [
   { name: "Wilson Blade LS V4 2026", brand: "Wilson", url: "https://www.padelreference.com/en/padel-rackets/p/wilson-blade-ls-v4-2026-green", image: "https://www.padelreference.com/storage/25469/Raquette-de-padel-wilson-blade-ls-vert-2026-Face.png.webp", price: 119.9, shape: "Teardrop", weight: 360, balance: "Balanced", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 7, control: 8, comfort: 8, maneuverability: 8, effect: 8, tolerance: 9 } },
   { name: "Wilson Defy LS V1 SE 2026", brand: "Wilson", url: "https://www.padelreference.com/en/padel-rackets/p/wilson-defy-ls-v1-special-edition-20261", image: "https://www.padelreference.com/storage/25159/wilson-defy-ls-v1-se-2026.webp", price: 179.9, shape: "Diamond", weight: 355, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 9, control: 7, comfort: 7, maneuverability: 7, effect: 9, tolerance: 8 } },
   { name: "Wilson Defy Pro V1 SE 2026", brand: "Wilson", url: "https://www.padelreference.com/en/padel-rackets/p/wilson-defy-pro-v1-se-2026", image: "https://www.padelreference.com/storage/25156/wilson-defy-pro-v1-se-2026.webp", price: 239.9, shape: "Diamond", weight: 368, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 10, control: 8, comfort: 8, maneuverability: 9, effect: 9, tolerance: 8 } },
-  { name: "Wilson Defy V1 SE 2026", brand: "Wilson", url: "https://www.padelreference.com/en/padel-rackets/p/wilson-defy-v1-se-2026", image: "https://www.padelreference.com/storage/25153/wilson-defy-v1-se-2026.webp", price: 199.9, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 9, control: 8, comfort: 7, maneuverability: 8, effect: 9, tolerance: 7 } }
+  { name: "Wilson Defy V1 SE 2026", brand: "Wilson", url: "https://www.padelreference.com/en/padel-rackets/p/wilson-defy-v1-se-2026", image: "https://www.padelreference.com/storage/25153/wilson-defy-v1-se-2026.webp", price: 199.9, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 9, control: 8, comfort: 7, maneuverability: 8, effect: 9, tolerance: 7 } },
+  // Added December 2026: light rackets (330 to 355 g) for tired arms and joint trouble
+  { name: "Babolat Dyna Spirit", brand: "Babolat", url: "https://www.padelreference.com/en/padel-rackets/p/babolat-dyna-spirit", image: "https://www.padelreference.com/storage/5442/raquette-babolat-dyna-spirit.webp", price: 132.9, shape: "Teardrop", weight: 330, balance: "Balanced", feel: "Stiff / Power", level: "Intermediate", ratings: { power: 6, control: 7, comfort: 8, maneuverability: 8, effect: 6, tolerance: 8 } },
+  { name: "HEAD Gravity Team Light 2024", brand: "HEAD", url: "https://www.padelreference.com/en/padel-rackets/p/head-gravity-team-light-2024", image: "https://www.padelreference.com/storage/10571/BVoChRzb99kKe05CN0Ryqay1QVrJrq-metaMjI0MDY0X0dyYXZpdHkgVGVhbSBMaWdodCAyMDI0XzJfMS5wbmc%3D-.webp", price: 99.9, shape: "Round", weight: 340, balance: "Handle Heavy", feel: "Flexible / Comfort", level: "Intermediate", ratings: { power: 5, control: 8, comfort: 9, maneuverability: 10, effect: 5, tolerance: 7 } },
+  { name: "HEAD Speed One 2025", brand: "HEAD", url: "https://www.padelreference.com/en/head-padel-rackets/p/head-speed-one-2025", image: "https://www.padelreference.com/storage/11901/kgytxO3s5zCXoPqbJi14ZSzTHyjr6R-metaMjIxMDU1X1NwZWVkIE9uZSAyMDI1XzJfMS5wbmc%3D-.webp", price: 152.9, shape: "Teardrop", weight: 345, balance: "Balanced", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 9, control: 7, comfort: 7, maneuverability: 8, effect: 7, tolerance: 8 } },
+  { name: "Adidas Drive Light 3.4 2025", brand: "Adidas", url: "https://www.padelreference.com/en/adidas-padel-rackets/p/adidas-drive-light-34-2025", image: "https://www.padelreference.com/storage/12968/Rqg71kzPRNMKrQOjAvRIOFXe2A9qB9-metaYWRpZGFzLWRyaXZlLWJsYWNrLTM0LTIwMjUuanBn-.webp", price: 69.9, shape: "Round", weight: 345, balance: "Handle Heavy", feel: "Flexible / Comfort", level: "Beginner", ratings: { power: 5, control: 5, comfort: 7, maneuverability: 9, effect: 5, tolerance: 8 } },
+  { name: "Cork Classic II", brand: "Cork", url: "https://www.padelreference.com/en/padel-rackets/p/cork-classic-2", image: "https://www.padelreference.com/storage/20363/ah3ADwQIqZYqVta9ea81ubQ4rfg3gj-metaMS5wbmc%3D-.webp", price: 329.9, shape: "Round", weight: 345, balance: "Balanced", feel: "Flexible / Comfort", level: "Intermediate", ratings: { power: 6, control: 9, comfort: 10, maneuverability: 10, effect: 6, tolerance: 10 } },
+  { name: "Oxdog Pure Woman Air", brand: "Oxdog", url: "https://www.padelreference.com/en/padel-rackets/p/pure-woman-air", image: "https://www.padelreference.com/storage/25331/fiche-produit-%2811%29.webp", price: 279.9, shape: "Teardrop", weight: 340, balance: "Balanced", feel: "Flexible / Comfort", level: "Intermediate", ratings: { power: 6, control: 7, comfort: 7, maneuverability: 9, effect: 9, tolerance: 7 } },
+  { name: "Oxdog Hyper Woman Air", brand: "Oxdog", url: "https://www.padelreference.com/en/padel-rackets/p/hyper-woman-air", image: "https://www.padelreference.com/storage/25326/fiche-produit-%2811%29.webp", price: 279.9, shape: "Round", weight: 345, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 7, control: 8, comfort: 7, maneuverability: 10, effect: 9, tolerance: 8 } },
+  { name: "Oxdog Ultimate Women Air", brand: "Oxdog", url: "https://www.padelreference.com/en/padel-rackets/p/ultimate-women-air", image: "https://www.padelreference.com/storage/25321/fiche-produit-%2818%29.webp", price: 279.9, shape: "Diamond", weight: 350, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 8, control: 6, comfort: 7, maneuverability: 8, effect: 9, tolerance: 6 } },
+  { name: "Wilson Accent LT 2024", brand: "Wilson", url: "https://www.padelreference.com/en/padel-rackets/p/wilson-accent-LT-2024", image: "https://www.padelreference.com/storage/20246/pVpPB9mda2aToicUzVURYcT0EFRDc8-metaMS5wbmc%3D-.webp", price: 134.9, shape: "Teardrop", weight: 350, balance: "Balanced", feel: "Flexible / Comfort", level: "Intermediate", ratings: { power: 7, control: 7, comfort: 7, maneuverability: 9, effect: 7, tolerance: 7 } },
+  { name: "Adidas Metalbone 3.3 2024", brand: "Adidas", url: "https://www.padelreference.com/en/padel-rackets/p/adidas-metalbone-33-2024", image: "https://www.padelreference.com/storage/5852/raquette-adidas-metalbone-33-2024.webp", price: 234.9, shape: "Diamond", weight: 350, balance: "Head Heavy", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 9, control: 8, comfort: 8, maneuverability: 7, effect: 9, tolerance: 8 } },
+  { name: "Adidas Metalbone CTRL 3.3 2024", brand: "Adidas", url: "https://www.padelreference.com/en/padel-rackets/p/adidas-metalbone-ctrl-33-2024", image: "https://www.padelreference.com/storage/5979/raquette-adidas-metalbone-ctrl-32-2023.webp", price: 243.9, shape: "Round", weight: 350, balance: "Handle Heavy", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 7, control: 7, comfort: 7, maneuverability: 9, effect: 7, tolerance: 8 } },
+  { name: "HEAD Evo Speed 2025", brand: "HEAD", url: "https://www.padelreference.com/en/padel-rackets/p/head-evo-speed-2025", image: "https://www.padelreference.com/storage/11917/rJBh4xTDZey77KHLh8oZMcIkgfOhqA-metaMjI2NDA1X0V2byBTcGVlZCAyMDI1XzIucG5n-.webp", price: 69.9, shape: "Teardrop", weight: 350, balance: "Balanced", feel: "Flexible / Comfort", level: "Beginner", ratings: { power: 5, control: 7, comfort: 8, maneuverability: 9, effect: 5, tolerance: 8 } },
+  { name: "HEAD Vibe 2025", brand: "HEAD", url: "https://www.padelreference.com/en/padel-rackets/p/head-vibe-2025-gr-bk", image: "https://www.padelreference.com/storage/13313/wW8WcJP92L5925ouMMKWCsMbYmJzVM-metaNTEyMTg4LmpwZw%3D%3D-.webp", price: 74.9, shape: "Teardrop", weight: 350, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Intermediate", ratings: { power: 5, control: 5, comfort: 10, maneuverability: 9, effect: 5, tolerance: 9 } },
+  { name: "Osaka Deshi Control Iconic Black", brand: "Osaka", url: "https://www.padelreference.com/en/padel-rackets/p/osaka-deshi-control-iconic-black", image: "https://www.padelreference.com/storage/13405/EQy78Oq2B8PO6mEd7DbDvQ5BiuTZ0s-metaMS5wbmc%3D-.webp", price: 89.9, shape: "Round", weight: 350, balance: "Handle Heavy", feel: "Flexible / Comfort", level: "Beginner", ratings: { power: 5, control: 7, comfort: 10, maneuverability: 10, effect: 9, tolerance: 9 } },
+  { name: "Dunlop Galactica Lite 2025", brand: "Dunlop", url: "https://www.padelreference.com/en/padel-rackets/p/dunlop-pdl-25-galactica-lite", image: "https://www.padelreference.com/storage/13784/PMyvI1eDNBIWhyBYxDQOOBYGF0tQzb-metaMTAzNTk5NDJfRFAyNV9HQUxBQ1RJQ0FMSVRFXzEtcmVtb3ZlYmctcHJldmlldy5wbmc%3D-.webp", price: 144.9, shape: "Teardrop", weight: 350, balance: "Balanced", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 6, control: 7, comfort: 7, maneuverability: 9, effect: 9, tolerance: 7 } },
+  { name: "Slazenger Metal Series Epic Copper", brand: "Slazenger", url: "https://www.padelreference.com/en/padel-rackets/p/slazenger-metal-series-epic-copper", image: "https://www.padelreference.com/storage/14012/jzygHQiq3HjQpR6OF2I9B9rffEaIcE-metaZXBpY2NvcHBlcl8xMDgweC53ZWJw-.webp", price: 218.9, shape: "Round", weight: 350, balance: "Handle Heavy", feel: "Flexible / Comfort", level: "Intermediate", ratings: { power: 6, control: 6, comfort: 7, maneuverability: 8, effect: 7, tolerance: 8 } },
+  { name: "HEAD Extreme One 2025", brand: "HEAD", url: "https://www.padelreference.com/en/padel-rackets/p/head-extreme-one-2025-padel-racket", image: "https://www.padelreference.com/storage/21658/RXmbPrLv8JvWs98k9zvV90raIxBMX9-metacmFxdWV0dGUtZGUtcGFkZWwtaGVhZC1leHRyZW1lLW9uZS0yMDI1LTNxLmpwZw%3D%3D-.webp", price: 229.9, shape: "Diamond", weight: 350, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 9, control: 8, comfort: 9, maneuverability: 7, effect: 7, tolerance: 8 } },
+  { name: "Pallap Evoforce Team Pink 2026", brand: "Pallap", url: "https://www.padelreference.com/en/padel-rackets/p/pallap-evoforce-team-pink-2026", image: "https://www.padelreference.com/storage/25009/EVOFORCE_TEAM_WOMEN_A.webp", price: 179.9, shape: "Teardrop", weight: 350, balance: "Handle Heavy", feel: "Hybrid / Intermediate", level: "Intermediate", ratings: { power: 7, control: 9, comfort: 8, maneuverability: 8, effect: 8, tolerance: 7 } },
+  { name: "Siux Trilogy Lite Air 4 Women 2024", brand: "Siux", url: "https://www.padelreference.com/en/padel-rackets/p/siux-trilogy-lite-air-4-women-2024", image: "https://www.padelreference.com/storage/6289/raquette-siux-trilogy-lite-air-4-women-2024.webp", price: 129, shape: "Round", weight: 351, balance: "Handle Heavy", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 8, control: 8, comfort: 8, maneuverability: 7, effect: 7, tolerance: 8 } },
+  { name: "Bullpadel Ionic Control 2024", brand: "Bullpadel", url: "https://www.padelreference.com/en/padel-rackets/p/bullpadel-ionic-control-2024", image: "https://www.padelreference.com/storage/5787/raquette-bullpadel-ionic-control-2024.webp", price: 109.9, shape: "Round", weight: 352.5, balance: "Handle Heavy", feel: "Hybrid / Intermediate", level: "Intermediate", ratings: { power: 6, control: 7, comfort: 9, maneuverability: 9, effect: 7, tolerance: 9 } },
+  { name: "Bullpadel Flow Woman 2025", brand: "Bullpadel", url: "https://www.padelreference.com/en/bullpadel-padel-rackets/p/bullpadel-flow-woman-25", image: "https://www.padelreference.com/storage/10785/tzhTaxWE4ek3KxBjFqYwS1vIGGv8pY-metaUmFxdWV0dGUtZGUtcGFkZWwtQnVsbHBhZGVsLUZsb3ctV29tYW4tMjAyNS1GYWNlXzE3ZDdmY2JhLTEyMWUtNGUyYS1hZ.webp", price: 149.9, shape: "Diamond", weight: 352.5, balance: "Balanced", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 8, control: 6, comfort: 8, maneuverability: 8, effect: 9, tolerance: 7 } },
+  { name: "Adidas Arrow Hit Light Ari Sánchez", brand: "Adidas", url: "https://www.padelreference.com/en/padel-rackets/p/adidas-arrow-hit-light-ari-sanchez", image: "https://www.padelreference.com/storage/26298/pala-de-padel-adidas-arrow-hit-light-ari-sanchez_jpg.webp", price: 219.9, shape: "Diamond", weight: 352.5, balance: "Head Heavy", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 9, control: 8, comfort: 8, maneuverability: 8, effect: 7, tolerance: 8 } },
+  { name: "HEAD Speed Motion 2025", brand: "HEAD", url: "https://www.padelreference.com/en/padel-rackets/p/head-speed-motion-2025", image: "https://www.padelreference.com/storage/11885/Dy4mR5q39c2qrlUPgmN0Xr2gNLRlAv-metaMjIxMDc1X1NwZWVkIE1vdGlvbiAyMDI1XzJfMi5wbmc%3D-.webp", price: 149.9, shape: "Teardrop", weight: 355, balance: "Balanced", feel: "Flexible / Comfort", level: "Intermediate", ratings: { power: 8, control: 9, comfort: 8, maneuverability: 8, effect: 6, tolerance: 8 } },
+  { name: "Dunlop Galactica OS Lite 2025", brand: "Dunlop", url: "https://www.padelreference.com/en/padel-rackets/p/dunlop-galactica-os-lite-2025", image: "https://www.padelreference.com/storage/18021/SWFmZby6IGAWsY0k3lTR7dvyp8ZpXZ-metaZHVubG9wLWdhbGFjdGljYS1vcy1saXRlLTIwMjUuanBn-.webp", price: 142.9, shape: "Round", weight: 355, balance: "Handle Heavy", feel: "Flexible / Comfort", level: "Beginner", ratings: { power: 7, control: 9, comfort: 7, maneuverability: 8, effect: 7, tolerance: 6 } },
+  { name: "Wilson Endure LS V1", brand: "Wilson", url: "https://www.padelreference.com/en/padel-rackets/p/wilson-endure-ls-v1", image: "https://www.padelreference.com/storage/23590/sm7wy9FuDXzI4BxjktCA5F3H3qTpTc-metaMS5wbmc%3D-.webp", price: 133.9, shape: "Round", weight: 355, balance: "Handle Heavy", feel: "Flexible / Comfort", level: "Intermediate", ratings: { power: 6, control: 10, comfort: 10, maneuverability: 9, effect: 8, tolerance: 8 } },
+  { name: "Bullpadel Vertex 05 Woman Cloud", brand: "Bullpadel", url: "https://www.padelreference.com/en/padel-rackets/p/bullpadel-vertex-05-w-cloud", image: "https://www.padelreference.com/storage/22360/DB8v8m8WIiWYAfMnoJVZ8jmBQj4mod-metaYnVsbHBhZGVsLXZlcnRleC0wNS13b21hbi1jbG91ZC0yMDI2LmpwZw%3D%3D-.webp", price: 214.9, shape: "Diamond", weight: 355, balance: "Head Heavy", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 8, control: 7, comfort: 7, maneuverability: 8, effect: 7, tolerance: 8 } },
+  { name: "Tecnifibre Wall Breaker 355", brand: "Tecnifibre", url: "https://www.padelreference.com/en/tecnifibre-padel-rackets/p/tecnifibre-wall-breaker-355", image: "https://www.padelreference.com/storage/5549/raquette-tecnifibre-wall-breaker-355.webp", price: 64.9, shape: "Teardrop", weight: 355, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Intermediate", ratings: { power: 7, control: 8, comfort: 7, maneuverability: 8, effect: 7, tolerance: 7 } }
 ];
 
 const BALANCE_MAP = { "Handle Heavy": "Low", "Balanced": "Medium", "Head Heavy": "High" };
 const FEEL_HARDNESS = { "Flexible / Comfort": 4, "Hybrid / Intermediate": 5.5, "Stiff / Power": 8 };
 const LEVEL_MAP = { "Beginner": "Beginner", "Intermediate": "Intermediate", "Advanced to Expert": "Advanced" };
-const LEVEL_GROWTH = { Beginner: 6, Intermediate: 8, Advanced: 9 };
 
 function normalizeRacket(raw) {
   const r = raw.ratings;
@@ -333,8 +360,7 @@ function normalizeRacket(raw) {
     forgiveness: r.tolerance,
     // Not published by the shop: derived from its ratings and level label
     net: (r.maneuverability + r.control) / 2,
-    defense: (r.control + r.tolerance) / 2,
-    growth: LEVEL_GROWTH[level]
+    defense: (r.control + r.tolerance) / 2
   };
 }
 
@@ -353,14 +379,34 @@ const DATA_DATE = { de: "Dezember 2026", en: "December 2026" };
 const FIT_STATS = ["power", "control", "comfort", "maneuver", "effect", "forgiveness"];
 const FIT_LEVEL_DISCOUNT = 0.5;
 
+const FORM_ORDER = { Round: 0, Teardrop: 1, Diamond: 2 };
+const BALANCE_ORDER = { Low: 0, Medium: 1, High: 2 };
+
+// 0 = round and handle-heavy, 1 = diamond and head-heavy. The shape counts more than the balance
+// label, because brands use the balance words inconsistently (checked against lab measurements).
+const headHeaviness = racket => (FORM_ORDER[racket.form] * 0.6 + BALANCE_ORDER[racket.balance] * 0.4) / 2;
+
 function addFitValues(rackets) {
-  const shareOf = stat => {
-    const values = rackets.map(r => r[stat]);
-    return value => (values.filter(v => v < value).length + values.filter(v => v === value).length / 2) / values.length;
+  const shareOf = valueOf => {
+    const values = rackets.map(valueOf);
+    return racket => {
+      const value = valueOf(racket);
+      return (values.filter(v => v < value).length + values.filter(v => v === value).length / 2) / values.length;
+    };
+  };
+  // A tester's rating alone is a rough guide, so the build of the racket has a say as well
+  const lightness = shareOf(r => -r.weight);
+  const softness = shareOf(r => -r.hardness);
+  const build = {
+    power: [0.3, headHeaviness],
+    comfort: [0.3, softness],
+    maneuver: [0.5, r => (lightness(r) + 1 - headHeaviness(r)) / 2],
+    forgiveness: [0.3, r => 1 - FORM_ORDER[r.form] / 2]
   };
   FIT_STATS.forEach(stat => {
-    const share = shareOf(stat);
-    rackets.forEach(racket => { (racket.fit = racket.fit || {})[stat] = share(racket[stat]); });
+    const share = shareOf(r => r[stat]);
+    const [part, valueOf] = build[stat] || [0, () => 0];
+    rackets.forEach(racket => { (racket.fit = racket.fit || {})[stat] = share(racket) * (1 - part) + valueOf(racket) * part; });
   });
   rackets.forEach(({ fit }) => {
     const overall = FIT_STATS.reduce((sum, stat) => sum + fit[stat], 0) / FIT_STATS.length;
@@ -394,8 +440,6 @@ function searchRackets(rackets, query) {
   });
 }
 
-const BALANCE_ORDER = { Low: 0, Medium: 1, High: 2 };
-
 // ============================== i18n ==============================
 
 // localStorage throws when site data is blocked — the app must keep working without it.
@@ -419,35 +463,30 @@ const UI = {
     "hero.badge": "Padel Racket Finder",
     "hero.title1": "Finde deinen",
     "hero.title2": "perfekten Schläger",
-    "hero.desc": "Ein kurzer Racket-Fit-Test analysiert deinen Spielstil, deine Technik, deine Wünsche und dein Budget.",
+    "hero.desc": "Ein kurzer Test zu deinem Spiel, deinem Arm und deinem Budget. Danach weißt du, welcher Schläger passt und warum.",
     "hero.cta": "Test starten",
     "hero.meta": "Quick oder Pro · unabhängig · persönliches Matching",
     "mode.badge": "Wähle deinen Test",
     "mode.title": "Quick oder Pro?",
-    "mode.desc": "Beide Tests matchen dich gegen dieselbe kuratierte Schläger-Auswahl — der Pro-Test stellt nur mehr und tiefere Fragen für eine präzisere Empfehlung.",
+    "mode.desc": "Beide Tests rechnen gleich und mit denselben Schlägern. Der Pro Test fragt zusätzlich nach Vorlieben.",
     "mode.quickTitle": "Quick Test",
-    "mode.quickMeta": "17–19 Fragen · ca. 4–6 Min",
-    "mode.quickDesc": "Spielstil, Technik, Wünsche und Budget — eine schnelle, verlässliche Empfehlung.",
+    "mode.quickMeta": "13–16 Fragen · ca. 3 Min",
+    "mode.quickDesc": "Fragt nur nach deinem Spiel. Du brauchst kein Vorwissen über Schläger.",
     "mode.quickCta": "Quick Test starten →",
     "mode.proTitle": "Pro Test",
-    "mode.proMeta": "bis zu 28 Fragen · ca. 8–10 Min",
-    "mode.proDesc": "Zusätzlich: Gewicht, Balance-Gefühl, Wettkampf-Niveau, Verletzungsdetails, Indoor/Outdoor, Markenpräferenz und Budget-Flexibilität für die präziseste Empfehlung.",
+    "mode.proMeta": "20–23 Fragen · ca. 5 Min",
+    "mode.proDesc": "Zusätzlich deine Vorlieben bei Kopfform, Gewicht, Balance und Marken, plus No-Gos. Gut, wenn du schon Schläger kennst.",
     "mode.proCta": "Pro Test starten →",
     "mode.back": "← Zurück",
     "q.back": "← Zurück",
     "q.next": "Weiter →",
     "q.multiTag": " · Mehrfachauswahl",
     "q.frage": "Frage",
-    "q.skip": "Überspringen",
     "results.badge": "Dein Padel Racket Fit",
     "results.quickLabel": "Quick-Analyse",
     "results.proLabel": "Pro-Analyse",
     "results.title": "Dein Match",
     "results.desc": n => `Dein Profil im Vergleich mit allen ${n} Schlägern im Finder.`,
-    "results.control": "Kontrolle",
-    "results.power": "Power",
-    "results.forgiveness": "Fehlertoleranz",
-    "results.comfort": "Komfort",
     "analysis.title": "Dein Profil und dein Match",
     "analysis.desc": "Hell: was du dir wünschst. Gestrichelt: was dein Top-Match kann.",
     "analysis.legendUser": "Dein Profil",
@@ -475,16 +514,12 @@ const UI = {
     "restart": "Test erneut starten",
     "and": "und",
     "reasonFallback": "Dieser Schläger erzielt über alle deine Antworten hinweg die beste Gesamtbewertung.",
-    "reasonTemplate": list => `Dieser Schläger passt besonders gut zu dir, weil er ${list} mitbringt.`,
+    "reasonTemplate": list => `Passt zu dir, weil er ${list} mitbringt.`,
     "reasonBrand": brand => ` Außerdem stammt er von deiner Wunschmarke ${brand}.`,
     "reason.control": "viel Kontrolle",
     "reason.power": "viel Power",
-    "reason.sweetSpot": "einen großen, fehlerverzeihenden Sweet Spot",
-    "reason.comfort": "hohen, gelenkschonenden Komfort",
-    "reason.growth": "genug Reserven für deine Weiterentwicklung",
+    "reason.comfort": "hohen Komfort",
     "reason.shape": shape => `die gewünschte ${shape}`,
-    "reason.grippy": "das von dir bevorzugte griffige Spielgefühl",
-    "reason.headHeavy": "das von dir bevorzugte kopflastige Powergefühl",
     "reason.vsCurrent": (label, diff, name) => `${diff} ${diff === 1 ? "Punkt" : "Punkte"} mehr ${label} als dein ${name}`,
     "reason.lighterThanCurrent": (diff, name) => `${diff} g weniger Gewicht als dein ${name}`,
     "reason.cheaperThanCurrent": (diff, name) => `rund ${diff} € Ersparnis gegenüber deinem ${name}`,
@@ -526,7 +561,6 @@ const UI = {
     "restartShared": "Mach den Test selbst →",
     "invite.ownTest": "Jetzt selbst den kompletten Test machen →",
     "current.matched": name => `Gefunden: ${name}`,
-    "confidence.clearNoNum": "Klarer Favorit — Platz 1 passt spürbar besser als Platz 2.",
 
     "share.title": "Ergebnis teilen",
     "share.desc": "Der Link öffnet dein Ergebnis mit allen drei Schlägern. Nach einem Update der Schläger-Daten kann es sich leicht ändern.",
@@ -561,6 +595,7 @@ const UI = {
     "partner.you": "Du",
     "partner.partner": "Partner:in",
     "partner.partnerTop": "Top-Match für deine:n Partner:in",
+    "partner.yourTop": "Dein Top-Match",
     "partner.restart": "Partner-Check neu starten",
     "compat.bothNet": "Ihr spielt beide am liebsten am Netz — sprecht ab, wer bei Bedarf zurückfällt, sonst bleibt die Hinterfeld-Absicherung offen.",
     "compat.bothBack": "Ihr spielt beide am liebsten hinten — versucht abwechselnd auch ans Netz vorzurücken, sonst fehlt euch der Druck vorne.",
@@ -599,8 +634,8 @@ const UI = {
     "pwa.installBtn": "Installieren",
     "pwa.installDismiss": "Nicht jetzt",
 
-    "refine.title": "Ergebnis verfeinern",
-    "refine.desc": "Passt nicht ganz? Verschiebe die Regler — deine Top 3 werden sofort neu berechnet, ohne den Test zu wiederholen.",
+    "refine.title": "Getestet und nicht ganz richtig?",
+    "refine.desc": "Verschiebe die Regler, deine Top 3 werden sofort neu berechnet.",
     "refine.control": "Kontrolle",
     "refine.power": "Power",
     "refine.comfort": "Komfort",
@@ -608,15 +643,13 @@ const UI = {
     "refine.less": "weniger",
     "refine.more": "mehr",
     "refine.reset": "Zurücksetzen",
-    "confidence.clear": gap => `Klarer Favorit — ${gap} Punkte Vorsprung auf Platz 2.`,
-    "confidence.close": "Kopf-an-Kopf-Rennen — Platz 1 und 2 passen fast gleich gut. Entscheide nach Preis, Optik oder Verfügbarkeit.",
     "current.badge": "Upgrade-Check",
     "current.title": "Welchen Schläger spielst du gerade?",
     "current.desc": "Wähle dein aktuelles Modell aus der Liste — wir zeigen dir, was sich mit deinem Top-Match konkret verbessern würde.",
     "current.placeholder": "Modell eingeben, z. B. Vertex oder AT10",
     "current.vsTop": name => `Dein aktueller Schläger → ${name}`,
     "current.priceDiff": diff => `Preisunterschied zum Top-Match: ${diff}.`,
-    "current.notFound": "Modell nicht gefunden. Bitte aus den Vorschlägen wählen oder überspringen.",
+    "current.notFound": "Modell nicht gefunden. Bitte aus den Vorschlägen wählen.",
     "browse.yourScore": "Für dein Profil",
     "browse.yourScoreHint": "Persönlicher Score auf Basis deines Tests",
 
@@ -627,11 +660,11 @@ const UI = {
     "hero.statMatches": "mögliche Ergebnis-Profile",
     "bd.title": "So kommt der Score zustande",
     "bd.desc": n => `50 Punkte hätte ein durchschnittlicher Schläger für dein Profil (Mittel aus ${n} Modellen). Dazu kommen:`,
-    "bd.style": "Spielstil & Position",
+    "bd.style": "Rolle & Spielweise",
     "bd.wishes": "Deine Wünsche",
     "bd.level": "Niveau & Entwicklung",
     "bd.health": "Gelenkschonung",
-    "bd.build": "Gewicht & Balance",
+    "bd.build": "Gewicht, Form & Kern",
     "bd.budget": "Budget",
     "bd.nogo": "No-Gos",
     "bd.nogoOk": "Keine No-Gos verletzt",
@@ -680,7 +713,6 @@ const UI = {
     "browse.compareJump": "Vergleich ansehen ↓",
     "radar.aria": "Netzdiagramm: Kontrolle, Power, Sweet Spot, Komfort, Netzspiel, Defensive",
     "refine.aria": label => `Gewichtung ${label}`,
-    "q.rangeAria": "Wichtigkeit von 1 bis 10",
     "acc.badge": "Passt dazu",
     "acc.title": "Zubehör, das zu deinem Profil passt",
     "acc.desc": "Ausgewählt anhand deiner Antworten — pro Kategorie das passendste Produkt.",
@@ -696,45 +728,119 @@ const UI = {
     "need.more_grip": "es dir mehr Halt am Griff gibt",
     "need.beginner": "es sich gut für den Einstieg eignet",
     "need.frequent_player": "du viel spielst",
-    "need.outdoor": "du draußen spielst",
-    "need.indoor": "du in der Halle spielst",
     "need.frame_protection": "es deinen Rahmen vor Schäden schützt",
     "need.travel_storage": "du deinen Schläger oft mitnimmst",
-    "need.court_grip_footwear": "du auf dem Platz sicheren Halt brauchst"
+    "need.court_grip_footwear": "du auf dem Platz sicheren Halt brauchst",
+    "reason.maneuver": "schnelles Handling",
+    "reason.effect": "viel Effet",
+    "reason.forgiveness": "einen großen Sweet Spot",
+    "duel.clear": "Klar",
+    "duel.rather": "Eher",
+    "duel.both": "Beides gleich",
+    "edit.label": "Antwort ändern",
+    "edit.cancel": "Abbrechen",
+    "edit.save": "Übernehmen",
+    "live.title": "Gerade vorn. Jede Antwort rechnet neu.",
+    "current.none": "Ich habe noch keinen",
+    "current.noneHint": "Wir suchen ohne Vergleich",
+    "current.other": "Meiner steht nicht in der Liste",
+    "current.otherHint": "Wir fragen trotzdem, was dich an ihm stört",
+    "check.solid": "Stabiles Ergebnis",
+    "check.fair": "Recht stabiles Ergebnis",
+    "check.close": "Knappes Ergebnis",
+    "check.pivots": "Am meisten hängt es an:",
+    "spec.title": "Dein Schläger-Steckbrief",
+    "spec.desc": "Diese Werte passen zu deinen Antworten. Damit kannst du auch in jedem anderen Shop suchen.",
+    "spec.ideal": "Ideal für dich",
+    "spec.to": "bis",
+    "spec.or": "oder",
+    "spec.neutral": "deine Antworten verlangen hier kein Extrem",
+    "spec.gap0": "passt",
+    "spec.gap1": "fast",
+    "spec.gap2": "weicht ab",
+    "answers.title": "Deine Antworten",
+    "answers.desc": "Ansehen und einzeln ändern, ohne den Test zu wiederholen",
+    "answers.change": "Ändern",
+    "test.title": "So testest du ihn vor dem Kauf",
+    "test.desc": "Zahlen ersetzen kein Probespiel. Frag im Club oder beim Händler nach einem Testschläger.",
+    "test.volleys": "20 schnelle Volleys am Netz",
+    "test.volleysText": "Kommst du rechtzeitig hinter den Ball? Wenn nicht, ist er dir zu schwer oder zu kopflastig.",
+    "test.offCentre": "10 Bälle absichtlich neben der Mitte",
+    "test.offCentreText": "Kommen sie trotzdem sauber übers Netz, ist der Sweet Spot groß genug für dich.",
+    "test.overhead": "10 Bandejas oder Smashes",
+    "test.overheadText": "Bleibt die Richtung stabil, wenn du durchziehst? Der Schläger sollte dich nicht mitreißen.",
+    "test.arm": "30 Minuten am Stück spielen",
+    "test.armText": "Achte auf Unterarm und Schulter, auch am nächsten Morgen. Im Zweifel nimm den leichteren.",
+    "method.title": "Wie verlässlich ist diese Empfehlung?",
+    "con.label": "Achte auf:",
+    "con.none": "In den Daten finden wir keinen klaren Nachteil für dich.",
+    "con.hard": "Der Kern ist härter als ideal für dich",
+    "con.soft": "Der Kern ist weicher, als du es magst",
+    "con.head": "Kopfform und Balance sind anspruchsvoller als ideal für dich",
+    "con.level": "Der Shop stuft ihn für Fortgeschrittene ein",
+    "check.text": (kept, tested, name) => `Wir haben jede deiner Antworten einzeln um eine Stufe verschoben. In ${kept} von ${tested} Fällen bleibt der ${name} unter deinen Top 3.`,
+    "check.tie": name => `Der ${name} liegt praktisch gleichauf, da dürfen Preis und Optik entscheiden.`,
+    "answers.sameTop": name => `Neu berechnet. ${name} bleibt vorn.`,
+    "answers.newTop": name => `Neu berechnet. Jetzt vorn: ${name}`,
+    "spec.because": list => `weil ${list}`,
+    "reason.lightWeight": weight => `armschonende ${weight} g`,
+    "con.unsolved": (complaint, name) => `„${complaint}“ löst er gegenüber deinem ${name} nicht`,
+    "con.loss": (label, diff, name) => `Er hat ${diff} Punkte weniger ${label} als dein ${name}`,
+    "con.stat": (label, value) => `${label} ist mit ${value}/10 nicht seine Stärke, dir aber wichtig`,
+    "con.heavy": (weight, range) => `Mit ${weight} g ist er schwerer als dein Zielgewicht (${range})`,
+    "con.light": (weight, range) => `Mit ${weight} g ist er leichter als dein Zielgewicht (${range})`,
+    // Why a target moved: [towards lighter / rounder / softer, towards heavier / more head-heavy / harder]
+    "why.arm": ["dein Arm die Belastung spürt", "du Gewicht im Schläger magst"],
+    "why.joints": ["du Beschwerden hast", ""],
+    "why.injuryDetail": ["die betroffene Stelle Schonung braucht", ""],
+    "why.level": ["du noch im Aufbau bist", "du auf hohem Niveau spielst"],
+    "why.technique": ["du oft neben der Mitte triffst", "du sauber triffst"],
+    "why.position": ["deine Rolle Kontrolle und Tempo verlangt", "du Punkte über Kopf beendest"],
+    "why.swing": ["du kurz und locker schlägst", "du selbst viel Tempo mitbringst"],
+    "why.frequency": ["du viel spielst", ""],
+    "why.duelPower": ["dir Kontrolle wichtiger ist", "dir Power wichtiger ist"],
+    "why.duelFeel": ["du es weich magst", "du es direkt magst"],
+    "why.duelSpeed": ["du es wendig magst", "du es stabil magst"],
+    "why.dislikes": ["dich das an deinem jetzigen Schläger stört", ""],
+    "why.weightPref": ["du es so angegeben hast", "du es so angegeben hast"],
+    "why.shapePreference": ["du es so angegeben hast", "du es so angegeben hast"],
+    "why.balanceFeel": ["du es so angegeben hast", "du es so angegeben hast"],
+    "method.points": [
+      "Die Testwerte stammen von einem Händler. Das sind Einschätzungen, keine Messungen. Deshalb zählen bei uns auch Gewicht, Kopfform und Kernhärte.",
+      "Zur Kontrolle haben wir 59 Schläger aus dem Finder mit <a href=\"https://twu.tennis-warehouse.com/learning_center/padel/padelspecs.php\" target=\"_blank\" rel=\"noopener\">Labormessungen der Tennis Warehouse University</a> verglichen. Wer Beschwerden angibt, bekommt auch laut Messung leichtere und weichere Schläger. Die Angaben zur Balance passten kaum zu den Messungen und zählen deshalb am wenigsten.",
+      "Der Schläger macht weniger aus, als die Werbung sagt: Bei der Power liegen die meisten Modelle laut <a href=\"https://twu.tennis-warehouse.com/learning_center/padel/racketpower.php\" target=\"_blank\" rel=\"noopener\">Laborstudie</a> nur 5 bis 7 Prozent auseinander. Wichtiger ist, wie schnell du ihn schwingen kannst.",
+      "Einzelne Schläger weichen vom angegebenen Gewicht ab, in unserem Vergleich bei 11 von 59 um mehr als 10 Gramm. Im Laden kurz wiegen lohnt sich.",
+      "Bei Beschwerden steht das Gewicht an erster Stelle, weil in einer <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC9779620/\" target=\"_blank\" rel=\"noopener\">Befragung von 950 Amateuren</a> Schläger ab 350 Gramm etwas häufiger mit Verletzungen am Oberkörper zusammenfielen. Der Zusammenhang war schwach. Bei anhaltenden Schmerzen geh bitte zum Arzt."
+    ]
   },
   en: {
     "hero.badge": "Padel Racket Finder",
     "hero.title1": "Find your",
     "hero.title2": "perfect racket",
-    "hero.desc": "A short racket-fit test analyzes your playing style, technique, preferences and budget.",
+    "hero.desc": "A short test about your game, your arm and your budget. Then you know which racket fits and why.",
     "hero.cta": "Start test",
     "hero.meta": "Quick or Pro · independent · personal matching",
     "mode.badge": "Choose your test",
     "mode.title": "Quick or Pro?",
-    "mode.desc": "Both tests match you against the same curated racket selection — the Pro test just asks more, deeper questions for a more precise recommendation.",
+    "mode.desc": "Both tests use the same rackets and the same maths. The Pro test also asks for preferences.",
     "mode.quickTitle": "Quick Test",
-    "mode.quickMeta": "17–19 questions · ~4–6 min",
-    "mode.quickDesc": "Playing style, technique, preferences and budget — a fast, reliable recommendation.",
+    "mode.quickMeta": "13–16 questions · about 3 min",
+    "mode.quickDesc": "Only asks about your game. You don't need to know anything about rackets.",
     "mode.quickCta": "Start Quick Test →",
     "mode.proTitle": "Pro Test",
-    "mode.proMeta": "up to 28 questions · ~8–10 min",
-    "mode.proDesc": "Also covers: weight, balance feel, competitive level, injury details, indoor/outdoor, brand preference and budget flexibility for the most precise recommendation.",
+    "mode.proMeta": "20–23 questions · about 5 min",
+    "mode.proDesc": "Adds your preferences on head shape, weight, balance and brands, plus no-gos. Good if you already know rackets.",
     "mode.proCta": "Start Pro Test →",
     "mode.back": "← Back",
     "q.back": "← Back",
     "q.next": "Next →",
-    "q.multiTag": " · MULTIPLE CHOICE",
+    "q.multiTag": " · multiple choice",
     "q.frage": "Question",
-    "q.skip": "Skip",
     "results.badge": "Your Padel Racket Fit",
     "results.quickLabel": "Quick analysis",
     "results.proLabel": "Pro analysis",
     "results.title": "Your match",
     "results.desc": n => `Your profile compared with all ${n} rackets in the finder.`,
-    "results.control": "Control",
-    "results.power": "Power",
-    "results.forgiveness": "Forgiveness",
-    "results.comfort": "Comfort",
     "analysis.title": "Your profile and your match",
     "analysis.desc": "Solid: what you asked for. Dashed: what your top match delivers.",
     "analysis.legendUser": "Your profile",
@@ -762,16 +868,12 @@ const UI = {
     "restart": "Restart test",
     "and": "and",
     "reasonFallback": "This racket scores best overall across all your answers.",
-    "reasonTemplate": list => `This racket fits you especially well because it brings ${list}.`,
+    "reasonTemplate": list => `Fits you because it brings ${list}.`,
     "reasonBrand": brand => ` It's also from your preferred brand, ${brand}.`,
     "reason.control": "excellent control",
     "reason.power": "plenty of power",
-    "reason.sweetSpot": "a large, forgiving sweet spot",
-    "reason.comfort": "high, joint-friendly comfort",
-    "reason.growth": "enough headroom for your progress",
+    "reason.comfort": "high comfort",
     "reason.shape": shape => `the ${shape} you wanted`,
-    "reason.grippy": "the handle-light feel you prefer",
-    "reason.headHeavy": "the head-heavy power feel you prefer",
     "reason.vsCurrent": (label, diff, name) => `${diff} ${diff === 1 ? "point" : "points"} more ${label.toLowerCase()} than your ${name}`,
     "reason.lighterThanCurrent": (diff, name) => `${diff} g less weight than your ${name}`,
     "reason.cheaperThanCurrent": (diff, name) => `about €${diff} savings compared to your ${name}`,
@@ -813,7 +915,6 @@ const UI = {
     "restartShared": "Take the test yourself →",
     "invite.ownTest": "Now take the full test yourself →",
     "current.matched": name => `Found: ${name}`,
-    "confidence.clearNoNum": "Clear favorite — #1 fits noticeably better than #2.",
 
     "share.title": "Share result",
     "share.desc": "The link opens your result with all three rackets. It can shift slightly after a racket data update.",
@@ -848,6 +949,7 @@ const UI = {
     "partner.you": "You",
     "partner.partner": "Partner",
     "partner.partnerTop": "Top match for your partner",
+    "partner.yourTop": "Your top match",
     "partner.restart": "Restart partner check",
     "compat.bothNet": "You both prefer the net — agree on who falls back when needed, or your backcourt coverage stays open.",
     "compat.bothBack": "You both prefer staying back — take turns pushing up to the net, or you'll be missing pressure up front.",
@@ -886,8 +988,8 @@ const UI = {
     "pwa.installBtn": "Install",
     "pwa.installDismiss": "Not now",
 
-    "refine.title": "Refine your result",
-    "refine.desc": "Not quite right? Move the sliders — your top 3 recalculate instantly without redoing the test.",
+    "refine.title": "Tried it and not quite right?",
+    "refine.desc": "Move the sliders and your top 3 recalculate instantly.",
     "refine.control": "Control",
     "refine.power": "Power",
     "refine.comfort": "Comfort",
@@ -895,15 +997,13 @@ const UI = {
     "refine.less": "less",
     "refine.more": "more",
     "refine.reset": "Reset",
-    "confidence.clear": gap => `Clear favorite — ${gap} points ahead of #2.`,
-    "confidence.close": "Neck and neck — #1 and #2 fit almost equally well. Decide by price, looks or availability.",
     "current.badge": "Upgrade check",
     "current.title": "Which racket do you play right now?",
     "current.desc": "Pick your current model from the list — we'll show you exactly what would improve with your top match.",
     "current.placeholder": "Type a model, e.g. Vertex or AT10",
     "current.vsTop": name => `Your current racket → ${name}`,
     "current.priceDiff": diff => `Price difference to your top match: ${diff}.`,
-    "current.notFound": "Model not found. Please pick one from the suggestions or skip.",
+    "current.notFound": "Model not found. Please pick one from the suggestions.",
     "browse.yourScore": "For your profile",
     "browse.yourScoreHint": "Personal score based on your test",
 
@@ -914,11 +1014,11 @@ const UI = {
     "hero.statMatches": "possible result profiles",
     "bd.title": "How the score adds up",
     "bd.desc": n => `An average racket would score 50 for your profile (mean of ${n} models). On top of that:`,
-    "bd.style": "Style & position",
+    "bd.style": "Role & playing style",
     "bd.wishes": "Your wishes",
     "bd.level": "Level & development",
     "bd.health": "Joint friendliness",
-    "bd.build": "Weight & balance",
+    "bd.build": "Weight, shape & core",
     "bd.budget": "Budget",
     "bd.nogo": "No-gos",
     "bd.nogoOk": "No-gos respected",
@@ -967,7 +1067,6 @@ const UI = {
     "browse.compareJump": "View comparison ↓",
     "radar.aria": "Radar chart: control, power, sweet spot, comfort, net play, defense",
     "refine.aria": label => `Weighting ${label}`,
-    "q.rangeAria": "Importance from 1 to 10",
     "acc.badge": "Goes well with",
     "acc.title": "Accessories that fit your profile",
     "acc.desc": "Picked from your answers — the best-fitting product per category.",
@@ -983,11 +1082,89 @@ const UI = {
     "need.more_grip": "it gives you more grip",
     "need.beginner": "it suits beginners",
     "need.frequent_player": "you play a lot",
-    "need.outdoor": "you play outdoors",
-    "need.indoor": "you play indoors",
     "need.frame_protection": "it protects your frame",
     "need.travel_storage": "you often carry your racket around",
-    "need.court_grip_footwear": "you need secure footing on court"
+    "need.court_grip_footwear": "you need secure footing on court",
+    "reason.maneuver": "quick handling",
+    "reason.effect": "plenty of spin",
+    "reason.forgiveness": "a large sweet spot",
+    "duel.clear": "Clearly",
+    "duel.rather": "Rather",
+    "duel.both": "Both equally",
+    "edit.label": "Change answer",
+    "edit.cancel": "Cancel",
+    "edit.save": "Apply",
+    "live.title": "In the lead right now. Every answer recalculates.",
+    "current.none": "I don't have one yet",
+    "current.noneHint": "We search without a comparison",
+    "current.other": "Mine is not in the list",
+    "current.otherHint": "We still ask what bothers you about it",
+    "check.solid": "Solid result",
+    "check.fair": "Fairly solid result",
+    "check.close": "Close result",
+    "check.pivots": "It depends most on:",
+    "spec.title": "Your racket profile",
+    "spec.desc": "These values follow from your answers. You can use them to search in any other shop too.",
+    "spec.ideal": "Ideal for you",
+    "spec.to": "to",
+    "spec.or": "or",
+    "spec.neutral": "nothing in your answers asks for an extreme here",
+    "spec.gap0": "fits",
+    "spec.gap1": "close",
+    "spec.gap2": "differs",
+    "answers.title": "Your answers",
+    "answers.desc": "Review and change single answers without taking the test again",
+    "answers.change": "Change",
+    "test.title": "How to try it before you buy",
+    "test.desc": "Numbers don't replace a test session. Ask your club or shop for a demo racket.",
+    "test.volleys": "20 fast volleys at the net",
+    "test.volleysText": "Do you get behind the ball in time? If not, it is too heavy or too head-heavy for you.",
+    "test.offCentre": "10 balls off-centre on purpose",
+    "test.offCentreText": "If they still clear the net, the sweet spot is big enough for you.",
+    "test.overhead": "10 bandejas or smashes",
+    "test.overheadText": "Does the direction hold when you swing through? The racket should not pull you along.",
+    "test.arm": "30 minutes without a break",
+    "test.armText": "Pay attention to your forearm and shoulder, also the next morning. If in doubt, take the lighter one.",
+    "method.title": "How reliable is this recommendation?",
+    "con.label": "Watch out for:",
+    "con.none": "The data shows no clear downside for you.",
+    "con.hard": "The core is harder than ideal for you",
+    "con.soft": "The core is softer than you like",
+    "con.head": "Shape and balance are more demanding than ideal for you",
+    "con.level": "The shop rates it for advanced players",
+    "check.text": (kept, tested, name) => `We moved each of your answers by one step, one at a time. In ${kept} of ${tested} cases the ${name} stays in your top 3.`,
+    "check.tie": name => `The ${name} is practically level with it, so price and looks may decide.`,
+    "answers.sameTop": name => `Recalculated. ${name} stays in front.`,
+    "answers.newTop": name => `Recalculated. Now in front: ${name}`,
+    "spec.because": list => `because ${list}`,
+    "reason.lightWeight": weight => `an arm-friendly ${weight} g`,
+    "con.unsolved": (complaint, name) => `It does not solve “${complaint}” compared to your ${name}`,
+    "con.loss": (label, diff, name) => `It has ${diff} points less ${label.toLowerCase()} than your ${name}`,
+    "con.stat": (label, value) => `${label} (${value}/10) is not its strength, but it matters to you`,
+    "con.heavy": (weight, range) => `At ${weight} g it is heavier than your target weight (${range})`,
+    "con.light": (weight, range) => `At ${weight} g it is lighter than your target weight (${range})`,
+    "why.arm": ["your arm feels the load", "you like some weight in a racket"],
+    "why.joints": ["you have discomfort", ""],
+    "why.injuryDetail": ["the affected area needs care", ""],
+    "why.level": ["you are still building your game", "you play at a high level"],
+    "why.technique": ["you often miss the middle", "you hit cleanly"],
+    "why.position": ["your role asks for control and speed", "you finish points overhead"],
+    "why.swing": ["you hit short and relaxed", "you bring a lot of pace yourself"],
+    "why.frequency": ["you play a lot", ""],
+    "why.duelPower": ["control matters more to you", "power matters more to you"],
+    "why.duelFeel": ["you like it soft", "you like it direct"],
+    "why.duelSpeed": ["you like it quick", "you like it stable"],
+    "why.dislikes": ["that bothers you about your current racket", ""],
+    "why.weightPref": ["you asked for it", "you asked for it"],
+    "why.shapePreference": ["you asked for it", "you asked for it"],
+    "why.balanceFeel": ["you asked for it", "you asked for it"],
+    "method.points": [
+      "The ratings come from a retailer. They are assessments, not measurements. That is why weight, head shape and core hardness count as well.",
+      "As a check we compared 59 rackets from the finder with <a href=\"https://twu.tennis-warehouse.com/learning_center/padel/padelspecs.php\" target=\"_blank\" rel=\"noopener\">lab measurements by Tennis Warehouse University</a>. Players who report discomfort get rackets that are lighter and softer by measurement too. The balance labels hardly matched the measurements, so they count the least.",
+      "The racket matters less than the ads say: according to a <a href=\"https://twu.tennis-warehouse.com/learning_center/padel/racketpower.php\" target=\"_blank\" rel=\"noopener\">lab study</a>, most models are only 5 to 7 percent apart in power. How fast you can swing it matters more.",
+      "Single rackets differ from their stated weight, in our comparison 11 out of 59 by more than 10 grams. It pays to weigh one in the shop.",
+      "With discomfort, weight comes first, because in a <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC9779620/\" target=\"_blank\" rel=\"noopener\">survey of 950 amateurs</a> rackets of 350 grams or more went along with upper-body injuries slightly more often. The link was weak. Please see a doctor if pain persists."
+    ]
   }
 };
 
@@ -1001,104 +1178,96 @@ function t(key, ...args) {
 
 // Question structure is language-independent; text is resolved via QUESTION_TEXT[LANG][id]
 const QUICK_QUESTION_DEFS = [
-  { id: "level", opts: ["A", "B", "C", "D"] },
+  { id: "level", opts: ["A", "B", "C", "D", "E"], ordered: true },
+  { id: "technique", opts: ["A", "B", "C", "D"], ordered: true },
   { id: "currentRacket", racketSearch: true },
-  { id: "dislikes", multi: true, exclusive: ["I"], showIf: () => !!findRacketByName(getAnswer("currentRacket")), opts: ["A", "B", "C", "D", "E", "F", "G", "H", "I"] },
-  { id: "likes", multi: true, exclusive: ["F"], showIf: () => !!findRacketByName(getAnswer("currentRacket")), opts: ["A", "B", "C", "D", "E", "F"] },
-  { id: "style", opts: ["A", "B", "C"] },
-  { id: "position", opts: ["A", "B", "C", "D"] },
-  { id: "power", range: true },
-  { id: "control", range: true },
-  { id: "forgive", range: true },
-  { id: "comfort", range: true },
-  { id: "joints", opts: ["A", "B", "C"] },
-  { id: "weakness", multi: true, exclusive: ["H"], opts: ["A", "B", "C", "D", "E", "F", "G", "H"] },
-  { id: "technique", opts: ["A", "B", "C", "D"] },
-  { id: "sports", multi: true, exclusive: ["A"], opts: ["A", "B", "C", "D", "E", "F"] },
-  { id: "frequency", opts: ["A", "B", "C", "D"] },
-  { id: "shapePreference", opts: ["A", "B", "C", "D"] },
-  { id: "noGos", multi: true, exclusive: ["F"], opts: ["A", "B", "C", "D", "E", "F"] },
-  { id: "growth", opts: ["A", "B", "C", "D"] },
-  { id: "budget", opts: ["A", "B", "C", "D", "E", "F"] }
+  { id: "dislikes", multi: true, exclusive: ["I"], showIf: () => hasRacket(), opts: ["A", "B", "C", "D", "E", "F", "G", "H", "I"], needsKnownRacket: ["H"] },
+  { id: "likes", multi: true, exclusive: ["F"], showIf: () => hasRacket(), opts: ["A", "B", "C", "D", "E", "F"], needsKnownRacket: ["E"] },
+  { id: "position", opts: ["A", "B", "C", "D"], ordered: true },
+  { id: "weakness", multi: true, exclusive: ["H"], opts: ["A", "B", "E", "F", "I", "H"] },
+  { id: "swing", opts: ["A", "B", "C"], ordered: true },
+  { id: "arm", opts: ["A", "B", "C", "D"], ordered: true },
+  { id: "joints", opts: ["A", "B", "C"], ordered: true },
+  { id: "injuryDetail", multi: true, showIf: () => ["B", "C"].includes(getAnswer("joints")), opts: ["A", "B", "C"] },
+  { id: "frequency", opts: ["A", "B", "C", "D"], ordered: true },
+  { id: "duelPower", duel: true },
+  { id: "duelFeel", duel: true },
+  { id: "duelSpeed", duel: true },
+  { id: "budget", opts: ["A", "B", "C", "D", "E", "F"], ordered: true }
 ];
 
-// The partner check is a quick standalone profile, so it skips the current-racket questions
-const PARTNER_QUESTION_DEFS = QUICK_QUESTION_DEFS.filter(q => !["currentRacket", "dislikes", "likes"].includes(q.id));
+// The partner check is a quick standalone profile, so it skips the questions with follow-ups
+const PARTNER_QUESTION_DEFS = QUICK_QUESTION_DEFS.filter(q => !["currentRacket", "dislikes", "likes", "injuryDetail", "frequency"].includes(q.id));
 
+// Only asks for things you can answer if you already know rackets
 const PRO_EXTRA_QUESTION_DEFS = [
+  { id: "shapePreference", opts: ["A", "B", "C", "D"] },
   { id: "weightPref", opts: ["A", "B", "C", "D"] },
   { id: "balanceFeel", opts: ["A", "B", "C", "D"] },
-  { id: "level2", opts: ["A", "B", "C", "D"] },
-  { id: "injuryDetail", multi: true, showIf: () => ["B", "C"].includes(getAnswer("joints")), opts: ["A", "B", "C"] },
-  { id: "court", opts: ["A", "B", "C"] },
+  { id: "noGos", multi: true, exclusive: ["F"], opts: ["A", "B", "C", "D", "E", "F"] },
+  { id: "growth", opts: ["A", "B", "C"], ordered: true },
   { id: "brand", multi: true, exclusive: ["A"], opts: ["A", "B", "C", "D", "E", "F", "G"] },
-  { id: "budgetFlex", opts: ["A", "B", "C"] },
-  { id: "sweat", opts: ["A", "B", "C"] },
-  { id: "playstyleIcon", opts: ["A", "B", "C", "D"] }
+  { id: "budgetFlex", opts: ["A", "B", "C"], ordered: true }
 ];
 
+// Earlier versions asked for importance on four sliders. Old share links and saved results still carry them.
+const LEGACY_QUESTION_DEFS = ["power", "control", "forgive", "comfort"].map(id => ({ id, range: true }));
+
+// "Label|small print" for options, "short" is the name of a question in the answer list
 const QUESTION_TEXT = {
   de: {
-    level: { title: "Wie viel Padel hast du gespielt?", hint: "Eine \"Session\" ist eine Trainings- oder Spieleinheit auf dem Platz.", opts: { A: "0–5 Sessions", B: "5–20 Sessions", C: "20–50 Sessions", D: "50+ Sessions / Turniere" } },
-    currentRacket: { title: "Welchen Schläger spielst du aktuell?", hint: "Optional — tippe den Namen und wähle ihn aus der Vorschlagsliste. Dein aktueller Schläger dient als Referenz: Was dir daran fehlt, soll dein neuer besser machen. Noch keinen oder nicht in der Liste? Einfach überspringen." },
-    dislikes: { title: "Was stört dich an deinem aktuellen Schläger?", hint: "Wähle alles, was zutrifft — wir suchen gezielt Schläger, die genau hier besser sind als dein jetziger.", opts: { A: "Zu wenig Power", B: "Zu wenig Kontrolle", C: "Zu hart / zu viele Vibrationen", D: "Zu schwer", E: "Zu kopflastig / zu träge", F: "Sweet Spot zu klein", G: "Zu wenig Effet", H: "Zu teuer — der nächste soll günstiger sein", I: "Nichts — ich will einfach etwas Neues" } },
-    likes: { title: "Was magst du an deinem aktuellen Schläger?", hint: "Diese Stärken soll dein neuer Schläger behalten — Modelle, die hier schlechter sind, rutschen nach unten.", opts: { A: "Kontrolle", B: "Power", C: "Komfort", D: "Handling / Leichtigkeit", E: "Die Kopfform", F: "Nichts Besonderes" } },
-    style: { title: "Wie würdest du dein Spiel beschreiben?", hint: "Defensiv = du spielst sicher und wartest auf Fehler des Gegners. Offensiv = du suchst aktiv den Punktgewinn über Smashes und Angriffe.", opts: { A: "Defensiv", B: "Allround", C: "Offensiv" } },
-    position: { title: "Wo spielst du am liebsten?", hint: "Deine bevorzugte Position beeinflusst, wie wichtig Netzspiel (Volleys) gegenüber Defensive (Lobs, Abwehr) für deinen Schläger ist.", opts: { A: "Hinten", B: "Variabel", C: "Gerne am Netz", D: "Sehr offensiv" } },
-    power: { title: "Wie wichtig ist dir Power?", hint: "Power beschreibt, wie viel zusätzliche Schlagkraft dir der Schläger selbst gibt — besonders hilfreich, wenn dir noch die eigene Wucht fehlt." },
-    control: { title: "Wie wichtig ist dir Kontrolle?", hint: "Kontrolle beschreibt, wie präzise du den Ball platzieren kannst — meist wichtiger als Power für ein konstantes Spiel." },
-    forgive: { title: "Wie wichtig ist dir Fehlertoleranz / großer Sweet Spot?", hint: "Der Sweet Spot ist die Zone auf dem Schlägerkopf, die den saubersten Treffer gibt. Ein großer Sweet Spot verzeiht auch Treffer, die nicht perfekt mittig sitzen." },
-    comfort: { title: "Wie wichtig ist dir Komfort?", hint: "Komfort beschreibt, wie wenig Vibration beim Treffer in Arm und Schulter ankommt — wichtig für lange Sessions." },
-    joints: { title: "Hast du manchmal Beschwerden in Ellenbogen, Handgelenk oder Schulter?", hint: "Im Volksmund oft \"Tennisarm\" genannt. Weichere Schläger mit neutraler oder niedriger Balance schonen die Gelenke spürbar mehr als harte Diamond-Schläger.", opts: { A: "Nein, keine Beschwerden", B: "Manchmal, leichte Beschwerden", C: "Ja, regelmäßig" } },
-    weakness: { title: "Wo siehst du aktuell deine größten Schwächen?", hint: "Wähle alles, was zutrifft. Wir gleichen deine Schwächen mit den Eigenschaften des Schlägers aus und geben dir am Ende passende Trainingstipps.", opts: { A: "Power", B: "Kontrolle", C: "Return", D: "Aufschlag", E: "Volley / Netzspiel", F: "Defensive", G: "Timing / Technik", H: "Keine besonderen Schwächen" } },
-    technique: { title: "Wie sauber ist deine Technik?", hint: "Bei noch unsauberer Technik empfehlen wir automatisch weichere, fehlerverzeihendere Schläger mit großem Sweet Spot.", opts: { A: "Noch unsauber", B: "Solide, aber inkonstant", C: "Ziemlich sauber", D: "Sehr sauber" } },
-    sports: { title: "Welche anderen Schlägersportarten hast du schon gespielt?", hint: "Vorerfahrung verbessert oft dein Ballgefühl. Sie fließt ins Kontroll-Matching und in deine persönlichen Tipps ein.", opts: { A: "Keine", B: "Tennis", C: "Badminton", D: "Tischtennis", E: "Squash", F: "Andere" } },
-    frequency: { title: "Wie oft spielst du Padel?", hint: "Je öfter du spielst, desto mehr lohnt sich ein Schläger, der auch bei intensiverem Training mitwächst.", opts: { A: "Seltener als 1x im Monat", B: "1x pro Woche", C: "2–3x pro Woche", D: "4x+ pro Woche / Wettkampf" } },
-    shapePreference: { title: "Kennst du schon deine bevorzugte Kopfform?", hint: "Rund = maximale Kontrolle & großer Sweet Spot. Teardrop = Allround-Mix aus Power & Kontrolle. Diamond = maximale Power, aber kleinerer Sweet Spot und anstrengender für Einsteiger.", opts: { A: "Rund", B: "Teardrop", C: "Diamond", D: "Weiß ich noch nicht" } },
-    noGos: { title: "Gibt es No-Gos für deinen Schläger?", hint: "Alles, was du auf keinen Fall willst — solche Modelle landen ganz unten und tauchen nur auf, wenn wirklich nichts anderes passt. Mehrfachauswahl möglich.", opts: { A: "Keine Diamond-Form", B: "Nichts schwerer als 365 g", C: "Kein harter Kern", D: "Nicht kopflastig", E: "Keine reinen Einsteiger-Modelle", F: "Keine No-Gos" } },
-    growth: { title: "Wie lange soll der Schläger mit dir mitwachsen?", hint: "Falls du dich schnell verbessern willst, empfehlen wir Schläger mit mehr Powerreserven für die Zukunft statt reinen Einsteiger-Modellen.", opts: { A: "Hauptsächlich jetzt", B: "1 Jahr+", C: "1–2 Jahre+", D: "Möglichst lange" } },
-    budget: { title: "Was ist dein maximales Budget?", hint: "Alle Preise sind Richtwerte fürs Matching. Der aktuelle Preis kann über den Link am Ende geprüft werden.", opts: { A: "Unter 100 €", B: "100–130 €", C: "130–150 €", D: "150–180 €", E: "180–220 €", F: "220 €+" } },
-    weightPref: { title: "Bevorzugst du eher leichte oder schwere Schläger?", hint: "Leichtere Schläger (unter 358 g) ermöglichen schnellere Reaktionen am Netz. Schwerere (365 g+) geben mehr Power und Stabilität bei Schmetterbällen.", opts: { A: "Eher leicht", B: "Ausgewogen", C: "Eher schwer", D: "Weiß ich nicht" } },
-    balanceFeel: { title: "Bevorzugst du ein griffiges oder kopflastiges Spielgefühl?", hint: "Griffig (niedrige Balance) = mehr Kontrolle und schnellere Handbewegungen. Kopflastig (hohe Balance) = mehr Power, aber ein trägerer Schwung.", opts: { A: "Griffig (mehr Kontrolle)", B: "Ausgewogen", C: "Kopflastig (mehr Power)", D: "Weiß ich nicht" } },
-    level2: { title: "Auf welchem Niveau spielst du hauptsächlich?", hint: "Dein Wettkampf-Niveau beeinflusst, wie leistungsorientiert dein Schläger sein sollte.", opts: { A: "Hobby / Freizeit", B: "Amateur-Liga", C: "Ambitioniert / Turniere", D: "Leistungssport" } },
-    injuryDetail: { title: "Welche Regionen betreffen deine Beschwerden?", hint: "Schulterprobleme reagieren besonders auf kopflastige Schläger, Handgelenksprobleme auf harte Schläger.", opts: { A: "Ellenbogen", B: "Handgelenk", C: "Schulter" } },
-    court: { title: "Spielst du hauptsächlich Indoor oder Outdoor?", hint: "Outdoor (Wind, Sonne) profitiert oft von etwas mehr Kontrolle und Stabilität. Indoor erlaubt kompromissloseres Powerspiel.", opts: { A: "Outdoor", B: "Indoor", C: "Beides" } },
-    brand: { title: "Hast du bevorzugte Marken?", hint: "Optional, Mehrfachauswahl möglich. Passende Modelle bekommen einen kleinen Bonus, aber Performance bleibt wichtiger als Marke.", opts: { A: "Keine Präferenz", B: "NOX", C: "Bullpadel", D: "HEAD", E: "Adidas", F: "Babolat", G: "Andere" } },
-    budgetFlex: { title: "Würdest du für den perfekten Schläger auch etwas mehr zahlen?", hint: "Falls ja, lockern wir dein Budget-Limit leicht, um dir auch knapp darüber liegende Top-Modelle zu zeigen.", opts: { A: "Nein, strikt bei meinem Budget bleiben", B: "Ja, bis zu 20 € mehr", C: "Ja, bis zu 40 € mehr" } },
-    sweat: { title: "Wie stark schwitzt du an den Händen?", hint: "Entscheidet, welches Griffband zu dir passt: Bei feuchten Händen hilft ein saugfähiges Overgrip, bei trockenen Händen ein griffiges (tacky).", opts: { A: "Stark", B: "Normal", C: "Kaum" } },
-    playstyleIcon: { title: "Welcher Spielstil inspiriert dich am meisten?", hint: "Nur für den Vibe — hilft uns, zwischen ähnlich guten Empfehlungen die passende Note zu treffen.", opts: { A: "Kontrollierter Allrounder", B: "Aggressiver Power-Spieler", C: "Geduldiger Verteidiger", D: "Kreativer Netzspieler" } }
+    level: { short: "Niveau", title: "Was trifft auf dein Spiel zu?", hint: "Nimm die Stufe, die du im Match wirklich spielst, nicht deinen besten Tag. Im Zweifel die niedrigere.", opts: { A: "Ich fange gerade an|Playtomic etwa 0–1", B: "Ruhige Ballwechsel klappen, bei Tempo wird es schwierig|Playtomic etwa 1,5–2", C: "Ich kann die meisten Schläge, mache aber noch viele Fehler|Playtomic etwa 2,5–3,5", D: "Ich spiele mit Tempo und setze den Ball dahin, wo ich will|Playtomic etwa 4–4,5", E: "Ich spiele auf hohem Niveau, auch in Liga oder Turnieren|Playtomic ab 5" } },
+    technique: { short: "Treffsicherheit", title: "Wie oft triffst du den Ball mitten auf dem Schläger?", hint: "Denk an ein normales Match. Wer oft neben der Mitte trifft, braucht einen größeren Sweet Spot, also eine größere Zone für saubere Treffer.", opts: { A: "Eher selten, viele Bälle sterben ab", B: "Ungefähr jeden zweiten", C: "Meistens", D: "Fast immer, auch unter Druck" } },
+    currentRacket: { short: "Jetziger Schläger", title: "Welchen Schläger spielst du gerade?", hint: "Dein jetziger Schläger ist der beste Vergleich: Was dir daran fehlt, soll der neue besser machen." },
+    dislikes: { short: "Stört dich", title: "Was stört dich an deinem jetzigen Schläger?", hint: "Wähle alles, was zutrifft. Wir suchen Schläger, die genau hier besser sind.", opts: { A: "Zu wenig Power", B: "Zu wenig Kontrolle", C: "Zu hart, zu viele Vibrationen", D: "Zu schwer", E: "Zu träge, zu kopflastig", F: "Sweet Spot zu klein", G: "Zu wenig Effet", H: "Zu teuer, der nächste soll günstiger sein", I: "Nichts, ich will etwas Neues" } },
+    likes: { short: "Soll bleiben", title: "Was soll auf jeden Fall so bleiben?", hint: "Schläger, die hier schlechter sind als dein jetziger, rutschen nach unten.", opts: { A: "Die Kontrolle", B: "Die Power", C: "Der Komfort", D: "Die Wendigkeit", E: "Die Kopfform", F: "Nichts Bestimmtes" } },
+    position: { short: "Rolle", title: "Welche Rolle spielst du im Doppel?", hint: "Davon hängt ab, ob dein Schläger eher präzise, schnell oder kraftvoll sein soll.", opts: { A: "Ich halte hinten den Ball im Spiel und warte auf Fehler", B: "Mal hinten, mal vorne, je nach Partner", C: "Ich mache am Netz Druck mit Volleys", D: "Ich beende Punkte mit Smash und Víbora" } },
+    weakness: { short: "Punktverluste", title: "Wo lässt du gerade Punkte liegen?", hint: "Am besten nur die ein oder zwei wichtigsten. Wir suchen einen Schläger, der genau dort hilft.", opts: { A: "Meine Smashes gehen nicht durch", B: "Meine Bälle fliegen zu lang oder ins Aus", E: "Am Netz bin ich zu spät dran", F: "Von hinten bekomme ich den Ball nicht lang genug raus", I: "Bei Bandeja und Víbora fehlt mir Effet", H: "Nichts davon" }, tags: { A: "Smash", B: "Länge und Genauigkeit", E: "Tempo am Netz", F: "Verteidigung von hinten", I: "Effet" } },
+    swing: { short: "Schwung", title: "Woher kommt das Tempo in deinen Schlägen?", hint: "Balltempo entsteht vor allem durch deinen Schwung. Wer viel davon mitbringt, braucht vom Schläger eher Kontrolle. Wer kurz schlägt, profitiert von einem, der leicht zu beschleunigen ist.", opts: { A: "Ich schlage kurz und locker, der Schläger soll mithelfen", B: "Von beidem etwas", C: "Ich schwinge lang und schnell, das Tempo bringe ich selbst mit" } },
+    arm: { short: "Schlagarm", title: "Wie fühlt sich dein Schlagarm nach 90 Minuten an?", hint: "Daraus leiten wir dein Zielgewicht ab. Körpergröße oder Gewicht musst du dafür nicht angeben.", opts: { A: "Schwer und müde, ich werde langsamer", B: "Ich merke ihn, aber es geht", C: "Ganz normal", D: "Frisch, ich mag Gewicht im Schläger" } },
+    joints: { short: "Beschwerden", title: "Hast du Beschwerden in Ellenbogen, Handgelenk oder Schulter?", hint: "Dann suchen wir zuerst leichtere und danach weichere Schläger. Einen Arztbesuch ersetzt das nicht.", opts: { A: "Nein", B: "Manchmal, eher leicht", C: "Ja, regelmäßig" } },
+    injuryDetail: { short: "Betroffene Stelle", title: "Wo sitzen die Beschwerden?", hint: "Bei der Schulter achten wir stärker auf wenig Kopflast, bei Ellenbogen und Handgelenk stärker auf einen weichen Kern.", opts: { A: "Ellenbogen", B: "Handgelenk", C: "Schulter" } },
+    frequency: { short: "Spielzeit", title: "Wie oft spielst du?", hint: "Viel Spielzeit belastet den Arm stärker. Dann zählt Komfort für uns mehr.", opts: { A: "Ein paar Mal im Monat oder seltener", B: "Etwa 1x pro Woche", C: "2–3x pro Woche", D: "4x pro Woche oder öfter" } },
+    duelPower: { short: "Power oder Kontrolle", title: "Was ist dir wichtiger?", hint: "Beides zugleich geht selten. Tippe auf den Punkt, der zu dir passt.", left: "Power|Smashes sollen durchgehen, auch wenn mal einer zu lang wird", right: "Kontrolle|Bälle sollen landen, wo ich hinziele, auch wenn sie langsamer sind" },
+    duelFeel: { short: "Weich oder direkt", title: "Wie soll sich der Treffer anfühlen?", hint: "Reine Gefühlssache: Messungen zeigen, dass ein harter Kern den Ball kaum schneller macht.", left: "Weich und gedämpft|Angenehm für den Arm, dafür etwas indirekter", right: "Hart und direkt|Klare Rückmeldung bei jedem Treffer, dafür mehr Vibration" },
+    duelSpeed: { short: "Wendig oder stabil", title: "Wie soll der Schläger in der Hand liegen?", hint: "Ein leichter Schläger ist schneller am Ball, ein schwerer lässt sich beim Treffer weniger wegdrücken.", left: "Leicht und wendig|Schnelle Reaktionen am Netz, weniger Wucht", right: "Schwer und stabil|Mehr Masse hinter dem Ball, dafür träger" },
+    budget: { short: "Budget", title: "Was ist dein maximales Budget?", hint: "Schläger über deinem Limit landen nicht in den Top 3, solange genug passende darunter liegen.", opts: { A: "Unter 100 €", B: "100–130 €", C: "130–150 €", D: "150–180 €", E: "180–220 €", F: "220 €+" } },
+    shapePreference: { short: "Kopfform", title: "Hast du eine Lieblings-Kopfform?", hint: "Rund verzeiht am meisten. Teardrop liegt in der Mitte. Diamond bringt mehr Wucht über Kopf, verzeiht aber weniger.", opts: { A: "Rund", B: "Teardrop", C: "Diamond", D: "Nein, entscheidet ihr" } },
+    weightPref: { short: "Wunschgewicht", title: "Weißt du schon, welches Gewicht dir liegt?", hint: "Ohne Angabe nehmen wir das Zielgewicht aus deinen Antworten.", opts: { A: "Leicht, unter 358 g", B: "Mittel, 358–365 g", C: "Schwer, über 365 g", D: "Nein, entscheidet ihr" } },
+    balanceFeel: { short: "Balance", title: "Welche Balance magst du?", hint: "Grifflastig fühlt sich wendiger an, kopflastig bringt mehr Schwung in den Smash.", opts: { A: "Grifflastig", B: "Ausgewogen", C: "Kopflastig", D: "Nein, entscheidet ihr" } },
+    noGos: { short: "No-Gos", title: "Gibt es etwas, das du auf keinen Fall willst?", hint: "Solche Schläger tauchen nur auf, wenn wirklich nichts anderes passt.", opts: { A: "Keine Diamond-Form", B: "Nichts über 365 g", C: "Kein harter Kern", D: "Nicht kopflastig", E: "Keine reinen Einsteiger-Modelle", F: "Keine No-Gos" } },
+    growth: { short: "Mitwachsen", title: "Soll der Schläger zu heute passen oder mitwachsen?", hint: "Ein Schläger zum Hineinwachsen ist anspruchsvoller. Das lohnt sich nur, wenn du viel spielst oder trainierst.", opts: { A: "Er soll zu meinem Spiel von heute passen", B: "Eine gute Mitte", C: "Er soll mitwachsen, ich trainiere viel" } },
+    brand: { short: "Marken", title: "Hast du Lieblingsmarken?", hint: "Passende Modelle bekommen einen kleinen Bonus. Was zu deinem Spiel passt, zählt mehr.", opts: { A: "Nein", B: "NOX", C: "Bullpadel", D: "HEAD", E: "Adidas", F: "Babolat", G: "Andere" } },
+    budgetFlex: { short: "Spielraum", title: "Darf es für einen besser passenden Schläger etwas mehr sein?", hint: "Dann heben wir dein Limit um diesen Betrag an.", opts: { A: "Nein, das Limit gilt", B: "Bis zu 20 € mehr", C: "Bis zu 40 € mehr" } }
   },
   en: {
-    level: { title: "How much padel have you played?", hint: "A \"session\" is one training or match session on court.", opts: { A: "0–5 sessions", B: "5–20 sessions", C: "20–50 sessions", D: "50+ sessions / tournaments" } },
-    currentRacket: { title: "Which racket do you play right now?", hint: "Optional — type the name and pick it from the suggestions. Your current racket becomes the reference: whatever it lacks, your new one should do better. No racket yet or not listed? Just skip." },
-    dislikes: { title: "What bothers you about your current racket?", hint: "Pick everything that applies — we specifically look for rackets that are better than yours in exactly these areas.", opts: { A: "Not enough power", B: "Not enough control", C: "Too hard / too much vibration", D: "Too heavy", E: "Too head-heavy / sluggish", F: "Sweet spot too small", G: "Not enough spin", H: "Too expensive — next one should be cheaper", I: "Nothing — I just want something new" } },
-    likes: { title: "What do you like about your current racket?", hint: "Your new racket should keep these strengths — models that are worse here drop down the list.", opts: { A: "Control", B: "Power", C: "Comfort", D: "Handling / lightness", E: "The head shape", F: "Nothing in particular" } },
-    style: { title: "How would you describe your game?", hint: "Defensive = you play safe and wait for your opponent's mistakes. Offensive = you actively look to win the point via smashes and attacks.", opts: { A: "Defensive", B: "All-round", C: "Offensive" } },
-    position: { title: "Where do you like to play?", hint: "Your preferred position affects how important net play (volleys) is versus defense (lobs, retrieving) for your racket.", opts: { A: "Back", B: "Variable", C: "Love the net", D: "Very offensive" } },
-    power: { title: "How important is power to you?", hint: "Power describes how much extra hitting force the racket itself gives you — especially helpful if you're still lacking your own." },
-    control: { title: "How important is control to you?", hint: "Control describes how precisely you can place the ball — usually more important than power for consistent play." },
-    forgive: { title: "How important is forgiveness / a big sweet spot to you?", hint: "The sweet spot is the zone on the racket face that gives the cleanest hit. A large sweet spot also forgives hits that aren't perfectly centered." },
-    comfort: { title: "How important is comfort to you?", hint: "Comfort describes how little vibration reaches your arm and shoulder on impact — important for long sessions." },
-    joints: { title: "Do you sometimes have discomfort in your elbow, wrist or shoulder?", hint: "Often called \"tennis elbow\". Softer rackets with a neutral or low balance are noticeably gentler on your joints than hard diamond rackets.", opts: { A: "No discomfort", B: "Sometimes, mild discomfort", C: "Yes, regularly" } },
-    weakness: { title: "Where do you currently see your biggest weaknesses?", hint: "Pick everything that applies. We match your weaknesses against the racket's traits and give you matching training tips at the end.", opts: { A: "Power", B: "Control", C: "Return", D: "Serve", E: "Volley / net play", F: "Defense", G: "Timing / technique", H: "No particular weaknesses" } },
-    technique: { title: "How clean is your technique?", hint: "If your technique is still rough, we automatically recommend softer, more forgiving rackets with a big sweet spot.", opts: { A: "Still rough", B: "Solid but inconsistent", C: "Pretty clean", D: "Very clean" } },
-    sports: { title: "Which other racket sports have you already played?", hint: "Prior experience often improves your ball feel. It feeds into your control matching and your personal tips.", opts: { A: "None", B: "Tennis", C: "Badminton", D: "Table tennis", E: "Squash", F: "Other" } },
-    frequency: { title: "How often do you play padel?", hint: "The more often you play, the more a racket that grows with more intense training pays off.", opts: { A: "Less than once a month", B: "Once a week", C: "2–3x a week", D: "4x+ a week / competitive" } },
-    shapePreference: { title: "Do you already know your preferred head shape?", hint: "Round = maximum control & big sweet spot. Teardrop = all-round mix of power & control. Diamond = maximum power, but a smaller sweet spot and more demanding for beginners.", opts: { A: "Round", B: "Teardrop", C: "Diamond", D: "Don't know yet" } },
-    noGos: { title: "Any no-gos for your racket?", hint: "Anything you definitely don't want — those models drop to the bottom and only appear if nothing else fits. Multiple selections possible.", opts: { A: "No diamond shape", B: "Nothing heavier than 365 g", C: "No hard core", D: "Not head-heavy", E: "No pure beginner models", F: "No no-gos" } },
-    growth: { title: "How long should the racket grow with you?", hint: "If you want to improve quickly, we recommend rackets with more power reserves for the future instead of pure beginner models.", opts: { A: "Mainly for now", B: "1 year+", C: "1–2 years+", D: "As long as possible" } },
-    budget: { title: "What's your maximum budget?", hint: "All prices are reference values for matching. The current price can be checked via the link at the end.", opts: { A: "Under €100", B: "€100–130", C: "€130–150", D: "€150–180", E: "€180–220", F: "€220+" } },
-    weightPref: { title: "Do you prefer lighter or heavier rackets?", hint: "Lighter rackets (under 358 g) allow faster reactions at the net. Heavier ones (365 g+) give more power and stability on smashes.", opts: { A: "Lighter", B: "Balanced", C: "Heavier", D: "Don't know" } },
-    balanceFeel: { title: "Do you prefer a handle-light or head-heavy feel?", hint: "Handle-light (low balance) = more control and faster hand movement. Head-heavy (high balance) = more power, but a slower swing.", opts: { A: "Handle-light (more control)", B: "Balanced", C: "Head-heavy (more power)", D: "Don't know" } },
-    level2: { title: "What level do you mainly play at?", hint: "Your competitive level affects how performance-oriented your racket should be.", opts: { A: "Hobby / recreational", B: "Amateur league", C: "Ambitious / tournaments", D: "Competitive sport" } },
-    injuryDetail: { title: "Which regions are affected by your discomfort?", hint: "Shoulder issues react especially to head-heavy rackets, wrist issues to hard rackets.", opts: { A: "Elbow", B: "Wrist", C: "Shoulder" } },
-    court: { title: "Do you mainly play indoor or outdoor?", hint: "Outdoor (wind, sun) often benefits from a bit more control and stability. Indoor allows more uncompromising power play.", opts: { A: "Outdoor", B: "Indoor", C: "Both" } },
-    brand: { title: "Do you have preferred brands?", hint: "Optional, multiple selections possible. Matching models get a small bonus, but performance still matters more than brand.", opts: { A: "No preference", B: "NOX", C: "Bullpadel", D: "HEAD", E: "Adidas", F: "Babolat", G: "Other" } },
-    budgetFlex: { title: "Would you pay a bit more for the perfect racket?", hint: "If yes, we loosen your budget limit slightly to also show top models just above it.", opts: { A: "No, stick strictly to my budget", B: "Yes, up to €20 more", C: "Yes, up to €40 more" } },
-    sweat: { title: "How much do your hands sweat?", hint: "Decides which overgrip suits you: absorbent overgrips help with sweaty hands, tacky ones with dry hands.", opts: { A: "A lot", B: "Normal", C: "Barely" } },
-    playstyleIcon: { title: "Which playing style inspires you the most?", hint: "Just for the vibe — helps us pick the right note between similarly good recommendations.", opts: { A: "Controlled all-rounder", B: "Aggressive power player", C: "Patient defender", D: "Creative net player" } }
+    level: { short: "Level", title: "Which of these describes your game?", hint: "Pick the level you really play in a match, not your best day. If in doubt, take the lower one.", opts: { A: "I'm just starting out|Playtomic around 0–1", B: "Slow rallies work, pace gets difficult|Playtomic around 1.5–2", C: "I have most of the shots but still make many errors|Playtomic around 2.5–3.5", D: "I play with pace and put the ball where I want it|Playtomic around 4–4.5", E: "I play at a high level, including leagues or tournaments|Playtomic 5 and up" } },
+    technique: { short: "Clean hits", title: "How often do you hit the ball in the middle of the racket?", hint: "Think of a normal match. If you often miss the middle, you need a bigger sweet spot, the zone that gives a clean hit.", opts: { A: "Rarely, many balls die on the racket", B: "About every second one", C: "Most of the time", D: "Almost always, even under pressure" } },
+    currentRacket: { short: "Current racket", title: "Which racket do you play right now?", hint: "Your current racket is the best comparison: whatever it lacks, the new one should do better." },
+    dislikes: { short: "Bothers you", title: "What bothers you about your current racket?", hint: "Pick everything that applies. We look for rackets that are better in exactly these areas.", opts: { A: "Not enough power", B: "Not enough control", C: "Too hard, too much vibration", D: "Too heavy", E: "Too sluggish, too head-heavy", F: "Sweet spot too small", G: "Not enough spin", H: "Too expensive, the next one should cost less", I: "Nothing, I just want something new" } },
+    likes: { short: "Should stay", title: "What should definitely stay the same?", hint: "Rackets that are worse than yours in these areas drop down the list.", opts: { A: "The control", B: "The power", C: "The comfort", D: "The handling", E: "The head shape", F: "Nothing in particular" } },
+    position: { short: "Role", title: "What is your role in doubles?", hint: "It decides whether your racket should be precise, quick or powerful.", opts: { A: "I keep the ball in play from the back and wait for errors", B: "Back or front, depending on my partner", C: "I build pressure at the net with volleys", D: "I finish points with smash and víbora" } },
+    weakness: { short: "Lost points", title: "Where do you lose points at the moment?", hint: "Ideally only the one or two that matter most. We look for a racket that helps right there.", opts: { A: "My smashes don't get through", B: "My balls fly long or out", E: "I'm late at the net", F: "From the back I can't get the ball deep enough", I: "My bandeja and víbora lack spin", H: "None of these" }, tags: { A: "Smash", B: "Length and accuracy", E: "Speed at the net", F: "Defence from the back", I: "Spin" } },
+    swing: { short: "Swing", title: "Where does the pace in your shots come from?", hint: "Ball speed mostly comes from your swing. If you bring a lot of it, you need control from the racket. If you hit short, you benefit from one that is easy to accelerate.", opts: { A: "I hit short and relaxed, the racket should help", B: "A bit of both", C: "I swing long and fast, I bring the pace myself" } },
+    arm: { short: "Hitting arm", title: "How does your hitting arm feel after 90 minutes?", hint: "This gives us your target weight. You don't have to enter your height or body weight.", opts: { A: "Heavy and tired, I get slower", B: "I notice it, but it's fine", C: "Completely normal", D: "Fresh, I like some weight in a racket" } },
+    joints: { short: "Discomfort", title: "Do you have discomfort in your elbow, wrist or shoulder?", hint: "If so, we look for lighter rackets first and softer ones second. It doesn't replace seeing a doctor.", opts: { A: "No", B: "Sometimes, rather mild", C: "Yes, regularly" } },
+    injuryDetail: { short: "Affected area", title: "Where is the discomfort?", hint: "For the shoulder we pay more attention to low head weight, for elbow and wrist more to a soft core.", opts: { A: "Elbow", B: "Wrist", C: "Shoulder" } },
+    frequency: { short: "Playing time", title: "How often do you play?", hint: "A lot of playing time puts more load on your arm, so comfort counts more.", opts: { A: "A few times a month or less", B: "About once a week", C: "2–3 times a week", D: "4 times a week or more" } },
+    duelPower: { short: "Power or control", title: "What matters more to you?", hint: "You rarely get both at once. Tap the point that suits you.", left: "Power|Smashes should get through, even if one flies long", right: "Control|Balls should land where I aim, even if they are slower" },
+    duelFeel: { short: "Soft or direct", title: "How should a hit feel?", hint: "Purely a matter of feel: measurements show that a hard core barely makes the ball faster.", left: "Soft and dampened|Easy on the arm, but a little less direct", right: "Hard and direct|Clear feedback on every hit, but more vibration" },
+    duelSpeed: { short: "Quick or stable", title: "How should the racket sit in your hand?", hint: "A light racket gets to the ball faster, a heavy one is pushed back less on contact.", left: "Light and quick|Fast reactions at the net, less punch", right: "Heavy and stable|More mass behind the ball, but slower" },
+    budget: { short: "Budget", title: "What is your maximum budget?", hint: "Rackets above your limit stay out of the top 3 as long as enough good matches cost less.", opts: { A: "Under €100", B: "€100–130", C: "€130–150", D: "€150–180", E: "€180–220", F: "€220+" } },
+    shapePreference: { short: "Head shape", title: "Do you have a favourite head shape?", hint: "Round forgives the most. Teardrop sits in the middle. Diamond adds punch overhead but forgives less.", opts: { A: "Round", B: "Teardrop", C: "Diamond", D: "No, you decide" } },
+    weightPref: { short: "Preferred weight", title: "Do you already know which weight suits you?", hint: "Without an answer we use the target weight from your other answers.", opts: { A: "Light, under 358 g", B: "Medium, 358–365 g", C: "Heavy, over 365 g", D: "No, you decide" } },
+    balanceFeel: { short: "Balance", title: "Which balance do you like?", hint: "Handle-heavy feels quicker, head-heavy adds momentum to the smash.", opts: { A: "Handle-heavy", B: "Balanced", C: "Head-heavy", D: "No, you decide" } },
+    noGos: { short: "No-gos", title: "Is there anything you definitely don't want?", hint: "Rackets like that only show up if nothing else fits.", opts: { A: "No diamond shape", B: "Nothing over 365 g", C: "No hard core", D: "Not head-heavy", E: "No pure beginner models", F: "No no-gos" } },
+    growth: { short: "Room to grow", title: "Should the racket fit today or grow with you?", hint: "A racket to grow into is more demanding. It only pays off if you play or train a lot.", opts: { A: "It should fit my game today", B: "A good middle ground", C: "It should grow with me, I train a lot" } },
+    brand: { short: "Brands", title: "Do you have favourite brands?", hint: "Matching models get a small bonus. What suits your game counts more.", opts: { A: "No", B: "NOX", C: "Bullpadel", D: "HEAD", E: "Adidas", F: "Babolat", G: "Other" } },
+    budgetFlex: { short: "Flexibility", title: "Can a better match cost a little more?", hint: "If so, we raise your limit by this amount.", opts: { A: "No, the limit stands", B: "Up to €20 more", C: "Up to €40 more" } }
   }
 };
+
+const optionLabel = (id, key) => (questionText(id).opts[key] || "").split("|")[0];
 
 function questionText(id) {
   return QUESTION_TEXT[LANG][id];
@@ -1156,11 +1325,9 @@ function setLang(lang) {
   renderResume();
   applyStaticTranslations();
   if (!getElement("quiz").classList.contains("hidden")) {
-    const range = getElement("range");
-    const pendingRange = range && range.value;
     const typedRacket = getElement("racketSearchInput") && getElement("racketSearchInput").value;
     renderQuestion({ animate: false });
-    if (pendingRange) { getElement("range").value = pendingRange; getElement("rv").textContent = pendingRange; }
+    if (editing) resultsNeedRerender = true;
     if (typedRacket && getElement("racketSearchInput")) { getElement("racketSearchInput").value = typedRacket; getElement("racketSearchInput").oninput(); }
   } else if (!getElement("results").classList.contains("hidden")) {
     const scrollY = window.scrollY;
@@ -1239,6 +1406,10 @@ window.addEventListener("popstate", event => {
     return;
   }
   const screen = (event.state && event.state.screen) || "hero";
+  if (editing) { // left with the back button: keep the old answers
+    answers = editing.backup;
+    editing = null;
+  }
   const browseOpen = !getElement("browseSection").classList.contains("hidden");
   if (screen === "browse") {
     if (!browseOpen) openBrowse({ fromHistory: true });
@@ -1247,6 +1418,16 @@ window.addEventListener("popstate", event => {
   if (browseOpen) closeBrowse({ fromHistory: true });
   if (screen === "results" && lastResults) {
     showScreen("results");
+    if (resultsNeedRerender) {
+      resultsNeedRerender = false;
+      showResults();
+    }
+    if (topBeforeEdit) {
+      const top = lastResults.topThree[0].name;
+      showToast(t(top === topBeforeEdit ? "answers.sameTop" : "answers.newTop")(top));
+      topBeforeEdit = "";
+      setTimeout(() => window.scrollTo(0, 0), 60); // after the browser has restored the old position
+    }
   } else if (screen === "quiz" && getVisibleQuestions()[currentQuestion]) {
     showScreen("quiz");
     renderQuestion();
@@ -1317,7 +1498,11 @@ function startTest(mode, draft) {
   testMode = mode;
   activeQuestions = questionsFor(mode);
   answers = draft ? draft.a : {};
-  currentQuestion = draft ? Math.min(draft.q, getVisibleQuestions().length - 1) : 0;
+  editing = null;
+  getElement("livePicks").querySelector(".live-row").innerHTML = "";
+  // Continue at the first open question, which also covers drafts from an earlier version of the quiz
+  const open = getVisibleQuestions().findIndex(def => answers[def.id] === undefined);
+  currentQuestion = draft ? Math.min(draft.q, open < 0 ? getVisibleQuestions().length - 1 : open) : 0;
   resultsRecorded = false;
   isSharedView = false;
   partnerStage = "idle";
@@ -1341,51 +1526,73 @@ function playCardAnimation() {
 
 let answerLockUntil = 0; // swallows an accidental double tap that would also answer the next question
 
+// Options that need the ratings of the current racket are hidden when it is not in the finder
+const visibleOptions = def => (def.needsKnownRacket && !findRacketByName(getAnswer("currentRacket"))
+  ? def.opts.filter(key => !def.needsKnownRacket.includes(key)) : def.opts);
+
+const splitLabel = text => {
+  const [label, small] = text.split("|");
+  return { label, small };
+};
+
+// Answer buttons shared by the quiz and the partner check; pick and toggle are the names of the click handlers
+function answerButtons(def, value, pick, toggle) {
+  const text = questionText(def.id);
+  if (def.duel) {
+    const sides = [splitLabel(text.left), splitLabel(text.right)];
+    const words = [t("duel.clear"), t("duel.rather"), t("duel.both"), t("duel.rather"), t("duel.clear")];
+    const card = (side, key) => `<button type="button" class="duel-side${value && (value < 3) === (key === 1) && value !== 3 ? " leading" : ""}" onclick="${pick}(${key})"><b>${side.label}</b><span>${side.small}</span></button>`;
+    return `<div class="duel">${card(sides[0], 1)}${card(sides[1], 5)}</div>
+      <div class="duel-scale" role="group" aria-label="${text.title}">${words.map((word, i) => {
+        const key = i + 1;
+        const side = key < 3 ? sides[0].label : key > 3 ? sides[1].label : "";
+        return `<button type="button" class="duel-step${value === key ? " selected" : ""}" data-key="${key}" aria-pressed="${value === key}" aria-label="${side ? `${word} ${side}` : word}" onclick="${pick}(${key})"><i aria-hidden="true"></i><span>${word}</span></button>`;
+      }).join("")}</div>`;
+  }
+  const selected = Array.isArray(value) ? value : [value];
+  return `<div class="options">${visibleOptions(def).map(key => {
+    const isSelected = selected.includes(key);
+    const { label, small } = splitLabel(text.opts[key]);
+    const body = `<span>${label}${small ? `<small>${small}</small>` : ""}</span>`;
+    return def.multi
+      ? `<button type="button" class="option option-multi${isSelected ? " selected" : ""}" aria-pressed="${isSelected}" data-key="${key}" onclick="${toggle}('${key}')"><span class="check" aria-hidden="true"></span>${body}</button>`
+      : `<button type="button" class="option${isSelected ? " selected" : ""}" aria-pressed="${isSelected}" data-key="${key}" onclick="${pick}('${key}')">${body}</button>`;
+  }).join("")}</div>`;
+}
+
 function renderQuestion(options = {}) {
-  saveDraft();
+  if (!editing) saveDraft();
   const animate = options.animate !== false;
   const questions = getVisibleQuestions();
   const def = questions[currentQuestion];
   const text = questionText(def.id);
-  getElement("stepLabel").textContent = `${currentQuestion + 1} / ${questions.length}`;
-  const progressPercent = Math.round((currentQuestion + 1) / questions.length * 100);
-  getElement("progressPct").textContent = progressPercent + "%";
+  const progressPercent = editing ? 100 : Math.round((currentQuestion + 1) / questions.length * 100);
+  getElement("stepLabel").textContent = editing ? t("edit.label") : `${currentQuestion + 1} / ${questions.length}`;
+  getElement("progressPct").textContent = editing ? "" : progressPercent + "%";
   getElement("bar").style.width = progressPercent + "%";
   getElement("progressBar").setAttribute("aria-valuenow", progressPercent);
 
-  let html = `<div class="eyebrow">${t("q.frage")} ${currentQuestion + 1}${def.multi ? t("q.multiTag") : ""}</div><h2>${text.title}</h2>`;
+  let html = `<div class="eyebrow">${editing ? text.short : `${t("q.frage")} ${currentQuestion + 1}`}${def.multi ? t("q.multiTag") : ""}</div><h2>${text.title}</h2>`;
   if (text.hint) html += `<p class="hint">${text.hint}</p>`;
-  const backButton = currentQuestion > 0
-    ? `<button class="secondary" onclick="goToPrevious()">${t("q.back")}</button>`
-    : `<span></span>`;
+  const backButton = editing
+    ? `<button class="secondary" onclick="cancelEdit()">${t("edit.cancel")}</button>`
+    : currentQuestion > 0
+      ? `<button class="secondary" onclick="goToPrevious()">${t("q.back")}</button>`
+      : `<span></span>`;
 
-  if (def.range) {
-    const currentValue = answers[def.id] || 5;
-    html += `<div class="range-value" id="rv">${currentValue}</div>`;
-    html += `<input class="range" id="range" type="range" min="1" max="10" value="${currentValue}" aria-label="${text.title} — ${t("q.rangeAria")}">`;
-    html += `<div class="actions">${backButton}<button class="primary" onclick="submitRange()">${t("q.next")}</button></div>`;
-  } else if (def.racketSearch) {
+  if (def.racketSearch) {
     const current = findRacketByName(answers[def.id]);
     html += `<input type="text" id="racketSearchInput" class="text-input" value="${current ? current.name : ""}" placeholder="${t("current.placeholder")}" aria-label="${t("current.placeholder")}" autocomplete="off">`;
     html += `<div id="racketSuggestions" class="suggestions"></div>`;
     html += `<p class="hint racket-search-status" id="racketSearchStatus"></p>`;
-    html += `<div class="actions">${backButton}<button class="secondary" onclick="skipRacketSearch()">${t("q.skip")}</button><button class="primary" id="racketSearchNext" onclick="submitRacketSearch()">${t("q.next")}</button></div>`;
-  } else if (def.multi) {
-    const selected = getList(def.id);
-    html += `<div class="options">`;
-    html += def.opts.map(key => {
-      const isSelected = selected.includes(key);
-      return `<button class="option option-multi${isSelected ? " selected" : ""}" aria-pressed="${isSelected}" data-key="${key}" onclick="toggleAnswer('${key}')"><span class="check" aria-hidden="true"></span>${text.opts[key]}</button>`;
-    }).join("");
-    html += `</div>`;
-    html += `<div class="actions">${backButton}<button class="primary" onclick="goToNext()"${selected.length ? "" : " disabled"}>${t("q.next")}</button></div>`;
+    html += `<div class="options racket-choice">${["none", "other"].map(key => `<button type="button" class="option${answers[def.id] === key ? " selected" : ""}" aria-pressed="${answers[def.id] === key}" onclick="setCurrentRacket('${key}')"><span>${t("current." + key)}<small>${t(`current.${key}Hint`)}</small></span></button>`).join("")}</div>`;
+    html += `<div class="actions">${backButton}<button class="primary" id="racketSearchNext" onclick="submitRacketSearch()">${t("q.next")}</button></div>`;
   } else {
-    html += `<div class="options">`;
-    html += def.opts.map(key =>
-      `<button class="option${answers[def.id] === key ? " selected" : ""}" aria-pressed="${answers[def.id] === key}" data-key="${key}" onclick="chooseAnswer('${key}')">${key}) ${text.opts[key]}</button>`
-    ).join("");
-    html += `</div>`;
-    html += `<div class="actions">${backButton}</div>`;
+    const value = answers[def.id];
+    html += answerButtons(def, value, "chooseAnswer", "toggleAnswer");
+    const next = def.multi || (value !== undefined && !editing)
+      ? `<button class="primary" onclick="goToNext()"${!def.multi || getList(def.id).length ? "" : " disabled"}>${t(editing ? "edit.save" : "q.next")}</button>` : "";
+    html += `<div class="actions">${backButton}${next}</div>`;
   }
 
   const card = getElement("questionCard");
@@ -1418,12 +1625,33 @@ function renderQuestion(options = {}) {
     input.onkeydown = e => { if (e.key === "Enter") submitRacketSearch(); };
     update();
   }
+  renderLivePicks();
+}
 
-  if (def.range) {
-    getElement("range").oninput = e => {
-      getElement("rv").textContent = e.target.value;
-    };
-  }
+// The three rackets that lead with the answers given so far. Tiles that stay in the lead keep their
+// element, so only a newcomer fades in.
+function renderLivePicks() {
+  const box = getElement("livePicks");
+  const show = Object.keys(answers).length >= 2;
+  box.classList.toggle("hidden", !show);
+  if (!show) return;
+  box.querySelector(".live-title").textContent = t("live.title");
+  const row = box.querySelector(".live-row");
+  const tiles = [...row.children];
+  const isFirst = !tiles.length;
+  row.append(...computeTopThree().map(racket => {
+    const known = tiles.find(tile => tile.dataset.name === racket.name);
+    if (known) {
+      known.classList.remove("is-new");
+      return known;
+    }
+    const tile = document.createElement("div");
+    tile.className = isFirst ? "live-pick" : "live-pick is-new";
+    tile.dataset.name = racket.name;
+    tile.innerHTML = `${racketImageBlock(racket)}<span>${racket.name}</span>`;
+    return tile;
+  }));
+  while (row.children.length > 3) row.firstElementChild.remove();
 }
 
 // Tappable suggestions with photo, because native datalists are missing or clumsy on phones
@@ -1448,7 +1676,7 @@ function renderSuggestions(input, container, onPick) {
 document.addEventListener("keydown", event => {
   if (event.ctrlKey || event.metaKey || event.altKey || event.repeat || /^(INPUT|SELECT|TEXTAREA)$/.test(event.target.tagName)) return;
   if (getElement("quiz").classList.contains("hidden")) return;
-  const option = getElement("questionCard").querySelector(`.option[data-key="${event.key.toUpperCase().replace(/[^A-Z]/g, "")}"]`);
+  const option = getElement("questionCard").querySelector(`[data-key="${event.key.toUpperCase().replace(/[^A-Z1-5]/g, "")}"]`);
   if (option) option.click();
 });
 
@@ -1474,27 +1702,68 @@ function toggleAnswer(choice) {
   renderQuestion({ animate: false, focusKey: choice });
 }
 
+function setCurrentRacket(value) {
+  if (Date.now() < answerLockUntil) return;
+  answerLockUntil = Date.now() + 250;
+  answers.currentRacket = value;
+  if (value === "none") {
+    delete answers.dislikes;
+    delete answers.likes;
+  } else {
+    // Drop picks whose option no longer exists for an unknown racket
+    activeQuestions.filter(def => def.needsKnownRacket && answers[def.id]).forEach(def => {
+      const kept = answers[def.id].filter(key => visibleOptions(def).includes(key));
+      if (kept.length) answers[def.id] = kept;
+      else delete answers[def.id];
+    });
+  }
+  goToNext();
+}
+
 function submitRacketSearch() {
   const match = matchRacketQuery(getElement("racketSearchInput").value);
-  if (!match) return;
-  answers.currentRacket = match.name;
-  goToNext();
+  if (match) setCurrentRacket(match.name);
 }
 
-function skipRacketSearch() {
-  delete answers.currentRacket;
-  delete answers.dislikes;
-  delete answers.likes;
-  goToNext();
+// --- Changing a single answer from the result page ---
+
+let editing = null; // { id, backup } while one answer is being changed
+let topBeforeEdit = ""; // set while the results are about to show the effect of a changed answer
+const FOLLOW_UPS = { currentRacket: ["dislikes", "likes"], joints: ["injuryDetail"] };
+
+function editAnswer(id) {
+  editing = { id, backup: { ...answers } };
+  currentQuestion = getVisibleQuestions().findIndex(def => def.id === id);
+  showScreen("quiz");
+  pushScreen("quiz");
+  renderQuestion();
+  window.scrollTo(0, 0);
 }
 
-function submitRange() {
-  answers[getVisibleQuestions()[currentQuestion].id] = +getElement("range").value;
-  goToNext();
+function finishEdit() {
+  editing = null;
+  topBeforeEdit = lastResults.topThree[0].name;
+  if (!["B", "C"].includes(answers.joints)) delete answers.injuryDetail;
+  resultsNeedRerender = true;
+  history.back(); // the popstate handler shows the results again
+}
+
+function cancelEdit() {
+  history.back();
 }
 
 function goToNext() {
-  if (currentQuestion < getVisibleQuestions().length - 1) {
+  const questions = getVisibleQuestions();
+  if (editing) {
+    // A changed answer can open follow-up questions, e.g. where the discomfort is
+    const open = questions.findIndex((def, i) => i > currentQuestion && (FOLLOW_UPS[editing.id] || []).includes(def.id) && answers[def.id] === undefined);
+    if (open < 0) {
+      finishEdit();
+      return;
+    }
+    currentQuestion = open;
+    renderQuestion();
+  } else if (currentQuestion < questions.length - 1) {
     currentQuestion++;
     renderQuestion();
   } else {
@@ -1576,84 +1845,87 @@ function violatedNoGos(racket) {
 
 const BUDGET_BONUS = 8;
 
-// How well the shop's level label suits the player's experience
-const LEVEL_FIT = {
-  A: { Beginner: 8, Intermediate: 2, Advanced: -8 },
-  B: { Beginner: 4, Intermediate: 4, Advanced: -3 },
-  C: { Beginner: -6, Intermediate: 3, Advanced: 1 },
-  D: { Beginner: -14, Intermediate: 0, Advanced: 4 }
-};
+const LEVEL_RANK = { Beginner: 0, Intermediate: 1, Advanced: 2 };
+const PLAYER_LEVEL = { A: 0, B: 0.65, C: 1.15, D: 1.6, E: 2 };
+
+const DUEL_IDS = ["duelPower", "duelFeel", "duelSpeed"];
+
+// -2 = clearly the left side, 2 = clearly the right side
+function duel(id) {
+  const value = +getAnswer(id);
+  return value >= 1 && value <= 5 ? value - 3 : 0;
+}
+
+// "none" = no racket yet, "other" = plays a model that is not in the finder
+function hasRacket() {
+  const value = getAnswer("currentRacket");
+  return !!value && value !== "none";
+}
+
+// The four wishes on a 1-10 scale. They follow from the either-or questions, because on separate
+// importance sliders almost everybody rates everything as important.
+function wishValues() {
+  if (!DUEL_IDS.some(getAnswer) && LEGACY_QUESTION_DEFS.some(def => getAnswer(def.id))) {
+    return { control: +getAnswer("control") || 7, power: +getAnswer("power") || 6, forgive: +getAnswer("forgive") || 7, comfort: +getAnswer("comfort") || 7 };
+  }
+  const clamp = value => Math.max(1, Math.min(10, Math.round(value * 2) / 2));
+  return {
+    control: clamp(6.5 + 1.5 * duel("duelPower")),
+    power: clamp(6.5 - 1.5 * duel("duelPower")),
+    forgive: clamp({ A: 9, B: 8, C: 6.5, D: 5.5 }[getAnswer("technique")] || 7),
+    comfort: clamp(6.5 - 1.25 * duel("duelFeel") + ({ B: 1, C: 2 }[getAnswer("joints")] || 0))
+  };
+}
 
 // How much each racket trait matters to this player, booked per category so the result page can
 // explain where a score comes from. Reads the answers via getAnswer, so it works inside withAnswers.
 function playerNeeds() {
-  const needs = { style: {}, wishes: {}, level: {}, health: {} };
-  const add = (category, weights, factor = 1) => Object.keys(weights).forEach(stat => {
+  const needs = { style: {}, wishes: {}, level: {}, health: {}, current: {} };
+  const add = (category, weights, factor = 1) => Object.keys(weights || {}).forEach(stat => {
     needs[category][stat] = (needs[category][stat] || 0) + weights[stat] * factor;
   });
-  const style = getAnswer("style");
-  const position = getAnswer("position");
-  const technique = getAnswer("technique");
-  const level = getAnswer("level");
-  const joints = getAnswer("joints");
-  const weaknesses = getList("weakness").filter(w => w !== "H");
 
-  // Style & position
-  if (style === "A") add("style", { control: 1, forgiveness: 1 });
-  else if (style === "C") add("style", { power: 2, effect: 0.8 });
-  else add("style", { control: 1, power: 1 });
+  // Role in doubles, swing and the situations that cost points
+  add("style", {
+    A: { control: 1.7, forgiveness: 1.6 },
+    C: { maneuver: 1.8, control: 1, power: 0.4 },
+    D: { power: 2.2, effect: 1.3, maneuver: 0.5 }
+  }[getAnswer("position")] || { control: 1.3, power: 0.8, maneuver: 0.7, forgiveness: 0.4 });
+  add("style", { A: { power: 0.6, maneuver: 0.8 }, C: { control: 1.2 } }[getAnswer("swing")]);
 
-  if (position === "C") add("style", { maneuver: 1.1, control: 0.5 });
-  else if (position === "D") add("style", { maneuver: 0.8, power: 0.7, effect: 0.5 });
-  else if (position === "A") add("style", { control: 0.7, forgiveness: 0.9 });
-  else add("style", { maneuver: 0.5, control: 0.6, forgiveness: 0.4 });
-
-  // Weakness compensation, damped so selecting many weaknesses doesn't drown everything else
-  const weaknessFactor = 1 / Math.sqrt(Math.max(1, weaknesses.length));
+  const weaknesses = getList("weakness").filter(key => key !== "H");
   const weaknessNeeds = {
-    A: { power: 1.8 },
-    B: { control: 1.6 },
-    C: { maneuver: 0.9, control: 0.7 },
-    D: { effect: 0.8, control: 0.8 },
-    E: { maneuver: 1.2, control: 0.4 },
-    F: { forgiveness: 0.9, control: 0.8 },
-    G: { forgiveness: 1.6 }
+    A: { power: 1.9 },
+    B: { control: 1.9 },
+    E: { maneuver: 1.9 },
+    F: { forgiveness: 1, comfort: 0.6, power: 0.4 },
+    I: { effect: 1.9 }
   };
-  weaknesses.forEach(w => { if (weaknessNeeds[w]) add("style", weaknessNeeds[w], weaknessFactor); });
+  // Damped, so that ticking many situations does not drown everything else
+  weaknesses.forEach(key => add("style", weaknessNeeds[key], 1 / Math.sqrt(weaknesses.length)));
 
-  const court = getAnswer("court");
-  if (court === "A") add("style", { control: 0.4 });
-  if (court === "B") add("style", { power: 0.3 });
+  // Wishes are normalized to the same total, so nobody gets more say by asking for more
+  const wishes = wishValues();
+  const wishNorm = 27 / (wishes.control + wishes.power + wishes.forgive + wishes.comfort);
+  const wishNeed = value => ((value * wishNorm) / 6.75) ** 1.6 * 1.7;
+  add("wishes", { control: wishNeed(wishes.control), power: wishNeed(wishes.power), forgiveness: wishNeed(wishes.forgive), comfort: wishNeed(wishes.comfort) });
+  const quickVsStable = duel("duelSpeed");
+  if (quickVsStable < 0) add("wishes", { maneuver: -quickVsStable });
+  if (quickVsStable > 0) add("wishes", { power: quickVsStable * 0.4 });
 
-  const inspiration = { A: { control: 0.4 }, B: { power: 0.5 }, C: { forgiveness: 0.3, control: 0.2 }, D: { maneuver: 0.5 } };
-  if (inspiration[getAnswer("playstyleIcon")]) add("style", inspiration[getAnswer("playstyleIcon")]);
+  add("level", { A: { forgiveness: 1.8 }, B: { forgiveness: 0.9 }, D: { effect: 0.5 } }[getAnswer("technique")]);
+  add("level", { A: { forgiveness: 0.8, comfort: 0.3 }, B: { forgiveness: 0.5, comfort: 0.2 }, D: { effect: 0.4 }, E: { power: 0.4, effect: 0.6 } }[getAnswer("level")]);
 
-  // Sliders are normalized to the default total (7+6+7+7), so "everything 10" means
-  // "everything equally important" instead of inflating every wish.
-  const sliders = {
-    control: +getAnswer("control") || 7,
-    power: +getAnswer("power") || 6,
-    forgiveness: +getAnswer("forgive") || 7,
-    comfort: +getAnswer("comfort") || 7
-  };
-  const sliderNorm = 27 / (sliders.control + sliders.power + sliders.forgiveness + sliders.comfort);
-  Object.keys(sliders).forEach(stat => add("wishes", { [stat]: ((sliders[stat] * sliderNorm) / 6.75) ** 1.6 * 1.7 }));
+  add("health", { B: { comfort: 1.4 }, C: { comfort: 2.6 } }[getAnswer("joints")]);
+  add("health", { C: { comfort: 0.4 }, D: { comfort: 1.1 } }[getAnswer("frequency")]);
 
-  // Level, technique & development
-  if (technique === "A") add("level", { forgiveness: 1.8 });
-  if (technique === "B") add("level", { forgiveness: 0.9 });
-  if (technique === "C") add("level", { effect: 0.5 });
-  if (technique === "D") add("level", { effect: 0.9 });
-  if (level === "A" || level === "B") add("level", { forgiveness: 0.9, comfort: 0.3 });
-  if (level === "D") add("level", { power: 0.6, effect: 0.4 });
-  if (getAnswer("level2") === "D") add("level", { power: 0.9, effect: 0.3 });
-
-  // Any racket-sport background transfers ball feel, so control can be used rather than forgiveness
-  if (getList("sports").some(s => s !== "A")) add("level", { control: 0.4 });
-
-  if (joints === "B") add("health", { comfort: 1.4 });
-  if (joints === "C") add("health", { comfort: 2.8 });
-  if ((joints === "B" || joints === "C") && getList("injuryDetail").includes("A")) add("health", { comfort: 0.6 });
+  // A racket that is not in the finder has no ratings to compare with, but likes and dislikes still count
+  if (hasRacket() && !findRacketByName(getAnswer("currentRacket"))) {
+    const missing = { A: { power: 1.6 }, B: { control: 1.6 }, C: { comfort: 1.6 }, D: { maneuver: 0.8 }, E: { maneuver: 1.6 }, F: { forgiveness: 1.6 }, G: { effect: 1.6 } };
+    const keep = { A: { control: 0.8 }, B: { power: 0.8 }, C: { comfort: 0.8 }, D: { maneuver: 0.8 } };
+    getList("dislikes").forEach(key => add("current", missing[key]));
+    getList("likes").forEach(key => add("current", keep[key]));
+  }
   return needs;
 }
 
@@ -1664,7 +1936,7 @@ const sumNeeds = needs => {
 };
 
 // The needs of a middle-of-the-road player. Comparing against them shows what is special about this player.
-const NEUTRAL_ANSWERS = { level: "C", style: "B", position: "B", weakness: ["H"], technique: "C", joints: "A", sports: ["A"], power: 6, control: 7, forgive: 7, comfort: 6 };
+const NEUTRAL_ANSWERS = { level: "C", technique: "C", position: "B", weakness: ["H"], swing: "B", arm: "C", joints: "A", frequency: "B", duelPower: 3, duelFeel: 3, duelSpeed: 3 };
 let neutralNeeds = null;
 
 // Which rating (as catalogue share) the ideal racket has for each trait: a player who needs a trait
@@ -1686,86 +1958,132 @@ function traitMatch(value, ideal) {
   return 1 - (gap < 0 ? -gap : gap * 0.6);
 }
 
+// Weight, head and core this player should look for in any shop. Every shift remembers the answer
+// it comes from, so the result page can say why.
+function targetSpecs() {
+  const target = { weight: 362, head: 0.46, core: 5.6 };
+  const why = { weight: [], head: [], core: [] };
+  const shift = (spec, amount, reason) => {
+    if (!amount) return;
+    target[spec] += amount;
+    why[spec].push({ amount, reason });
+  };
+  const byAnswer = (spec, id, amounts) => shift(spec, amounts[getAnswer(id)] || 0, id);
+
+  byAnswer("weight", "arm", { A: -9, B: -3, D: 7 });
+  byAnswer("weight", "joints", { B: -4, C: -8 });
+  byAnswer("weight", "level", { A: -3, B: -2, D: 1, E: 2 });
+  byAnswer("weight", "position", { C: -2, D: 2 });
+  byAnswer("weight", "swing", { A: -2, C: 2 });
+  byAnswer("weight", "frequency", { C: -1, D: -3 });
+  shift("weight", duel("duelSpeed") * 3, "duelSpeed");
+
+  byAnswer("head", "level", { A: -0.3, B: -0.12, D: 0.06, E: 0.12 });
+  byAnswer("head", "technique", { A: -0.16, B: -0.08, D: 0.06 });
+  byAnswer("head", "position", { A: -0.12, C: -0.06, D: 0.2 });
+  byAnswer("head", "joints", { B: -0.08, C: -0.16 });
+  shift("head", duel("duelPower") * -0.09, "duelPower");
+  shift("head", duel("duelSpeed") * 0.05, "duelSpeed");
+
+  byAnswer("core", "joints", { B: -1.1, C: -2.2 });
+  byAnswer("core", "level", { A: -0.6, B: -0.3, D: 0.3, E: 0.6 });
+  byAnswer("core", "swing", { A: -0.3, C: 0.4 });
+  byAnswer("core", "frequency", { C: -0.2, D: -0.6 });
+  shift("core", duel("duelFeel") * 0.95, "duelFeel");
+
+  if (["B", "C"].includes(getAnswer("joints"))) {
+    const regions = getList("injuryDetail");
+    if (regions.includes("C")) shift("head", -0.12, "injuryDetail");
+    if (regions.includes("A") || regions.includes("B")) shift("core", -0.5, "injuryDetail");
+    // Whatever the role in doubles asks for, a sore arm or shoulder should not swing a head-heavy racket
+    const limit = regions.includes("C") ? 0.25 : getAnswer("joints") === "C" ? 0.35 : 0.5;
+    shift("head", Math.min(0, limit - target.head), "joints");
+  }
+
+  if (hasRacket()) {
+    const current = findRacketByName(getAnswer("currentRacket"));
+    const dislikes = getList("dislikes");
+    // At least clearly lighter, quicker or softer than the racket that bothers the player
+    const below = (spec, limit, step) => shift(spec, current ? Math.min(-step / 2, limit - target[spec]) : -step, "dislikes");
+    if (dislikes.includes("D")) below("weight", current && current.weight - 8, 6);
+    if (dislikes.includes("E")) below("head", current && headHeaviness(current) - 0.25, 0.2);
+    if (dislikes.includes("C")) below("core", current && current.hardness - 1.5, 1);
+  }
+
+  // Stated preferences (Pro) pull the target most of the way
+  const pull = (spec, goal, id) => { if (goal !== undefined) shift(spec, (goal - target[spec]) * 0.7, id); };
+  pull("weight", { A: Math.min(target.weight, 353), B: Math.max(359, Math.min(364, target.weight)), C: Math.max(target.weight, 369) }[getAnswer("weightPref")], "weightPref");
+  pull("head", { A: 0.12, B: 0.5, C: 0.88 }[getAnswer("shapePreference")], "shapePreference");
+  pull("head", { A: 0.12, B: 0.5, C: 0.88 }[getAnswer("balanceFeel")], "balanceFeel");
+
+  target.weight = Math.max(345, Math.min(372, target.weight));
+  target.head = Math.max(0, Math.min(1, target.head));
+  target.core = Math.max(4, Math.min(8, target.core));
+  return { ...target, why };
+}
+
 function scoringContext() {
   const needs = playerNeeds();
-  return { needs, ideal: idealRacket(sumNeeds(needs)) };
+  const total = sumNeeds(needs);
+  return { needs, total, ideal: idealRacket(total), target: targetSpecs() };
 }
+
+// How a racket does on a complaint about the current one: above 0 = solved, 0 = no change, below 0 = even worse
+const COMPLAINT_GAIN = {
+  A: (racket, current) => racket.power - current.power,
+  B: (racket, current) => racket.control - current.control,
+  C: (racket, current) => current.hardness - racket.hardness || racket.comfort - current.comfort,
+  D: (racket, current) => (racket.weight > current.weight ? -1 : racket.weight <= current.weight - 3 ? 1 : 0),
+  E: (racket, current) => headHeaviness(current) - headHeaviness(racket) || racket.maneuver - current.maneuver,
+  F: (racket, current) => racket.forgiveness - current.forgiveness,
+  G: (racket, current) => racket.effect - current.effect,
+  H: (racket, current) => current.price - racket.price
+};
 
 // Every point is booked into a category so the result page can explain where a score comes from.
 function scoreBreakdown(racket, context = scoringContext()) {
   const parts = { style: 0, wishes: 0, level: 0, health: 0, build: 0, budget: 0, nogo: 0, current: 0 };
-  const { needs, ideal } = context;
+  const { needs, ideal, target } = context;
   Object.keys(needs).forEach(key => {
     Object.keys(needs[key]).forEach(stat => {
       parts[key] += needs[key][stat] * traitMatch(racket.fit[stat], ideal[stat]) * 10;
     });
   });
 
-  const style = getAnswer("style");
-  const position = getAnswer("position");
-  const technique = getAnswer("technique");
-  const level = getAnswer("level");
   const joints = getAnswer("joints");
-  const frequency = getAnswer("frequency");
+  const level = getAnswer("level");
   const isHard = racket.hardness >= 7;
-  const isDemanding = racket.balance === "High" || racket.form === "Diamond";
+  const head = headHeaviness(racket);
 
-  const shapeMap = { A: "Round", B: "Teardrop", C: "Diamond" };
-  const shapePref = shapeMap[getAnswer("shapePreference")];
-  if (shapePref && racket.form === shapePref) parts.wishes += 10;
+  // Build: distance to the target weight, head and core. Too heavy, too demanding or too hard costs more.
+  const weightGap = racket.weight - target.weight;
+  const headGap = head - target.head;
+  const coreGap = racket.hardness - target.core;
+  parts.build -= Math.min(20, Math.max(0, Math.abs(weightGap) - 2) * (weightGap > 0 ? 1.3 : 0.9));
+  parts.build -= Math.abs(headGap) * (headGap > 0 ? 20 : 13);
+  parts.build -= Math.abs(coreGap) * (coreGap > 0 ? 3.4 : 2.4);
+
+  const shapePref = { A: "Round", B: "Teardrop", C: "Diamond" }[getAnswer("shapePreference")];
+  if (shapePref && racket.form === shapePref) parts.wishes += 8;
   if (matchesBrandPref(racket)) parts.wishes += 6;
 
-  // Weight & balance: an ideal weight from the answers, unless the player states a preference
-  const weightPref = getAnswer("weightPref");
-  if (weightPref === "A") parts.build += racket.weight < 358 ? 8 : -Math.min(6, (racket.weight - 358) * 0.4);
-  else if (weightPref === "C") parts.build += racket.weight >= 365 ? 8 : -Math.min(6, (365 - racket.weight) * 0.4);
-  else if (weightPref === "B") parts.build += racket.weight >= 358 && racket.weight < 365 ? 6 : 0;
-  else {
-    let idealWeight = 363;
-    if (level === "A") idealWeight -= 3;
-    if (position === "C") idealWeight -= 2;
-    if (joints === "B") idealWeight -= 2;
-    if (joints === "C") idealWeight -= 5;
-    if (style === "C") idealWeight += 3;
-    if (level === "D") idealWeight += 2;
-    parts.build -= Math.min(6, Math.abs(racket.weight - idealWeight) * 0.35);
+  // Level: the shop's level label against the player's level now, or a bit ahead of it if the racket should last
+  if (level) {
+    const ahead = ({ A: -0.1, B: 0.1, C: 0.45 }[getAnswer("growth")] || 0) + ({ A: -0.1, C: 0.1, D: 0.2 }[getAnswer("frequency")] || 0);
+    const gap = LEVEL_RANK[racket.level] - PLAYER_LEVEL[level] - ahead;
+    parts.level -= Math.abs(gap) ** 1.2 * 8;
+    if (racket.form === "Diamond") parts.level -= { A: 14, B: 9 }[level] || 0;
   }
-
-  const balanceFeel = getAnswer("balanceFeel");
-  if (balanceFeel === "A") parts.build += { Low: 9, Medium: 1, High: -5 }[racket.balance];
-  else if (balanceFeel === "C") parts.build += { Low: -5, Medium: 1, High: 9 }[racket.balance];
-  else if (balanceFeel === "B") parts.build += { Low: 0, Medium: 7, High: 0 }[racket.balance];
-  else if (style === "C") parts.build += { Low: -2, Medium: 1, High: 3 }[racket.balance];
-  else if (style === "A" || position === "A") parts.build += { Low: 3, Medium: 2, High: -2 }[racket.balance];
-
-  // Level, technique & development
-  if (technique === "A" || technique === "B") {
-    if (isHard) parts.level -= technique === "A" ? 8 : 4;
-    if (isDemanding) parts.level -= technique === "A" ? 8 : 4;
-  }
-  if (level === "A" || level === "B") {
-    if (racket.form === "Diamond") parts.level -= level === "A" ? 18 : 13;
-    if (isHard) parts.level -= 5;
-  }
-  if (LEVEL_FIT[level]) parts.level += LEVEL_FIT[level][racket.level];
-
-  const growthNeed = ({ B: 0.6, C: 1.4, D: 2 }[getAnswer("growth")] || 0)
-    + ({ C: 0.6, D: 1.4 }[frequency] || 0)
-    + ({ C: 1, D: 1.5 }[getAnswer("level2")] || 0);
-  parts.level += racket.growth * growthNeed;
 
   // Joint health
-  if (joints === "B" && isHard) parts.health -= 8;
-  if (joints === "C") {
-    if (racket.hardness >= 5) parts.health -= isHard ? 18 : 6;
-    if (isDemanding) parts.health -= 10;
-  }
   if (joints === "B" || joints === "C") {
+    const strict = joints === "C" ? 1 : 0.5;
+    if (racket.hardness >= 5) parts.health -= (isHard ? 14 : 4) * strict;
+    parts.health -= Math.min(10, Math.max(0, racket.weight - 358) * 0.8) * strict;
+    parts.health -= head * 8 * strict;
     const regions = getList("injuryDetail");
-    if (regions.includes("A") && isHard) parts.health -= 5;
-    if (regions.includes("B") && isHard) parts.health -= 6;
-    if (regions.includes("B") && racket.weight > 365) parts.health -= 3;
-    if (regions.includes("C") && isDemanding) parts.health -= 6;
+    if ((regions.includes("A") || regions.includes("B")) && isHard) parts.health -= 5;
+    if (regions.includes("C")) parts.health -= head * 14 + (racket.form === "Diamond" ? 20 * strict : 0);
   }
 
   // Budget
@@ -1787,15 +2105,21 @@ function scoreBreakdown(racket, context = scoringContext()) {
     if (dislikes.includes("B")) parts.current += delta("control") * 6;
     if (dislikes.includes("C")) parts.current += (current.hardness - racket.hardness) * 3 + delta("comfort") * 4;
     if (dislikes.includes("D")) parts.current += (current.weight - racket.weight) * 0.8;
-    if (dislikes.includes("E")) parts.current += (BALANCE_ORDER[current.balance] - BALANCE_ORDER[racket.balance]) * 8 + delta("maneuver") * 3;
+    if (dislikes.includes("E")) parts.current += (headHeaviness(current) - head) * 20 + delta("maneuver") * 3;
     if (dislikes.includes("F")) parts.current += delta("forgiveness") * 6;
     if (dislikes.includes("G")) parts.current += delta("effect") * 5;
     if (dislikes.includes("H")) parts.current += (current.price - racket.price) * 0.12;
 
+    // A switch that does not solve the complaint is pointless, one that makes it worse is wrong
+    dislikes.filter(key => COMPLAINT_GAIN[key]).forEach(key => {
+      const gain = COMPLAINT_GAIN[key](racket, current);
+      if (gain <= 0) parts.current -= gain < 0 ? 22 : 10;
+    });
+
     if (likes.includes("A")) parts.current -= Math.max(0, -delta("control")) * 6;
     if (likes.includes("B")) parts.current -= Math.max(0, -delta("power")) * 6;
     if (likes.includes("C")) parts.current -= Math.max(0, -delta("comfort")) * 6;
-    if (likes.includes("D")) parts.current -= Math.max(0, -delta("maneuver")) * 5;
+    if (likes.includes("D")) parts.current -= Math.max(0, -delta("maneuver")) * 5 + Math.max(0, racket.weight - current.weight) * 0.5;
     if (likes.includes("E") && racket.form === current.form) parts.current += 10;
   }
 
@@ -1836,27 +2160,8 @@ function calculateScore(rawScore) {
 }
 
 function getUserProfile() {
-  const position = getAnswer("position");
-  const style = getAnswer("style");
-  let net = 6;
-  let defense = 6;
-
-  if (position === "C" || position === "D") {
-    net = 9; defense = 4;
-  } else if (position === "A") {
-    net = 3; defense = 9;
-  }
-  if (style === "A") defense = Math.min(10, defense + 1.5);
-  if (style === "C") net = Math.min(10, net + 1);
-
-  return {
-    control: +getAnswer("control") || 7,
-    power: +getAnswer("power") || 6,
-    forgive: +getAnswer("forgive") || 7,
-    comfort: +getAnswer("comfort") || 7,
-    net: Math.round(net * 10) / 10,
-    defense: Math.round(defense * 10) / 10
-  };
+  const [net, defense] = { A: [3.5, 9], C: [9, 4.5], D: [9.5, 4] }[getAnswer("position")] || [6.5, 6.5];
+  return { ...wishValues(), net, defense };
 }
 
 function polarPoint(cx, cy, radius, index, total) {
@@ -1973,7 +2278,52 @@ function animateFillsAndScores(container, instant = false) {
 
 // --- Share ---
 
+// Short links: "2q-B-C-1x9k2f-..." holds one block per question in a fixed order. New questions go to
+// the end of this list, otherwise older links would be read wrongly.
+const SHARE_ORDER = ["level", "technique", "currentRacket", "dislikes", "likes", "position", "weakness", "swing", "arm", "joints", "injuryDetail", "frequency", "duelPower", "duelFeel", "duelSpeed", "budget", "shapePreference", "weightPref", "balanceFeel", "noGos", "growth", "brand", "budgetFlex"];
+const RACKET_CODES = { none: "0", other: "1" };
+
+// Stable short code for a racket name, independent of its place in the catalogue
+function racketCode(name) {
+  let hash = 2166136261;
+  for (const char of name) hash = Math.imul(hash ^ char.codePointAt(0), 16777619) >>> 0;
+  return hash.toString(36);
+}
+
+function encodeShortState() {
+  const blocks = SHARE_ORDER.map(id => {
+    const value = answers[id];
+    if (value === undefined) return "";
+    if (id === "currentRacket") return RACKET_CODES[value] || racketCode(value);
+    return Array.isArray(value) ? value.join("") : String(value);
+  });
+  const refine = REFINE_KEYS.map(key => refineWeights[key] + 2).join("");
+  const head = `2${testMode === "pro" ? "p" : "q"}${/^2+$/.test(refine) ? "" : refine}`;
+  return [head, ...blocks].join("-").replace(/-+$/, "");
+}
+
+function decodeShortState(str) {
+  const [head, ...blocks] = str.split("-");
+  const answersIn = {};
+  SHARE_ORDER.forEach((id, i) => {
+    const block = blocks[i];
+    if (!block) return;
+    const def = questionsFor("pro").find(q => q.id === id);
+    if (def.racketSearch) {
+      const known = Object.keys(RACKET_CODES).find(key => RACKET_CODES[key] === block);
+      answersIn[id] = known || (ALL_RACKETS.find(r => racketCode(r.name) === block) || {}).name;
+    } else {
+      answersIn[id] = def.multi ? block.split("") : block;
+    }
+  });
+  const refine = {};
+  REFINE_KEYS.forEach((key, i) => { refine[key] = head[2 + i] === undefined ? 0 : head[2 + i] - 2; });
+  return { m: head[1] === "p" ? "pro" : "quick", a: answersIn, r: refine };
+}
+
 function encodeShareState() {
+  // Results from before the new questions still carry the old sliders and need the long form
+  if (Object.keys(answers).every(id => SHARE_ORDER.includes(id))) return encodeShortState();
   return btoa(encodeURIComponent(JSON.stringify({ m: testMode, a: answers, r: refineWeights })));
 }
 
@@ -1988,7 +2338,7 @@ function decodeHashPayload(str) {
 }
 
 function decodeShareState(str) {
-  return decodeHashPayload(str);
+  return /^2[pq]/.test(str) ? decodeShortState(str) : decodeHashPayload(str);
 }
 
 function buildShareUrl() {
@@ -2266,15 +2616,56 @@ function resetRefine() {
   renderResultsBody(lastResults.profile, computeTopThree(), true);
 }
 
-function buildConfidenceBadge(topThree) {
-  if (topThree.length < 2) return "";
-  // Raw scores decide closeness (two rackets can both display 100 yet differ clearly);
-  // a number is only shown when the displayed scores actually back it up.
-  const rawGap = Math.round((topThree[0].rawScore - topThree[1].rawScore) * scoreScale().perPoint);
-  const shownGap = topThree[0].score - topThree[1].score;
-  const isClose = rawGap < 6;
-  const text = isClose ? t("confidence.close") : shownGap >= 6 ? t("confidence.clear")(shownGap) : t("confidence.clearNoNum");
-  return `<div class="confidence-badge ${isClose ? "close" : "clear"} anim-in">${text}</div>`;
+// Answers one step away from the given one: the neighbouring option, or a list with one entry less
+function nearbyAnswers(def) {
+  const value = answers[def.id];
+  if (value === undefined) return [];
+  if (def.duel) return [value - 1, value + 1].filter(v => v >= 1 && v <= 5);
+  if (def.ordered) return [-1, 1].map(step => def.opts[def.opts.indexOf(value) + step]).filter(Boolean);
+  if (def.multi && value.length > 1) return value.map(key => value.filter(k => k !== key));
+  return [];
+}
+
+// How much the result hangs on single answers: every answer is moved by one step, one at a time.
+// "kept" counts how often the top match stays among the first three, "pivots" are the questions
+// where such a small change already puts another racket first.
+function checkStability(topName) {
+  const given = answers;
+  let tested = 0, kept = 0;
+  const pivots = [];
+  try {
+    getVisibleQuestions().forEach(def => {
+      const variants = nearbyAnswers(def);
+      let lost = 0;
+      variants.forEach(value => {
+        answers = { ...given, [def.id]: value };
+        const names = computeTopThree().map(r => r.name);
+        tested++;
+        if (names.includes(topName)) kept++;
+        if (names[0] !== topName) lost += names.includes(topName) ? 1 : 2;
+        answers = given;
+      });
+      if (lost) pivots.push({ id: def.id, weight: lost / variants.length });
+    });
+  } finally {
+    answers = given;
+  }
+  return { tested, kept, pivots: pivots.sort((a, b) => b.weight - a.weight).map(p => p.id) };
+}
+
+function buildResultCheck(topThree) {
+  const top = topThree[0];
+  const { tested, kept, pivots } = checkStability(top.name);
+  if (!tested) return "";
+  const share = kept / tested;
+  const grade = share >= 0.85 ? "solid" : share >= 0.6 ? "fair" : "close";
+  const isTie = top.score - topThree[1].score <= 2;
+  const chips = isSharedView ? "" : pivots.slice(0, 3).map(id => `<button type="button" class="chip" onclick="editAnswer('${id}')">${questionText(id).short}</button>`).join("");
+  return `<section class="result-check ${grade} anim-in">
+    <h3>${t("check." + grade)}</h3>
+    <p>${t("check.text")(kept, tested, top.name)}${isTie ? ` ${t("check.tie")(topThree[1].name)}` : ""}</p>
+    ${chips ? `<div class="chip-row"><span>${t("check.pivots")}</span>${chips}</div>` : ""}
+  </section>`;
 }
 
 const BREAKDOWN_KEYS = ["style", "wishes", "level", "health", "build", "budget", "nogo", "current"];
@@ -2333,18 +2724,122 @@ function buildTips(topThree) {
   return `<section class="tips anim-in"><h2 class="section-title">${t("results.tipsTitle")}</h2><div class="tip-list-cards">${cards.join("")}</div></section>`;
 }
 
+// Reads a target as words: values between two steps name both
+const wordFor = (value, steps) => steps.find(([limit]) => value <= limit)[1];
+
+function targetWords(target) {
+  const low = Math.round(target.weight / 5) * 5 - 5;
+  const shapes = ["Round", "Teardrop", "Diamond"].map(form => t("shape." + form));
+  const balances = ["Low", "Medium", "High"].map(key => t("balance." + key));
+  const cores = ["Flexible / Comfort", "Hybrid / Intermediate", "Stiff / Power"].map(key => t("feel." + key));
+  const range = (a, b) => `${a} ${t("spec.to")} ${b}`;
+  const either = (a, b) => `${a} ${t("spec.or")} ${b}`;
+  return {
+    weight: `${low}–${low + 10} g`,
+    shape: wordFor(target.head, [[0.2, shapes[0]], [0.4, either(shapes[0], shapes[1])], [0.6, shapes[1]], [0.8, either(shapes[1], shapes[2])], [1, shapes[2]]]),
+    balance: wordFor(target.head, [[0.25, balances[0]], [0.42, range(balances[0], balances[1])], [0.6, balances[1]], [0.82, range(balances[1], balances[2])], [1, balances[2]]]),
+    core: wordFor(target.core, [[4.7, cores[0]], [5.2, range(cores[0], cores[1])], [6.2, cores[1]], [7.2, range(cores[1], cores[2])], [8, cores[2]]])
+  };
+}
+
+// The answers that moved a target the most, in the direction it ended up moving
+function targetReason(shifts) {
+  const direction = Math.sign(shifts.reduce((sum, s) => sum + s.amount, 0));
+  const reasons = shifts
+    .filter(s => Math.sign(s.amount) === direction)
+    .sort((a, b) => Math.abs(b.amount) - Math.abs(a.amount))
+    .map(s => t("why." + s.reason)[direction < 0 ? 0 : 1])
+    .filter(Boolean);
+  const unique = [...new Set(reasons)].slice(0, 2);
+  // "because you hit short and you like it soft": the second "you" is not needed
+  const subject = /^(du|you) /;
+  if (unique.length === 2 && subject.test(unique[0])) unique[1] = unique[1].replace(subject, "");
+  return unique.length ? t("spec.because")(joinList(unique)) : t("spec.neutral");
+}
+
+// 0 = fits, 1 = a little off, 2 = clearly off
+function specGaps(racket, target) {
+  const grade = (gap, ok, near) => (gap <= ok ? 0 : gap <= near ? 1 : 2);
+  const headGap = order => grade(Math.abs(order / 2 - target.head), 0.3, 0.6);
+  return {
+    weight: grade(Math.abs(racket.weight - target.weight), 6, 11),
+    shape: headGap(FORM_ORDER[racket.form]),
+    balance: headGap(BALANCE_ORDER[racket.balance]),
+    core: grade(Math.abs(racket.hardness - target.core), 1.3, 2.6)
+  };
+}
+
+function buildSpecSheet(top) {
+  const target = targetSpecs();
+  const words = targetWords(target);
+  const gaps = specGaps(top, target);
+  const rows = [
+    ["weight", target.why.weight, `${formatNumber(top.weight)} g`],
+    ["shape", target.why.head, t("shape." + top.form)],
+    ["balance", null, t("balance." + top.balance)],
+    ["core", target.why.core, t("feel." + top.feel)]
+  ];
+  return `<section class="analysis anim-in spec-sheet">
+    <h2 class="analysis-title">${t("spec.title")}</h2>
+    <p class="hint">${t("spec.desc")}</p>
+    <dl class="spec-rows"><div class="spec-head" aria-hidden="true"><span></span><span>${t("spec.ideal")}</span><span>${top.name}</span></div>${rows.map(([key, why, value]) => `<div>
+      <dt>${t("detail." + key)}</dt>
+      <dd><b>${words[key]}</b>${why ? `<small>${targetReason(why)}</small>` : ""}</dd>
+      <dd class="spec-match gap-${gaps[key]}"><small>${top.name}</small><span>${value}</span><em>${t("spec.gap" + gaps[key])}</em></dd>
+    </div>`).join("")}</dl>
+  </section>`;
+}
+
 function buildProfileSection(profile, top) {
-  const stats = [["results.control", profile.control], ["results.power", profile.power], ["results.forgiveness", profile.forgive], ["results.comfort", profile.comfort]];
-  return `<section class="analysis anim-in">
+  return `${buildSpecSheet(top)}<section class="analysis anim-in">
     <h2 class="analysis-title">${t("analysis.title")}</h2>
     <p class="hint">${t("analysis.desc")}</p>
-    <div class="profile-split">
-      <div class="profile">${stats.map(([key, value]) => `<div class="stat"><span>${t(key)}</span><b>${value}/10</b></div>`).join("")}</div>
-      <div>
-        <div class="radar-wrap">${buildRadarChart(profile, top)}</div>
-        <div class="radar-legend"><span><i class="legend-dot legend-user"></i>${t("analysis.legendUser")}</span><span><i class="legend-dot legend-racket"></i>${top.name}</span></div>
-      </div>
-    </div>
+    <div class="radar-wrap">${buildRadarChart(profile, top)}</div>
+    <div class="radar-legend"><span><i class="legend-dot legend-user"></i>${t("analysis.legendUser")}</span><span><i class="legend-dot legend-racket"></i>${top.name}</span></div>
+  </section>`;
+}
+
+function answerText(def) {
+  const value = answers[def.id];
+  if (def.racketSearch) return findRacketByName(value) ? value : t("current." + value);
+  if (def.duel) {
+    const text = questionText(def.id);
+    if (value === 3) return t("duel.both");
+    return `${splitLabel(value < 3 ? text.left : text.right).label} (${t(Math.abs(value - 3) === 2 ? "duel.clear" : "duel.rather").toLowerCase()})`;
+  }
+  return getList(def.id).map(key => optionLabel(def.id, key)).join(" · ");
+}
+
+// Every answer in one list, each one can be changed without taking the test again
+function buildAnswerList() {
+  const rows = getVisibleQuestions().filter(def => answers[def.id] !== undefined);
+  if (isSharedView || !rows.length) return "";
+  return `<details class="analysis answer-list anim-in">
+    <summary><span class="analysis-title">${t("answers.title")}</span><span class="hint">${t("answers.desc")}</span></summary>
+    <ul>${rows.map(def => `<li><span>${questionText(def.id).short}</span><b>${answerText(def)}</b><button type="button" class="link-btn" onclick="editAnswer('${def.id}')" aria-label="${questionText(def.id).short}: ${t("answers.change")}">${t("answers.change")}</button></li>`).join("")}</ul>
+  </details>`;
+}
+
+// Four quick tests for the shop or club, the one that matters most to this player first
+function buildTestGuide() {
+  const position = getAnswer("position");
+  const weaknesses = getList("weakness");
+  const sore = ["B", "C"].includes(getAnswer("joints")) || getAnswer("arm") === "A";
+  const priority = {
+    volleys: (position === "C" ? 2 : 0) + (weaknesses.includes("E") ? 2 : 0),
+    offCentre: { A: 3, B: 2 }[getAnswer("technique")] || 0,
+    overhead: (position === "D" ? 2 : 0) + (weaknesses.includes("A") || weaknesses.includes("I") ? 2 : 0),
+    arm: sore ? 5 : 0
+  };
+  const steps = Object.keys(priority).sort((a, b) => priority[b] - priority[a]);
+  return `<section class="analysis anim-in">
+    <h2 class="analysis-title">${t("test.title")}</h2>
+    <p class="hint">${t("test.desc")}</p>
+    <ol class="test-steps">${steps.map(key => `<li><b>${t(`test.${key}`)}</b><span>${t(`test.${key}Text`)}</span></li>`).join("")}</ol>
+    <details class="method">
+      <summary>${t("method.title")}</summary>
+      <ul>${t("method.points").map(point => `<li>${point}</li>`).join("")}</ul>
+    </details>
   </section>`;
 }
 
@@ -2353,7 +2848,7 @@ function renderResultsBody(profile, topThree, instant = false) {
   const body = getElement("resultsBody");
   if (instant) body.style.minHeight = body.offsetHeight + "px";
   body.innerHTML = createTopCard(topThree[0])
-    + buildConfidenceBadge(topThree)
+    + buildResultCheck(topThree)
     + `<h2 class="section-title anim-in">${t("results.altTitle")}</h2>`
     + `<div class="alt-grid">${topThree.slice(1).map((r, i) => createAltCard(r, i + 1, topThree[0])).join("")}</div>`
     + buildTips(topThree);
@@ -2375,11 +2870,11 @@ const PR_URL = "https://www.padelreference.com/en/";
 // Verified on padelreference.com (December 2026). Shoes are left out on purpose: every model is gendered.
 const ACCESSORIES = [
   { name: "Padel Reference Overgrip White x4", brand: "Padel Reference", category: "overgrip", price: 6.9, url: PR_URL + "padel-accessories/p/overgrip-padel-reference-white-x4", image: PR_IMG + "767/surgrip-padel-reference-blanc.webp", goodFor: ["beginner", "frequent_player"] },
-  { name: "Dunlop Tour Pro Overgrips White x3", brand: "Dunlop", category: "overgrip", price: 6.9, url: PR_URL + "padel-accessories/p/dunlop-tour-pro-overgrips-white-x3", image: PR_IMG + "22053/2hfBDBTuqxLyk9Svs2myOpQpitVD0P-metaNjIzNzk4XzAxLmpwZw%3D%3D-.webp", goodFor: ["more_grip", "sweaty_hands", "comfort_joints", "frequent_player"] },
-  { name: "Head Prime Tour White Overgrip x12", brand: "HEAD", category: "overgrip", price: 21.9, url: PR_URL + "padel-accessories/p/head-prime-tour-white-overgrip-x12", image: PR_IMG + "13281/W4i4UX1cGwdD1AEoskcG3zPL2hCp7H-metaMS5wbmc%3D-.webp", goodFor: ["sweaty_hands", "more_grip", "frequent_player"] },
+  { name: "Dunlop Tour Pro Overgrips White x3", brand: "Dunlop", category: "overgrip", price: 6.9, url: PR_URL + "padel-accessories/p/dunlop-tour-pro-overgrips-white-x3", image: PR_IMG + "22053/2hfBDBTuqxLyk9Svs2myOpQpitVD0P-metaNjIzNzk4XzAxLmpwZw%3D%3D-.webp", goodFor: ["more_grip", "comfort_joints", "frequent_player"] },
+  { name: "Head Prime Tour White Overgrip x12", brand: "HEAD", category: "overgrip", price: 21.9, url: PR_URL + "padel-accessories/p/head-prime-tour-white-overgrip-x12", image: PR_IMG + "13281/W4i4UX1cGwdD1AEoskcG3zPL2hCp7H-metaMS5wbmc%3D-.webp", goodFor: ["more_grip", "frequent_player"] },
   { name: "Oxdog Supertech Black Overgrips x2", brand: "Oxdog", category: "overgrip", price: 6.9, url: PR_URL + "padel-accessories/p/oxdog-supertech-black-overgrips-x2", image: PR_IMG + "19312/iWr7KgUuSiU8IWmfQ2UNE97owkTSsG-metac2hvcHBpbmcuanBlZw%3D%3D-.webp", goodFor: ["more_grip", "frequent_player"] },
-  { name: "Bullpadel Hesacore Gel Grip", brand: "Bullpadel", category: "overgrip", price: 16.9, url: PR_URL + "padel-accessories/p/grip-bullpadel-hesacore-gel", image: PR_IMG + "799/grip-bullpadel-hesacore-carbon-.webp", goodFor: ["comfort_joints", "more_grip", "sweaty_hands"] },
-  { name: "Head Pro S+ x Padel Reference Balls", brand: "HEAD", category: "balls", price: 5.9, url: PR_URL + "padel-balls/p/head-pro-s-plus-x-padelreference-padel-balls", image: PR_IMG + "15989/A7XaodbQCUSBt3lcVHzXzlNVGntaLK-metaVmlzdWVscyByYXF1ZXR0ZXMucG5n-.webp", goodFor: ["frequent_player", "outdoor"] },
+  { name: "Bullpadel Hesacore Gel Grip", brand: "Bullpadel", category: "overgrip", price: 16.9, url: PR_URL + "padel-accessories/p/grip-bullpadel-hesacore-gel", image: PR_IMG + "799/grip-bullpadel-hesacore-carbon-.webp", goodFor: ["comfort_joints", "more_grip"] },
+  { name: "Head Pro S+ x Padel Reference Balls", brand: "HEAD", category: "balls", price: 5.9, url: PR_URL + "padel-balls/p/head-pro-s-plus-x-padelreference-padel-balls", image: PR_IMG + "15989/A7XaodbQCUSBt3lcVHzXzlNVGntaLK-metaVmlzdWVscyByYXF1ZXR0ZXMucG5n-.webp", goodFor: ["frequent_player"] },
   { name: "Dunlop Fort Padel", brand: "Dunlop", category: "balls", price: 5.9, url: PR_URL + "padel-balls/p/dunlop-fort-padel", image: PR_IMG + "17231/0u6Lo4XN7Yya1OcF7QdjZCQYdjeVOQ-metaYm9pdGUtZGUtYmFsbGVzLWR1bmxvcC1mb3J0LXBhZGVsLmpwZw%3D%3D-.webp", goodFor: ["frequent_player"] },
   { name: "Bullpadel Premium Pro", brand: "Bullpadel", category: "balls", price: 4.9, url: PR_URL + "padel-balls/p/bullpadel-premium-pro", image: PR_IMG + "17542/PbYilHQaXrzpCPWouYSMqAZIvsN8Uc-metadHViZS1kZS1iYWxsZXMtYnVsbHBhZGVsLXByZW1pdW0tcHJvLndlYnA%3D-.webp", goodFor: ["frequent_player"] },
   { name: "Head Pro+ Padel Balls", brand: "HEAD", category: "balls", price: 5.9, url: PR_URL + "padel-balls/p/head-pro-plus-padel-balls", image: PR_IMG + "11003/3RbclAXD6qGX34CH4pmjw7xC205K7n-metaMy1iYWxsLWhlYWQtcGFkZWwtcHJvLXNpbmdsZS1jYW4ucG5n-.webp", goodFor: ["frequent_player"] },
@@ -2391,25 +2886,17 @@ const ACCESSORIES = [
   { name: "Dunlop Club Thermo Backpack", brand: "Dunlop", category: "bag", price: 44.9, url: PR_URL + "padel-bag/p/dunlop-club-thermo-backpack-blackgrey", image: PR_IMG + "26335/Sac-de-padel-Dunlop-noir-thermos.webp", goodFor: ["travel_storage", "frequent_player"] },
   { name: "Head Tour 25L Backpack", brand: "HEAD", category: "bag", price: 69.9, url: PR_URL + "padel-bag/p/head-tour-25l-black-backpack", image: PR_IMG + "22545/m96ejm1dS0wdoUYcJMrStd3gATPW2h-metaMzIzNzk3LmpwZw%3D%3D-.webp", goodFor: ["travel_storage"] },
   { name: "Adidas Multigame 2026 Padel Bag", brand: "Adidas", category: "bag", price: 64.9, url: PR_URL + "padel-bag/p/adidas-multigame-2026-black-red-padel-bag", image: PR_IMG + "24366/120481-paletero-adidas-multigame-black-red-2026-ab1pa7u22-1500x1500-1.jpg.webp", goodFor: ["travel_storage", "frequent_player"] },
-  { name: "HEAD Padel Tour Bag L", brand: "HEAD", category: "bag", price: 89.9, url: PR_URL + "padel-bag/p/head-padel-tour-bag-l-green", image: PR_IMG + "22437/JFitzzQnZ01ucBd07NxlKdKYAuLuTf-metaMzI0MjgxLmpwZw%3D%3D-.webp", goodFor: ["travel_storage", "frequent_player", "outdoor"] },
+  { name: "HEAD Padel Tour Bag L", brand: "HEAD", category: "bag", price: 89.9, url: PR_URL + "padel-bag/p/head-padel-tour-bag-l-green", image: PR_IMG + "22437/JFitzzQnZ01ucBd07NxlKdKYAuLuTf-metaMzI0MjgxLmpwZw%3D%3D-.webp", goodFor: ["travel_storage", "frequent_player"] },
   { name: "Bullpadel Ease Vibe Dampeners x4", brand: "Bullpadel", category: "other", price: 14.9, notForBrand: "Babolat", url: PR_URL + "padel-accessories/p/bullpadel-ease-vibe-white-dampeners-x4", image: PR_IMG + "20221/wNXQv9Ph1nAnnAhFvTOczkPKP9uKo1-metaMTIxNjA0LWJsaXN0ZXItNHVkcy00OTUxNDEtMTUwMHgxNTAwLXZpc3RhMS5qcGcud2VicA%3D%3D-.webp", goodFor: ["comfort_joints"] },
-  { name: "4ON Total Grip Spray", brand: "4ON", category: "other", price: 22.9, url: PR_URL + "padel-accessories/p/4-on-total-grip-spray-", image: PR_IMG + "750/4-on-total-grip-spray-.webp", goodFor: ["sweaty_hands", "more_grip"] },
-  { name: "Head Wristband Anthracite 5\"", brand: "HEAD", category: "other", price: 8.9, url: PR_URL + "padel-accessories/p/head-wristband-anthracite-5", image: PR_IMG + "17600/AO1vrFK5injkEagCwzOqEPQXoabv9Z-metaMjg1MDcwLWFuX2dyaXNfMS5qcGc%3D-.webp", goodFor: ["sweaty_hands"] }
+  { name: "4ON Total Grip Spray", brand: "4ON", category: "other", price: 22.9, url: PR_URL + "padel-accessories/p/4-on-total-grip-spray-", image: PR_IMG + "750/4-on-total-grip-spray-.webp", goodFor: ["more_grip"] },
+  { name: "Head Wristband Anthracite 5\"", brand: "HEAD", category: "other", price: 8.9, url: PR_URL + "padel-accessories/p/head-wristband-anthracite-5", image: PR_IMG + "17600/AO1vrFK5injkEagCwzOqEPQXoabv9Z-metaMjg1MDcwLWFuX2dyaXNfMS5qcGc%3D-.webp", goodFor: ["frequent_player"] }
 ];
 
 function getPlayerNeeds() {
-  const needs = new Set();
-  const sweat = getAnswer("sweat");
-  if (sweat === "A") needs.add("sweaty_hands");
-  if (sweat !== "A") needs.add("more_grip");
+  const needs = new Set(["more_grip"]);
   if (["B", "C"].includes(getAnswer("joints"))) needs.add("comfort_joints");
-  const level = getAnswer("level");
-  if (level === "A" || level === "B") ["beginner", "frame_protection", "court_grip_footwear"].forEach(n => needs.add(n));
-  const frequency = getAnswer("frequency");
-  if (frequency === "C" || frequency === "D") ["frequent_player", "frame_protection", "travel_storage", "court_grip_footwear"].forEach(n => needs.add(n));
-  const court = getAnswer("court");
-  if (court === "A" || court === "C") needs.add("outdoor");
-  if (court === "B" || court === "C") needs.add("indoor");
+  if (["A", "B"].includes(getAnswer("level"))) ["beginner", "frame_protection"].forEach(n => needs.add(n));
+  if (["C", "D"].includes(getAnswer("frequency"))) ["frequent_player", "frame_protection", "travel_storage"].forEach(n => needs.add(n));
   return needs;
 }
 
@@ -2490,6 +2977,9 @@ function applyCurrentRacket() {
     const arrow = diff > 0.3 ? `+${diff}` : diff < -0.3 ? `${diff}` : "±0";
     html += `<div class="upgrade-row ${cls}"><span class="upgrade-label">${label}</span><span class="upgrade-values">${from} → ${to}</span><span class="upgrade-diff">${arrow}</span></div>`;
   });
+  // Weight has no good or bad direction of its own, so it stays neutral
+  const weightDiff = top.weight - current.weight;
+  html += `<div class="upgrade-row same"><span class="upgrade-label">${t("stat.weight")}</span><span class="upgrade-values">${formatNumber(current.weight)} → ${formatNumber(top.weight)} g</span><span class="upgrade-diff">${weightDiff > 0 ? "+" : weightDiff < 0 ? "-" : "±"}${formatNumber(Math.abs(weightDiff))} g</span></div>`;
   html += `</div>`;
   const priceDiff = Math.round(top.price - current.price);
   html += `<p class="reason">${t("current.priceDiff")(formatEuro(priceDiff, { signed: true, decimals: 0 }))}</p>`;
@@ -2504,10 +2994,10 @@ function buildHistorySection(profile, topThree) {
   if (!previous || !previous.profile) return "";
 
   const statDefs = [
-    [t("results.control"), "control"],
-    [t("results.power"), "power"],
-    [t("results.forgiveness"), "forgive"],
-    [t("results.comfort"), "comfort"]
+    [t("stat.control"), "control"],
+    [t("stat.power"), "power"],
+    [t("stat.forgiveness"), "forgive"],
+    [t("stat.comfort"), "comfort"]
   ];
   const changes = statDefs
     .filter(([, key]) => previous.profile[key] !== profile[key])
@@ -2542,7 +3032,7 @@ function buildPartnerSection() {
 let partnerStage = "idle"; // idle | quiz | done — lets a language switch restore the partner block
 let partnerTargetId = "partnerContent"; // swapped to "inviteContent" when opened via an invite link
 let invitedProfile = null; // set when this page was opened via a partner invite link
-let invitedAnswers = null; // { position, style } from the inviter, sanitized
+let invitedAnswers = null; // { position } from the inviter, sanitized
 
 function startPartnerQuiz() {
   partnerAnswers = {};
@@ -2559,8 +3049,7 @@ function buildPartnerInviteUrl() {
   const half = v => Math.round(v * 2) / 2;
   const payload = {
     p: [profile.control, profile.power, profile.forgive, profile.comfort, profile.net, profile.defense].map(half),
-    pos: getAnswer("position"),
-    sty: getAnswer("style")
+    pos: getAnswer("position")
   };
   const base = location.href.split("#")[0];
   return `${base}#invite=${btoa(encodeURIComponent(JSON.stringify(payload)))}`;
@@ -2592,8 +3081,7 @@ function tryRestoreInvite() {
   if (!profile) return false;
   invitedProfile = profile;
   invitedAnswers = {
-    position: ["A", "B", "C", "D"].includes(decoded.pos) ? decoded.pos : undefined,
-    style: ["A", "B", "C"].includes(decoded.sty) ? decoded.sty : undefined
+    position: ["A", "B", "C", "D"].includes(decoded.pos) ? decoded.pos : undefined
   };
   partnerStage = "idle";
   partnerTargetId = "partnerContent";
@@ -2620,35 +3108,14 @@ function renderPartnerQuestion(options = {}) {
   let html = `<div class="eyebrow">${t("partner.stepLabel")} ${partnerCurrentQuestion + 1}/${total}${def.multi ? t("q.multiTag") : ""}</div><h3>${text.title}</h3>`;
   if (text.hint) html += `<p class="hint">${text.hint}</p>`;
 
-  if (def.range) {
-    const currentValue = partnerAnswers[def.id] || 5;
-    html += `<div class="range-value" id="prv">${currentValue}</div>`;
-    html += `<input class="range" id="partnerRange" type="range" min="1" max="10" value="${currentValue}" aria-label="${text.title} — ${t("q.rangeAria")}">`;
-    html += `<div class="actions">${backButton}<button class="primary" onclick="submitPartnerRange()">${t("q.next")}</button></div>`;
-  } else if (def.multi) {
-    const selected = Array.isArray(partnerAnswers[def.id]) ? partnerAnswers[def.id] : [];
-    html += `<div class="options">`;
-    html += def.opts.map(key => {
-      const isSelected = selected.includes(key);
-      return `<button class="option option-multi${isSelected ? " selected" : ""}" aria-pressed="${isSelected}" data-key="${key}" onclick="togglePartnerAnswer('${key}')"><span class="check" aria-hidden="true"></span>${text.opts[key]}</button>`;
-    }).join("");
-    html += `</div>`;
-    html += `<div class="actions">${backButton}<button class="primary" onclick="goToNextPartner()"${selected.length ? "" : " disabled"}>${t("q.next")}</button></div>`;
-  } else {
-    html += `<div class="options">`;
-    html += def.opts.map(key =>
-      `<button class="option${partnerAnswers[def.id] === key ? " selected" : ""}" aria-pressed="${partnerAnswers[def.id] === key}" data-key="${key}" onclick="choosePartnerAnswer('${key}')">${key}) ${text.opts[key]}</button>`
-    ).join("");
-    html += `</div>`;
-    html += `<div class="actions">${backButton}</div>`;
-  }
+  html += answerButtons(def, partnerAnswers[def.id], "choosePartnerAnswer", "togglePartnerAnswer");
+  const next = def.multi
+    ? `<button class="primary" onclick="goToNextPartner()"${(partnerAnswers[def.id] || []).length ? "" : " disabled"}>${t("q.next")}</button>` : "";
+  html += `<div class="actions">${backButton}${next}</div>`;
 
   const container = getElement(partnerTargetId);
   container.innerHTML = html;
   container.classList.toggle("no-anim", options.animate === false);
-  if (def.range) {
-    getElement("partnerRange").oninput = e => { getElement("prv").textContent = e.target.value; };
-  }
   if (options.focusKey) {
     const option = container.querySelector(`[data-key="${options.focusKey}"]`);
     if (option) option.focus({ preventScroll: true });
@@ -2681,11 +3148,6 @@ function togglePartnerAnswer(choice) {
   }
   partnerAnswers[def.id] = selected;
   renderPartnerQuestion({ animate: false, focusKey: choice });
-}
-
-function submitPartnerRange() {
-  partnerAnswers[PARTNER_QUESTION_DEFS[partnerCurrentQuestion].id] = +getElement("partnerRange").value;
-  goToNextPartner();
 }
 
 function goToNextPartner() {
@@ -2739,7 +3201,7 @@ function finishPartnerQuiz() {
   html += `<div class="radar-wrap">${radar}</div>`;
   html += `<div class="radar-legend"><span><i class="legend-dot legend-user"></i>${mainLabel}</span><span><i class="legend-dot legend-partner"></i>${takerLabel}</span></div>`;
   html += `<p class="reason">${compatText}</p>`;
-  html += `<h3>${t("partner.partnerTop")}</h3>`;
+  html += `<h3>${t(invitedProfile ? "partner.yourTop" : "partner.partnerTop")}</h3>`;
   html += partnerCard;
   html += `<button class="secondary" onclick="startPartnerQuiz()">${t("partner.restart")}</button>`;
   if (invitedProfile) html += `<button class="primary invite-own-test" onclick="restartApp()">${t("invite.ownTest")}</button>`;
@@ -2777,8 +3239,10 @@ function showResults(options = {}) {
   html += `</div></div>`;
 
   html += `<div id="resultsBody"></div>`;
-  html += buildRefinePanel();
   html += `<div id="resultsProfile"></div>`;
+  html += buildAnswerList();
+  html += buildRefinePanel();
+  html += buildTestGuide();
   if (!isSharedView) {
     html += `<button class="secondary results-browse" onclick="openBrowse()">
       <svg width="17" height="17" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M8 3v18M16 3v18M4 8l4-5 4 5M20 16l-4 5-4-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -2880,6 +3344,7 @@ function createTopCard(racket) {
         </div>
         <p class="rec-meta">${racketMeta(racket)}</p>
         <p class="reason">${generateTopReasonText(racket)}</p>
+        ${cautionHtml(racket)}
         ${racketWarnings(racket)}
         <div class="buy-row">
           <span class="price">${formatEuro(racket.price)}</span>
@@ -2909,6 +3374,7 @@ function createAltCard(racket, index, top) {
     </div>
     <p class="rec-meta">${racketMeta(racket)}</p>
     <p class="reason">${index === 0 ? generateTopReasonText(racket) : generateAlternativeText(racket, top)}</p>
+    ${cautionHtml(racket)}
     ${racketWarnings(racket)}
     <div class="buy-row">
       <span class="price">${formatEuro(racket.price)}</span>
@@ -3054,67 +3520,71 @@ function joinList(items) {
   return items.length > 1 ? items.slice(0, -1).join(", ") + ` ${and} ` + items[items.length - 1] : items[0];
 }
 
-function generateTopReasonText(racket) {
-  const profile = getUserProfile();
-  const technique = getAnswer("technique");
-  const joints = getAnswer("joints");
-  const growth = getAnswer("growth");
-  const reasons = [];
+const STAT_LABELS = { power: "stat.power", control: "stat.control", comfort: "stat.comfort", maneuver: "stat.maneuver", effect: "stat.effect", forgiveness: "stat.forgiveness" };
 
-  if (profile.control >= 7 && racket.control >= 8) reasons.push(t("reason.control"));
-  if (profile.power >= 7 && racket.power >= 9) reasons.push(t("reason.power"));
-  if ((profile.forgive >= 7 || technique === "A" || technique === "B") && racket.forgiveness >= 8) {
-    reasons.push(t("reason.sweetSpot"));
-  }
-  if ((profile.comfort >= 7 || joints === "B" || joints === "C") && racket.comfort >= 8) {
-    reasons.push(t("reason.comfort"));
-  }
-  if ((growth === "C" || growth === "D") && racket.growth >= 9) {
-    reasons.push(t("reason.growth"));
-  }
-
-  const shapeMap = { A: "Round", B: "Teardrop", C: "Diamond" };
-  if (shapeMap[getAnswer("shapePreference")] === racket.form) {
-    reasons.push(t("reason.shape")(t("shapePhrase." + racket.form)));
-  }
-
-  const balanceFeel = getAnswer("balanceFeel");
-  if (balanceFeel === "A" && racket.balance === "Low") {
-    reasons.push(t("reason.grippy"));
-  }
-  if (balanceFeel === "C" && racket.balance === "High") {
-    reasons.push(t("reason.headHeavy"));
-  }
-
+// What speaks for this racket, strongest point first. Only names traits the player needs and the racket has.
+function racketPros(racket) {
+  const { total, ideal, target } = scoringContext();
+  const pros = [];
+  const named = []; // traits already covered by the comparison with the current racket
   const current = findRacketByName(getAnswer("currentRacket"));
   if (current) {
     const dislikes = getList("dislikes");
-    const vsCurrent = [];
-    [["A", "power", t("stat.power")], ["B", "control", t("stat.control")], ["F", "forgiveness", t("stat.forgiveness")], ["G", "effect", t("stat.effect")]]
-      .forEach(([key, stat, label]) => {
-        const diff = Math.round((racket[stat] - current[stat]) * 10) / 10;
-        if (dislikes.includes(key) && diff >= 1) vsCurrent.push(t("reason.vsCurrent")(label, diff, current.name));
-      });
-    if (dislikes.includes("C") && racket.comfort - current.comfort >= 1) {
-      vsCurrent.push(t("reason.vsCurrent")(t("stat.comfort"), racket.comfort - current.comfort, current.name));
-    }
-    if (dislikes.includes("D") && current.weight - racket.weight >= 5) {
-      vsCurrent.push(t("reason.lighterThanCurrent")(formatNumber(current.weight - racket.weight), current.name));
-    }
-    if (dislikes.includes("H") && current.price - racket.price >= 15) {
-      vsCurrent.push(t("reason.cheaperThanCurrent")(Math.round(current.price - racket.price), current.name));
-    }
-    reasons.unshift(...vsCurrent);
+    [["A", "power"], ["B", "control"], ["C", "comfort"], ["F", "forgiveness"], ["G", "effect"]].forEach(([key, stat]) => {
+      const diff = Math.round((racket[stat] - current[stat]) * 10) / 10;
+      if (dislikes.includes(key) && diff >= 1) {
+        pros.push(t("reason.vsCurrent")(t(STAT_LABELS[stat]), diff, current.name));
+        named.push(stat);
+      }
+    });
+    if (dislikes.includes("D") && current.weight - racket.weight >= 3) pros.push(t("reason.lighterThanCurrent")(formatNumber(current.weight - racket.weight), current.name));
+    if (dislikes.includes("H") && current.price - racket.price >= 15) pros.push(t("reason.cheaperThanCurrent")(Math.round(current.price - racket.price), current.name));
   }
+  if (racket.weight <= target.weight + 5 && (getAnswer("arm") === "A" || ["B", "C"].includes(getAnswer("joints")))) pros.push(t("reason.lightWeight")(formatNumber(racket.weight)));
+  const shape = { A: "Round", B: "Teardrop", C: "Diamond" }[getAnswer("shapePreference")];
+  if (shape === racket.form) pros.push(t("reason.shape")(t("shapePhrase." + shape)));
+  FIT_STATS
+    .filter(stat => !named.includes(stat) && ideal[stat] >= 0.55 && racket.fit[stat] >= 0.55 && racket[stat] >= 7)
+    .sort((a, b) => total[b] * racket.fit[b] - total[a] * racket.fit[a])
+    .forEach(stat => pros.push(t("reason." + stat)));
+  return pros.slice(0, 3);
+}
 
-  let text = reasons.length
-    ? t("reasonTemplate")(joinList(reasons.slice(0, 4)))
-    : t("reasonFallback");
-
-  if (getBrandPrefs().includes(racket.brand)) {
-    text += t("reasonBrand")(racket.brand);
+// What speaks against it, worst point first: every racket is a compromise, and hiding that helps nobody
+function racketCons(racket) {
+  const { total, ideal, target } = scoringContext();
+  const cons = [];
+  const current = findRacketByName(getAnswer("currentRacket"));
+  if (current) {
+    getList("dislikes").filter(key => COMPLAINT_GAIN[key] && COMPLAINT_GAIN[key](racket, current) <= 0)
+      .forEach(key => cons.push({ weight: 3, text: t("con.unsolved")(optionLabel("dislikes", key), current.name) }));
+    // Switching always costs something, so name the biggest loss
+    const losses = FIT_STATS.map(stat => ({ stat, loss: Math.round((current[stat] - racket[stat]) * 10) / 10 })).sort((a, b) => b.loss - a.loss);
+    if (losses[0].loss >= 2) cons.push({ weight: 0.3 + losses[0].loss / 10, text: t("con.loss")(t(STAT_LABELS[losses[0].stat]), formatNumber(losses[0].loss), current.name) });
   }
-  return text;
+  FIT_STATS.forEach(stat => {
+    const missing = ideal[stat] - racket.fit[stat];
+    if (ideal[stat] >= 0.62 && missing > 0.2 && racket[stat] <= 7) cons.push({ weight: missing * total[stat], text: t("con.stat")(t(STAT_LABELS[stat]), formatNumber(racket[stat])) });
+  });
+  const weightGap = racket.weight - target.weight;
+  if (weightGap > 7) cons.push({ weight: weightGap / 8, text: t("con.heavy")(formatNumber(racket.weight), targetWords(target).weight) });
+  if (weightGap < -9) cons.push({ weight: -weightGap / 14, text: t("con.light")(formatNumber(racket.weight), targetWords(target).weight) });
+  if (racket.hardness - target.core > 1.8) cons.push({ weight: (racket.hardness - target.core) / 2, text: t("con.hard") });
+  if (target.core - racket.hardness > 1.8) cons.push({ weight: (target.core - racket.hardness) / 4, text: t("con.soft") });
+  if (headHeaviness(racket) - target.head > 0.3) cons.push({ weight: (headHeaviness(racket) - target.head) * 3, text: t("con.head") });
+  if (racket.level === "Advanced" && ["A", "B"].includes(getAnswer("level"))) cons.push({ weight: 0.8, text: t("con.level") });
+  return cons.sort((a, b) => b.weight - a.weight).slice(0, 2).map(con => con.text);
+}
+
+function generateTopReasonText(racket) {
+  const pros = racketPros(racket);
+  const text = pros.length ? t("reasonTemplate")(joinList(pros)) : t("reasonFallback");
+  return getBrandPrefs().includes(racket.brand) ? text + t("reasonBrand")(racket.brand) : text;
+}
+
+function cautionHtml(racket) {
+  const cons = racketCons(racket);
+  return `<p class="caution"><b>${t("con.label")}</b> ${cons.length ? cons.join(". ") + "." : t("con.none")}</p>`;
 }
 
 function generateAlternativeText(racket, top) {
@@ -3159,33 +3629,25 @@ const WEAKNESS_TIPS = {
   de: {
     A: "Power: Sie kommt im Padel vor allem aus Timing und Körperrotation, nicht aus dem Arm. Trainiere den Smash mit Ganzkörperbewegung und triff den Ball am höchsten Punkt.",
     B: "Kontrolle: Spiele mehr Bälle mit mittlerem Tempo gezielt in die Mitte oder auf die Füße der Gegner. Zielübungen mit Hütchen helfen, Präzision vor Tempo zu stellen.",
-    C: "Return: Kurze Ausholbewegung, Ball früh nehmen und bevorzugt tief in die Mitte spielen — so kommt der Aufschläger nicht bequem ans Netz.",
-    D: "Aufschlag: Konstanz vor Tempo. Der Ball wird nach dem Aufprall auf Hüfthöhe oder darunter getroffen — ziele auf die Ecke zur Seitenwand oder auf den Körper und variiere mit Slice.",
     E: "Netzspiel: Kontinentalgriff, kurze Blockbewegung statt Ausholen, Schläger immer vor dem Körper. Ein Split-Step vor jedem gegnerischen Schlag verbessert dein Timing.",
     F: "Defensive: Übe das Spiel mit der Glaswand — Ball abprallen lassen, mitdrehen, danach spielen. Der hohe Lob ist deine beste Waffe, um die Gegner vom Netz zu drängen.",
-    G: "Timing: Mach bei jedem gegnerischen Schlag einen Split-Step und bereite den Schläger früh vor. Ein kurzes Handyvideo deiner Schläge oder eine Trainerstunde zeigt Technikfehler schnell."
+    I: "Effet: Bandeja und Víbora leben vom Schnitt, nicht vom Tempo. Triff den Ball vor dem Körper mit leicht geöffneter Schlagfläche und zieh seitlich durch."
   },
   en: {
     A: "Power: In padel it mainly comes from timing and body rotation, not the arm. Train the smash with a full-body motion and hit the ball at its highest point.",
     B: "Control: Play more mid-paced balls deliberately into the middle or at your opponents' feet. Target drills with cones help prioritize precision over pace.",
-    C: "Return: Short backswing, take the ball early and prefer to play deep into the middle — that keeps the server from comfortably reaching the net.",
-    D: "Serve: Consistency over pace. The ball is hit at or below hip height after the bounce — aim for the corner near the side wall or the body, and vary with slice.",
     E: "Net play: Continental grip, short block motion instead of a backswing, racket always in front of your body. A split-step before every opponent shot improves your timing.",
     F: "Defense: Practice playing off the glass wall — let the ball bounce off, turn with it, then play it. The high lob is your best weapon to push opponents off the net.",
-    G: "Timing: Do a split-step on every opponent shot and prepare your racket early. A short phone video of your strokes or a coaching session quickly reveals technique flaws."
+    I: "Spin: The bandeja and víbora live from slice, not pace. Meet the ball in front of you with a slightly open face and brush across it."
   }
 };
 
 function getProgressStage() {
-  const scale = { A: 0, B: 1, C: 2, D: 3 };
-  const values = ["level", "technique", "frequency", "level2"]
-    .map(id => scale[getAnswer(id)])
-    .filter(value => value !== undefined);
-  const average = values.length ? values.reduce((sum, value) => sum + value, 0) / values.length : 0;
-  return {
-    index: Math.round(average / 3 * (STAGES[LANG].length - 1)),
-    percent: Math.max(6, Math.round(average / 3 * 100))
-  };
+  const steps = STAGES[LANG].length - 1;
+  const level = { A: 0, B: 1, C: 2, D: 3, E: 4 }[getAnswer("level")] || 0;
+  const technique = { A: 0, B: 1.3, C: 2.7, D: 4 }[getAnswer("technique")];
+  const value = technique === undefined ? level : level * 0.75 + technique * 0.25;
+  return { index: Math.round(value), percent: Math.max(6, Math.round(value / steps * 100)) };
 }
 
 const PLAYER_TYPES = {
@@ -3206,13 +3668,12 @@ const PLAYER_TYPES = {
 };
 
 function getPlayerType(profile, stageIndex) {
-  const style = getAnswer("style");
   const position = getAnswer("position");
   const types = PLAYER_TYPES[LANG];
   if (stageIndex === 0) return types.beginner;
-  if (style === "C" || position === "D" || (profile.power >= 8 && profile.power > profile.control)) return types.power;
+  if (position === "D" || (position !== "A" && profile.power >= 9)) return types.power;
   if (position === "C") return types.net;
-  if (style === "A" || position === "A") return types.defender;
+  if (position === "A") return types.defender;
   return types.allround;
 }
 
@@ -3220,21 +3681,17 @@ const PLAYER_STRINGS = {
   de: {
     cleanTechnique: "Saubere Technik",
     practice: "Viel Spielpraxis",
-    otherSports: "Ballgefühl aus anderen Schlägersportarten",
+    ownPace: "Eigenes Tempo im Schlag",
+    cleanHits: "Treffpunkt in der Mitte",
     netPresence: "Präsenz am Netz",
     patience: "Geduld von hinten",
     flexible: "Flexibel auf beiden Positionen",
-    variable: "Variables Spiel",
     motivation: "Motivation, besser zu werden",
     jointFocus: "Gelenkbelastung im Blick behalten",
     jointTip: "Gelenke: Unterarm und Schulter vor jeder Session aufwärmen und einen weichen Schläger mit großem Sweet Spot nutzen. Anhaltende Beschwerden ärztlich abklären lassen.",
-    tennisTip: "Aus dem Tennis: Schwinge im Padel kompakter, verzichte auf starken Topspin und nutze die Wände, statt jeden Ball direkt zu nehmen.",
-    badmintonTip: "Aus dem Badminton: Halte das Handgelenk vor allem am Netz stabil — Kontrolle kommt im Padel aus einer ruhigen Schlagfläche.",
-    tableTennisTip: "Aus dem Tischtennis: Deine Reflexe sind am Netz Gold wert — achte auf eine kompakte, stabile Schlagfläche statt viel Handgelenk.",
-    squashTip: "Aus dem Squash: Dein Wandgefühl ist ein echter Vorteil — nutze es bewusst bei Bällen aus der Rückwand.",
+    timingTip: "Treffpunkt: Mach bei jedem gegnerischen Schlag einen Split-Step und bereite den Schläger früh vor. Ein kurzes Handyvideo oder eine Trainerstunde zeigt schnell, warum du die Mitte verfehlst.",
     frequencyTip: "Regelmäßigkeit: Eine feste Session pro Woche bringt deutlich mehr Fortschritt als unregelmäßiges Spielen.",
     diamondBeginnerTip: "Kopfform: Diamond-Schläger verzeihen wenig. Für den Einstieg sind runde oder Teardrop-Schläger meist die bessere Wahl — der Finder berücksichtigt das bereits.",
-    idea1: "Teste vor dem Kauf nach Möglichkeit einen der empfohlenen Schläger im Club oder beim Händler.",
     idea2: "Vorjahresmodelle sind oft deutlich günstiger bei nahezu gleicher Leistung.",
     idea3: "Such dir einen Partner, der gerne ans Netz geht — Verteidiger und Netzspieler ergänzen sich im Doppel ideal.",
     idea4: "Ein geduldiger Partner, der von hinten viele Bälle zurückbringt, ergänzt dein Netzspiel ideal.",
@@ -3244,21 +3701,17 @@ const PLAYER_STRINGS = {
   en: {
     cleanTechnique: "Clean technique",
     practice: "Lots of match practice",
-    otherSports: "Ball feel from other racket sports",
+    ownPace: "Your own pace in the shots",
+    cleanHits: "Hitting the middle",
     netPresence: "Presence at the net",
     patience: "Patience from the back",
     flexible: "Flexible in both positions",
-    variable: "Variable game",
     motivation: "Motivation to improve",
     jointFocus: "Keep an eye on joint strain",
     jointTip: "Joints: Warm up your forearm and shoulder before every session and use a soft racket with a big sweet spot. Get persistent discomfort checked by a doctor.",
-    tennisTip: "From tennis: Swing more compactly in padel, skip heavy topspin, and use the walls instead of taking every ball on the fly.",
-    badmintonTip: "From badminton: Keep your wrist stable, especially at the net — control in padel comes from a steady hitting surface.",
-    tableTennisTip: "From table tennis: Your reflexes are gold at the net — focus on a compact, stable hitting surface rather than a lot of wrist.",
-    squashTip: "From squash: Your wall sense is a real advantage — use it deliberately on balls off the back wall.",
+    timingTip: "Contact point: Do a split-step on every opponent shot and prepare your racket early. A short phone video or a coaching session quickly shows why you miss the middle.",
     frequencyTip: "Consistency: One fixed session a week brings noticeably more progress than playing irregularly.",
     diamondBeginnerTip: "Head shape: Diamond rackets forgive very little. For getting started, round or teardrop rackets are usually the better choice — the finder already accounts for that.",
-    idea1: "If possible, try one of the recommended rackets at a club or retailer before buying.",
     idea2: "Last year's models are often noticeably cheaper for almost the same performance.",
     idea3: "Find a partner who likes to go to the net — defenders and net players complement each other perfectly in doubles.",
     idea4: "A patient partner who retrieves a lot of balls from the back complements your net game perfectly.",
@@ -3272,36 +3725,32 @@ function buildPlayerAnalysis(profile) {
   const stages = STAGES[LANG];
   const type = getPlayerType(profile, stage.index);
   const weaknesses = getList("weakness").filter(key => key !== "H");
-  const sports = getList("sports");
   const position = getAnswer("position");
   const joints = getAnswer("joints");
   const S = PLAYER_STRINGS[LANG];
-  const weaknessLabels = questionText("weakness").opts;
+  const weaknessTags = questionText("weakness").tags;
   const tipsDict = WEAKNESS_TIPS[LANG];
 
   const strengths = [];
   if (["C", "D"].includes(getAnswer("technique"))) strengths.push(S.cleanTechnique);
   if (["C", "D"].includes(getAnswer("frequency"))) strengths.push(S.practice);
-  if (sports.some(s => s !== "A")) strengths.push(S.otherSports);
+  if (getAnswer("swing") === "C") strengths.push(S.ownPace);
   if (position === "C" || position === "D") strengths.push(S.netPresence);
   if (position === "A") strengths.push(S.patience);
   if (position === "B") strengths.push(S.flexible);
-  if (getAnswer("style") === "B") strengths.push(S.variable);
   if (!strengths.length) strengths.push(S.motivation);
 
-  const focusAreas = weaknesses.map(key => weaknessLabels[key]);
+  const focusAreas = weaknesses.map(key => weaknessTags[key]);
+  if (getAnswer("technique") === "A") focusAreas.push(S.cleanHits);
   if (joints === "B" || joints === "C") focusAreas.push(S.jointFocus);
 
   const tips = weaknesses.map(key => tipsDict[key]);
+  if (["A", "B"].includes(getAnswer("technique"))) tips.push(S.timingTip);
   if (joints === "B" || joints === "C") tips.push(S.jointTip);
-  if (sports.includes("B")) tips.push(S.tennisTip);
-  if (sports.includes("C")) tips.push(S.badmintonTip);
-  if (sports.includes("D")) tips.push(S.tableTennisTip);
-  if (sports.includes("E")) tips.push(S.squashTip);
   if (["A", "B"].includes(getAnswer("frequency"))) tips.push(S.frequencyTip);
-  if (getAnswer("technique") === "A" && getAnswer("shapePreference") === "C") tips.push(S.diamondBeginnerTip);
+  if (["A", "B"].includes(getAnswer("level")) && getAnswer("shapePreference") === "C") tips.push(S.diamondBeginnerTip);
 
-  const ideas = [S.idea1];
+  const ideas = [];
   if (["A", "B"].includes(getAnswer("budget"))) ideas.push(S.idea2);
   if (position === "A") ideas.push(S.idea3);
   if (position === "C" || position === "D") ideas.push(S.idea4);
@@ -3374,15 +3823,16 @@ function showInstallBanner() {
 function sanitizeAnswers(raw) {
   const clean = {};
   if (!raw || typeof raw !== "object") return clean;
-  QUICK_QUESTION_DEFS.concat(PRO_EXTRA_QUESTION_DEFS).forEach(def => {
+  QUICK_QUESTION_DEFS.concat(PRO_EXTRA_QUESTION_DEFS, LEGACY_QUESTION_DEFS).forEach(def => {
     const value = raw[def.id];
     if (value === undefined || value === null) return;
-    if (def.range) {
+    if (def.range || def.duel) {
       const n = Math.round(+value);
-      if (n >= 1 && n <= 10) clean[def.id] = n;
+      if (n >= 1 && n <= (def.duel ? 5 : 10)) clean[def.id] = n;
     } else if (def.racketSearch) {
       const match = findRacketByName(value);
       if (match) clean[def.id] = match.name;
+      else if (value === "none" || value === "other") clean[def.id] = value;
     } else if (def.multi) {
       const list = (Array.isArray(value) ? value : [value]).filter(key => def.opts.includes(key));
       if (list.length) clean[def.id] = [...new Set(list)];
@@ -3491,9 +3941,11 @@ function renderResume() {
     answers = draft.a;
     activeQuestions = questionsFor(draft.m);
     const total = getVisibleQuestions().length;
+    const open = getVisibleQuestions().findIndex(def => answers[def.id] === undefined);
+    const position = open < 0 ? draft.q : Math.min(draft.q, open);
     answers = saved;
     activeQuestions = savedQuestions;
-    html += `<button type="button" class="link-btn" onclick="resumeQuiz()">${t("home.resumeQuiz")(Math.min(draft.q + 1, total), total)}</button>`;
+    html += `<button type="button" class="link-btn" onclick="resumeQuiz()">${t("home.resumeQuiz")(Math.min(position + 1, total), total)}</button>`;
   }
   if (last && last.top && findRacketByName(last.top)) {
     html += `<button type="button" class="link-btn" onclick="openLastResult()">${t("home.lastResult")(findRacketByName(last.top).name)}</button>`;

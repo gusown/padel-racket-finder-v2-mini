@@ -5,29 +5,34 @@ Ein persönlicher Finder für den passenden Padel-Schläger — mit echten Model
 ## Features
 
 - **Zweisprachig:** Deutsch/Englisch umschaltbar per Klick, Auswahl wird gespeichert
-- **Zwei Testmodi:** Quick Test (17–19 Fragen, ~4–6 Min) oder Pro Test (bis zu 28 Fragen, ~8–10 Min) mit zusätzlichen Fragen zu Gewicht, Balance-Gefühl, Wettkampf-Niveau, Verletzungsdetails, Indoor/Outdoor, Marke, Budget-Flexibilität und Handschweiß
-- **Dein aktueller Schläger als Referenz:** Optional deinen jetzigen Schläger auswählen und angeben, was dich stört (z. B. zu wenig Power, zu hart, zu schwer) und was du magst — die Empfehlungen verbessern gezielt genau diese Punkte
+- **Zwei Testmodi:** Quick Test (13–16 Fragen, ca. 3 Min) fragt nur nach deinem Spiel, Pro Test (20–23 Fragen, ca. 5 Min) zusätzlich nach Kopfform, Gewicht, Balance, Marken, Budget-Spielraum und No-Gos
+- **Dein aktueller Schläger als Referenz:** Gib an, was dich an ihm stört und was bleiben soll. Die Empfehlung sucht gezielt danach und sagt offen, wenn ein Modell einen Punkt nicht löst
 - **No-Gos:** Ausschließen, was du auf keinen Fall willst (Diamond-Form, über 365 g, harter Kern, kopflastig, Einsteiger-Modelle)
-- **Score-Aufschlüsselung:** 50 Punkte hätte ein durchschnittlicher Schläger für dein Profil. Beim Top-Match siehst du, in welchen Bereichen (Spielstil, Wünsche, Niveau, Gelenke, Gewicht & Balance, Budget, No-Gos, Vergleich mit deinem Schläger) Punkte dazukommen oder abgehen
-- **Passendes Zubehör:** Echte Produkte von padelreference.com (Overgrips, Bälle, Rahmenschutz, Taschen, Dämpfer, Griffspray) — ausgewählt nach Handschweiß, Gelenken, Spielhäufigkeit, Niveau und Indoor/Outdoor
-- **Mehrfachauswahl** bei Schwächen, Racketsport-Erfahrung, Verletzungsregionen, Marken und No-Gos
-- **290 reale Schläger** von 20 Marken (HEAD, Adidas, Babolat, Wilson, Bullpadel, NOX, Siux, StarVie, Tecnifibre, Dunlop, Oxdog, Osaka, Drop Shot, Joma, Varlion, Black Crown, Royal Padel, Lok, Pallap, Lacoste), darunter 44 Modelle der Saison 2027, mit echten Produktbildern, Produktlinks und Preisen
+- **Score-Aufschlüsselung:** 50 Punkte hätte ein durchschnittlicher Schläger für dein Profil. Beim Top-Match siehst du, in welchen Bereichen Punkte dazukommen oder abgehen
+- **Live-Vorschau:** Schon während des Tests siehst du, welche drei Schläger gerade vorn liegen
+- **Schläger-Steckbrief:** Dein Zielgewicht, deine Kopfform, Balance und Kernhärte mit Begründung. Damit kannst du auch in jedem anderen Shop suchen
+- **Ehrliche Nachteile:** Zu jeder Empfehlung steht, worauf du achten solltest
+- **Antworten einzeln ändern:** Auf der Ergebnisseite lässt sich jede Antwort anpassen, ohne den Test zu wiederholen
+- **Checkliste fürs Probespielen:** Vier kurze Tests für Club oder Laden, die wichtigste für dich zuerst
+- **Passendes Zubehör:** Echte Produkte von padelreference.com (Overgrips, Bälle, Rahmenschutz, Taschen, Dämpfer, Griffspray), ausgewählt nach Gelenken, Spielhäufigkeit und Niveau
+- **Mehrfachauswahl** bei Schwächen, Verletzungsregionen, Marken und No-Gos, Schieberegler zwischen zwei Seiten bei Geschmacksfragen
+- **317 reale Schläger** von 22 Marken (HEAD, Adidas, Babolat, Wilson, Bullpadel, NOX, Siux, StarVie, Tecnifibre, Dunlop, Oxdog, Osaka, Drop Shot, Joma, Varlion, Black Crown, Royal Padel, Lok, Pallap, Lacoste, Cork, Slazenger), darunter 44 Modelle der Saison 2027, mit echten Produktbildern, Produktlinks und Preisen
 - **Erklärung zu jeder Frage**, damit auch Einsteiger die Fachbegriffe verstehen
 - **Visuelle Profil-Analyse:** Netzdiagramm, das dein Spielprofil mit deinem Top-Match vergleicht
 - **Detaillierte Spieler-Analyse:** Spielertyp, Entwicklungsstand, Stärken/Baustellen und persönliche Trainingstipps
 - **Top 3 Empfehlungen** mit großem Produktbild, Stat-Vergleich und nachvollziehbarer Begründung — dazu Tipps: ein günstigeres Modell, eins knapp über dem Budget oder das fast gleiche Vorjahresmodell
 - **Detailansicht für jeden Schläger:** Bild, technische Daten, Testwerte, Preis, dein persönlicher Score und ähnliche Modelle
 - **Nichts geht verloren:** Ein angefangener Test lässt sich später fortsetzen, dein letztes Ergebnis bleibt auf dem Gerät gespeichert
-- **Ergebnis teilen:** Ein Link öffnet dein Ergebnis 1:1 nach — inklusive aller drei empfohlenen Schläger. Zusätzlich als Text zum Einfügen in WhatsApp & Co. kopierbar
+- **Ergebnis teilen:** Ein kurzer Link öffnet dein Ergebnis 1:1 nach, inklusive aller drei empfohlenen Schläger. Zusätzlich als Text zum Einfügen in WhatsApp & Co. kopierbar
 - **Doppel-Check:** Dein:e Partner:in macht einen kurzen Check, ihr bekommt ein gemeinsames Team-Profil, eine Rollenverteilungs-Einschätzung (Netz/Hinten) und den passenden Schläger für beide
 - **Partner-Einladungslink:** Den Doppel-Check als Link verschicken — dein:e Partner:in macht ihn auf dem eigenen Handy und sieht direkt, wie gut ihr zusammenpasst
 - **Schläger vergleichen** direkt als Button auf der Startseite und der Ergebnisseite (mit deinem persönlichen Score)
 - **Fortschritt über Zeit:** Frühere Testergebnisse werden lokal gespeichert; beim nächsten Test siehst du, was sich verändert hat
-- **Browse & Vergleichen:** Alle 290 Schläger durchsuchen, nach Form, Marke, Niveau, Saison und Preis filtern, sortieren und bis zu 3 direkt im Netzdiagramm und in einer Vergleichstabelle gegenüberstellen — der beste Wert pro Zeile wird hervorgehoben, ganz ohne Quiz
+- **Browse & Vergleichen:** Alle 317 Schläger durchsuchen, nach Form, Marke, Niveau, Saison und Preis filtern, sortieren und bis zu 3 direkt im Netzdiagramm und in einer Vergleichstabelle gegenüberstellen — der beste Wert pro Zeile wird hervorgehoben, ganz ohne Quiz
 - **Ergebnis verfeinern:** Regler für Kontrolle, Power, Komfort und Preis berechnen die Top 3 live neu — ohne den Test zu wiederholen
 - **Upgrade-Check:** Deinen aktuellen Schläger auswählen und sehen, was sich mit dem Top-Match konkret verbessert (pro Wert und beim Preis)
 - **Persönlicher Score im Browse-Modus:** Nach dem Test zeigt jede Schläger-Karte und die Vergleichstabelle, wie gut das Modell zu deinem Profil passt
-- **Sieger-Abstand:** Zeigt, ob Platz 1 ein klarer Favorit ist oder ein Kopf-an-Kopf-Rennen mit Platz 2
+- **Stabilitäts-Check:** Jede Antwort wird einzeln um eine Stufe verschoben. Du siehst, wie oft dein Top-Match unter den ersten drei bleibt und an welchen Fragen es hängt
 - **Zurück-Taste funktioniert:** Browser- und Handy-Zurück wechseln zwischen Start, Testauswahl, Quiz, Ergebnis und Vergleich, statt die Seite zu verlassen
 - **Installierbar (PWA):** Auf dem Homescreen speichern, funktioniert dank Offline-Cache auch ohne Netz im Laden
 - **Sanfte Animationen** — Übergänge, Zähl-Effekte und Balken-Animationen bei den Ergebnissen
@@ -57,13 +62,26 @@ Alle Schläger, ihre technischen Daten (Form, Gewicht, Balance, Kernhärte, Spie
 
 ⚠️ **Wichtig:** Preise und Verfügbarkeit ändern sich laufend. Die App zeigt den Preis zum Zeitpunkt der Recherche — vor dem Kauf immer den aktuellen Preis und die Verfügbarkeit über den Link im Shop prüfen. Manche Modelle können bei padelreference.com zeitweise ausverkauft sein; da die meisten Nutzer:innen den Schläger ohnehin bei ihrem eigenen Händler suchen, ist ein Modell trotzdem gelistet — es muss nur wirklich existieren und echte Daten haben.
 
-## Die Auswahl: Warum "nur" 290 Modelle?
+## Die Auswahl: Warum "nur" 317 Modelle?
 
-Das Projekt ist bewusst ein **Finder**, nicht ein **Shop**. Eine kuratierte Auswahl über alle Preisklassen, Kopfformen und Spielniveaus verhindert, dass das Ergebnis durch tausende kaum unterscheidbare Modelle verwässert wird — deckt aber trotzdem Einsteiger- bis Profi-Schläger von 20 Marken ab. Aufgenommen werden nur Modelle mit vollständigen Testwerten, Specs und Preis; Seiten mit offensichtlichen Tippfehlern in den Werten (z. B. 0 g Gewicht) bleiben außen vor.
+Das Projekt ist bewusst ein **Finder**, nicht ein **Shop**. Eine kuratierte Auswahl über alle Preisklassen, Kopfformen und Spielniveaus verhindert, dass das Ergebnis durch tausende kaum unterscheidbare Modelle verwässert wird — deckt aber trotzdem Einsteiger- bis Profi-Schläger von 22 Marken ab. Aufgenommen werden nur Modelle mit vollständigen Testwerten, Specs und Preis; Seiten mit offensichtlichen Tippfehlern in den Werten (z. B. 0 g Gewicht) bleiben außen vor.
 
 ## Wie das Matching funktioniert
 
-Aus deinen Antworten entsteht ein Wunschprofil: wie viel Kontrolle, Power, Fehlertoleranz, Komfort, Handling und Effet zu dir passen. Jeder Schläger wird damit verglichen. Verglichen wird nicht der nackte Testwert, sondern wie er im Vergleich zu allen anderen Modellen dasteht — sonst würden immer dieselben Top-Schläger gewinnen. Zu wenig von einer Eigenschaft kostet mehr Punkte als zu viel. Dazu kommen Niveau, Gelenke, Gewicht, Balance, Budget und No-Gos. 50 Punkte entsprechen dem Durchschnitt aller Schläger für dein Profil, 100 wäre in jeder Kategorie das beste Modell.
+Aus deinen Antworten entstehen zwei Dinge:
+
+1. **Ein Wunschprofil:** wie viel Kontrolle, Power, Fehlertoleranz, Komfort, Handling und Effet zu dir passen. Verglichen wird nicht der nackte Testwert, sondern wie ein Schläger im Vergleich zu allen anderen dasteht, sonst würden immer dieselben Top-Schläger gewinnen.
+2. **Zielwerte für die Bauart:** Gewicht, Kopfform mit Balance und Kernhärte. Jede Abweichung kostet Punkte, zu schwer oder zu hart mehr als zu leicht oder zu weich.
+
+Dazu kommen Niveau, Gelenke, Budget, No-Gos und der Vergleich mit deinem jetzigen Schläger. 50 Punkte entsprechen dem Durchschnitt aller Schläger für dein Profil, 100 wäre in jeder Kategorie das beste Modell.
+
+### Wie gut ist das belegt?
+
+- Die Testwerte stammen von einem Händler. Es sind Einschätzungen, keine Messungen.
+- 59 Schläger aus dem Finder wurden mit [Labormessungen der Tennis Warehouse University](https://twu.tennis-warehouse.com/learning_center/padel/padelspecs.php) verglichen. Gewicht und Kernhärte zeigen in die richtige Richtung, Angaben zur Balance kaum. Deshalb zählt Balance am wenigsten. Wer Beschwerden angibt, bekommt auch laut Messung leichtere und weichere Schläger.
+- Bei der Power liegen die meisten Schläger laut [Laborstudie](https://twu.tennis-warehouse.com/learning_center/padel/racketpower.php) nur 5 bis 7 Prozent auseinander. Wichtiger ist, wie schnell du schwingen kannst. Darum fragt der Test nach Arm und Schwung.
+- In einer [Befragung von 950 Amateuren](https://pmc.ncbi.nlm.nih.gov/articles/PMC9779620/) fielen Schläger ab 350 g etwas häufiger mit Verletzungen am Oberkörper zusammen. Der Zusammenhang war schwach.
+- Ein Probespiel ersetzt das alles nicht.
 
 ## Code-Struktur
 

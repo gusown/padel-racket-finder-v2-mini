@@ -482,9 +482,6 @@ const UI = {
     "q.next": "Weiter →",
     "q.multiTag": " · Mehrfachauswahl",
     "q.frage": "Frage",
-    "results.badge": "Dein Padel Racket Fit",
-    "results.quickLabel": "Quick-Analyse",
-    "results.proLabel": "Pro-Analyse",
     "results.title": "Dein Match",
     "results.desc": n => `Dein Profil im Vergleich mit allen ${n} Schlägern im Finder.`,
     "analysis.title": "Dein Profil und dein Match",
@@ -530,7 +527,6 @@ const UI = {
     "alt.cheaper": diff => `rund ${diff} € günstiger`,
     "alt.pricier": diff => `rund ${diff} € teurer`,
     "alt.shape": (a, b) => `Kopfform ${a} statt ${b}`,
-    "player.badge": "Spielerprofil im Detail",
     "player.typeTitle": name => `Dein Spielertyp: ${name}`,
     "player.stageLabel": "Entwicklungsstand",
     "player.nextStep": "Nächster Schritt:",
@@ -562,15 +558,7 @@ const UI = {
     "invite.ownTest": "Jetzt selbst den kompletten Test machen →",
     "current.matched": name => `Gefunden: ${name}`,
 
-    "share.title": "Ergebnis teilen",
-    "share.desc": "Der Link öffnet dein Ergebnis mit allen drei Schlägern. Nach einem Update der Schläger-Daten kann es sich leicht ändern.",
-    "share.button": "Teilen",
-    "share.copyLink": "Link kopieren",
     "share.copiedLink": "Link kopiert",
-    "share.copiedText": "Ergebnis kopiert, zum Einfügen bereit",
-    "share.textIntro": n => `🎾 Mein Padel Racket Fit (${n}/100 Top-Match):`,
-    "share.textLine": (rank, name, score) => `#${rank} ${name} — ${score}/100`,
-    "share.textOutro": "Mach den Test selbst:",
     "share.native": "Mein Padel Racket Fit",
 
     "history.title": "Dein Fortschritt",
@@ -581,11 +569,6 @@ const UI = {
     "history.noChange": "Keine Veränderung zu deinem letzten Test.",
     "history.clear": "Verlauf löschen",
 
-    "partner.badge": "Doppel-Check",
-    "partner.title": "Wie passt ihr als Team zusammen?",
-    "partner.desc": n => `Padel wird zu zweit gespielt. Lass deinen Partner / deine Partnerin einen kurzen ${n}-Fragen-Check machen — wir zeigen euch, wie sich eure Profile ergänzen und wer eher Netz oder hinten spielen sollte.`,
-    "partner.start": "Partner-Check starten →",
-    "partner.inviteLink": "Einladungslink für Partner kopieren",
     "invite.badge": "Einladung zum Doppel-Check",
     "invite.title": "Du wurdest eingeladen",
     "invite.desc": "Ein:e Freund:in hat dir seinen/ihren Padel-Profil-Check geschickt. Mach den kurzen Check und seht, wie gut ihr als Doppel zusammenpasst.",
@@ -631,8 +614,6 @@ const UI = {
 
     "pwa.installTitle": "App installieren",
     "pwa.installDesc": "Auf dem Homescreen speichern — öffnet sich wie eine App, auch bei schwachem Netz.",
-    "pwa.installBtn": "Installieren",
-    "pwa.installDismiss": "Nicht jetzt",
 
     "refine.title": "Getestet und nicht ganz richtig?",
     "refine.desc": "Verschiebe die Regler, deine Top 3 werden sofort neu berechnet.",
@@ -643,7 +624,6 @@ const UI = {
     "refine.less": "weniger",
     "refine.more": "mehr",
     "refine.reset": "Zurücksetzen",
-    "current.badge": "Upgrade-Check",
     "current.title": "Welchen Schläger spielst du gerade?",
     "current.desc": "Wähle dein aktuelles Modell aus der Liste — wir zeigen dir, was sich mit deinem Top-Match konkret verbessern würde.",
     "current.knownTitle": "Dein Schläger im direkten Vergleich",
@@ -699,7 +679,6 @@ const UI = {
     "home.newTitle": season => `Neu für die Saison ${season}`,
     "home.newAll": n => `Alle ${n} Neuheiten ansehen`,
     "home.resumeQuiz": (step, total) => `Test fortsetzen (Frage ${step} von ${total})`,
-    "home.lastResult": name => `Letztes Ergebnis ansehen: ${name}`,
     "browse.filterSeason": "Saison",
     "browse.allSeasons": "Alle Saisons",
     "browse.season": year => `Saison ${year}`,
@@ -715,7 +694,6 @@ const UI = {
     "browse.compareJump": "Vergleich ansehen ↓",
     "radar.aria": "Netzdiagramm: Kontrolle, Power, Sweet Spot, Komfort, Netzspiel, Defensive",
     "refine.aria": label => `Gewichtung ${label}`,
-    "acc.badge": "Passt dazu",
     "acc.title": "Zubehör, das zu deinem Profil passt",
     "acc.desc": "Ausgewählt anhand deiner Antworten — pro Kategorie das passendste Produkt.",
     "acc.why": "Passt, weil",
@@ -838,9 +816,6 @@ const UI = {
     "q.next": "Next →",
     "q.multiTag": " · multiple choice",
     "q.frage": "Question",
-    "results.badge": "Your Padel Racket Fit",
-    "results.quickLabel": "Quick analysis",
-    "results.proLabel": "Pro analysis",
     "results.title": "Your match",
     "results.desc": n => `Your profile compared with all ${n} rackets in the finder.`,
     "analysis.title": "Your profile and your match",
@@ -886,7 +861,6 @@ const UI = {
     "alt.cheaper": diff => `about €${diff} cheaper`,
     "alt.pricier": diff => `about €${diff} pricier`,
     "alt.shape": (a, b) => `${a} shape instead of ${b}`,
-    "player.badge": "Your player profile in detail",
     "player.typeTitle": name => `Your player type: ${name}`,
     "player.stageLabel": "Progress stage",
     "player.nextStep": "Next step:",
@@ -918,15 +892,7 @@ const UI = {
     "invite.ownTest": "Now take the full test yourself →",
     "current.matched": name => `Found: ${name}`,
 
-    "share.title": "Share result",
-    "share.desc": "The link opens your result with all three rackets. It can shift slightly after a racket data update.",
-    "share.button": "Share",
-    "share.copyLink": "Copy link",
     "share.copiedLink": "Link copied",
-    "share.copiedText": "Result copied, ready to paste",
-    "share.textIntro": n => `🎾 My Padel Racket Fit (${n}/100 top match):`,
-    "share.textLine": (rank, name, score) => `#${rank} ${name} — ${score}/100`,
-    "share.textOutro": "Take the test yourself:",
     "share.native": "My Padel Racket Fit",
 
     "history.title": "Your progress",
@@ -937,11 +903,6 @@ const UI = {
     "history.noChange": "No change since your last test.",
     "history.clear": "Clear history",
 
-    "partner.badge": "Doubles check",
-    "partner.title": "How well do you match as a team?",
-    "partner.desc": n => `Padel is played in pairs. Have your partner take a short ${n}-question check — we'll show you how your profiles complement each other and who should play net or back.`,
-    "partner.start": "Start partner check →",
-    "partner.inviteLink": "Copy invite link for partner",
     "invite.badge": "Doubles check invite",
     "invite.title": "You've been invited",
     "invite.desc": "A friend sent you their padel profile check. Take the short check and see how well you match up as a doubles pair.",
@@ -987,8 +948,6 @@ const UI = {
 
     "pwa.installTitle": "Install app",
     "pwa.installDesc": "Save to your home screen — opens like an app, even on a weak connection.",
-    "pwa.installBtn": "Install",
-    "pwa.installDismiss": "Not now",
 
     "refine.title": "Tried it and not quite right?",
     "refine.desc": "Move the sliders and your top 3 recalculate instantly.",
@@ -999,7 +958,6 @@ const UI = {
     "refine.less": "less",
     "refine.more": "more",
     "refine.reset": "Reset",
-    "current.badge": "Upgrade check",
     "current.title": "Which racket do you play right now?",
     "current.desc": "Pick your current model from the list — we'll show you exactly what would improve with your top match.",
     "current.knownTitle": "Your racket side by side",
@@ -1055,7 +1013,6 @@ const UI = {
     "home.newTitle": season => `New for the ${season} season`,
     "home.newAll": n => `See all ${n} new models`,
     "home.resumeQuiz": (step, total) => `Continue test (question ${step} of ${total})`,
-    "home.lastResult": name => `View last result: ${name}`,
     "browse.filterSeason": "Season",
     "browse.allSeasons": "All seasons",
     "browse.season": year => `${year} season`,
@@ -1071,7 +1028,6 @@ const UI = {
     "browse.compareJump": "View comparison ↓",
     "radar.aria": "Radar chart: control, power, sweet spot, comfort, net play, defense",
     "refine.aria": label => `Weighting ${label}`,
-    "acc.badge": "Goes well with",
     "acc.title": "Accessories that fit your profile",
     "acc.desc": "Picked from your answers — the best-fitting product per category.",
     "acc.why": "Fits because",
@@ -1302,10 +1258,16 @@ let partnerCurrentQuestion = 0;
 
 const getElement = id => document.getElementById(id);
 
-getElement("startBtn").onclick = () => {
-  getElement("startBtn").blur();
+function openModeSelect() {
   showScreen("mode");
   pushScreen("mode");
+  window.scrollTo(0, 0);
+}
+
+getElement("startBtn").onclick = () => {
+  getElement("startBtn").blur();
+  if (ownProfile) openLastResult();
+  else openModeSelect();
 };
 
 getElement("quickModeBtn").onclick = () => startTest("quick");
@@ -1324,10 +1286,11 @@ function setLang(lang) {
   safeSet("padelFinderLang", lang);
   getElement("langToggle").textContent = lang === "de" ? "EN" : "DE";
   renderHeroStats(false);
-  renderHeroFeature();
   renderHomeNew();
-  renderResume();
+  renderHomeMap();
+  renderHome();
   applyStaticTranslations();
+  if (getElement("racketDialog").open) closeRacket();
   if (!getElement("quiz").classList.contains("hidden")) {
     const typedRacket = getElement("racketSearchInput") && getElement("racketSearchInput").value;
     renderQuestion({ animate: false });
@@ -1370,10 +1333,6 @@ function applyStaticTranslations() {
   document.title = t("meta.title");
   const metaDesc = document.querySelector('meta[name="description"]');
   if (metaDesc) metaDesc.setAttribute("content", t("meta.desc"));
-  if (getElement("installBanner")) {
-    getElement("installBanner").remove();
-    showInstallBanner();
-  }
   if (typeof renderBrowseIfActive === "function") renderBrowseIfActive();
 }
 
@@ -1394,8 +1353,8 @@ let resultsNeedRerender = false;
 
 function showScreen(screen) {
   document.querySelector(".hero").classList.toggle("hidden", screen !== "hero");
-  getElement("homeNew").classList.toggle("hidden", screen !== "hero");
-  if (screen === "hero") renderResume();
+  getElement("homeSections").classList.toggle("hidden", screen !== "hero");
+  if (screen === "hero") renderHome();
   Object.keys(SCREEN_IDS).forEach(name => getElement(SCREEN_IDS[name]).classList.toggle("hidden", name !== screen));
 }
 
@@ -1420,6 +1379,15 @@ window.addEventListener("popstate", event => {
     return;
   }
   if (browseOpen) closeBrowse({ fromHistory: true });
+  if (screen === "results" && location.hash.startsWith("#r=")) {
+    if (!isSharedView) tryRestoreSharedResult();
+    else showScreen("results");
+    return;
+  }
+  if (screen === "results" && isSharedView && ownProfile) {
+    openLastResult(loadRound().some(player => sharedPlayer && player.c === sharedPlayer.c) ? "game" : "match");
+    return;
+  }
   if (screen === "results" && lastResults) {
     showScreen("results");
     if (resultsNeedRerender) {
@@ -1484,13 +1452,15 @@ function resumeQuiz() {
   startTest(draft.m, draft);
 }
 
-function openLastResult() {
+function openLastResult(tab = "match") {
   if (!ownProfile) return;
+  resultTab = tab;
   answers = { ...ownProfile.a };
   testMode = ownProfile.m;
   activeQuestions = questionsFor(testMode);
   refineWeights = { ...ownProfile.r };
   isSharedView = false;
+  playerTests = ownTests();
   resultsRecorded = true;
   partnerStage = "idle";
   showScreen("results");
@@ -1509,6 +1479,8 @@ function startTest(mode, draft) {
   currentQuestion = draft ? Math.min(draft.q, open < 0 ? getVisibleQuestions().length - 1 : open) : 0;
   resultsRecorded = false;
   isSharedView = false;
+  playerTests = ownTests();
+  resultTab = "match";
   partnerStage = "idle";
   refineWeights = { control: 0, power: 0, comfort: 0, price: 0 };
   history.replaceState(history.state, "", location.pathname + location.search);
@@ -1771,7 +1743,7 @@ function goToNext() {
     currentQuestion++;
     renderQuestion();
   } else {
-    showResults();
+    playReveal(showResults);
   }
 }
 
@@ -2044,6 +2016,52 @@ const COMPLAINT_GAIN = {
   H: (racket, current) => current.price - racket.price
 };
 
+// Points for solving complaints about a racket the player knows from own experience
+function complaintPoints(racket, known, complaints) {
+  const delta = key => racket[key] - known[key];
+  let points = 0;
+  if (complaints.includes("A")) points += delta("power") * 6;
+  if (complaints.includes("B")) points += delta("control") * 6;
+  if (complaints.includes("C")) points += (known.hardness - racket.hardness) * 3 + delta("comfort") * 4;
+  if (complaints.includes("D")) points += (known.weight - racket.weight) * 0.8;
+  if (complaints.includes("E")) points += (headHeaviness(known) - headHeaviness(racket)) * 20 + delta("maneuver") * 3;
+  if (complaints.includes("F")) points += delta("forgiveness") * 6;
+  if (complaints.includes("G")) points += delta("effect") * 5;
+  if (complaints.includes("H")) points += (known.price - racket.price) * 0.12;
+  // A switch that does not solve the complaint is pointless, one that makes it worse is wrong
+  complaints.filter(key => COMPLAINT_GAIN[key]).forEach(key => {
+    const gain = COMPLAINT_GAIN[key](racket, known);
+    if (gain <= 0) points -= gain < 0 ? 22 : 10;
+  });
+  return points;
+}
+
+// Rackets the player has really played, with a verdict: [{ name, v: "good" | "ok" | "bad", tags }].
+// Own experience beats any rating, so it moves the ranking more than a single answer does.
+let playerTests = [];
+
+const TEST_POINTS = { good: { self: 10, alike: 4 }, ok: { self: -8, alike: 0 }, bad: { self: -80, alike: -14 } };
+
+// 1 = plays the same, 0 = has little in common
+function likeness(a, b) {
+  const gap = FIT_STATS.reduce((sum, stat) => sum + (a[stat] - b[stat]) ** 2, 0)
+    + ((a.weight - b.weight) / 5) ** 2 + ((headHeaviness(a) - headHeaviness(b)) * 4) ** 2 + ((a.hardness - b.hardness) / 1.5) ** 2;
+  return Math.max(0, 1 - Math.sqrt(gap) / 4);
+}
+
+function testBonus(racket) {
+  if (!playerTests.length) return 0;
+  const sum = playerTests.reduce((total, test) => {
+    const tested = findRacketByName(test.name);
+    if (!tested) return total;
+    const { self, alike } = TEST_POINTS[test.v];
+    if (racket.name === tested.name) return total + self;
+    if (isNearDuplicate(racket, tested)) return total + self * 0.75;
+    return total + alike * likeness(racket, tested) + complaintPoints(racket, tested, test.tags);
+  }, 0);
+  return sum / Math.sqrt(playerTests.length);
+}
+
 // Every point is booked into a category so the result page can explain where a score comes from.
 function scoreBreakdown(racket, context = scoringContext()) {
   const parts = { style: 0, wishes: 0, level: 0, health: 0, build: 0, budget: 0, nogo: 0, current: 0 };
@@ -2105,20 +2123,7 @@ function scoreBreakdown(racket, context = scoringContext()) {
     const likes = getList("likes");
     const delta = key => racket[key] - current[key];
 
-    if (dislikes.includes("A")) parts.current += delta("power") * 6;
-    if (dislikes.includes("B")) parts.current += delta("control") * 6;
-    if (dislikes.includes("C")) parts.current += (current.hardness - racket.hardness) * 3 + delta("comfort") * 4;
-    if (dislikes.includes("D")) parts.current += (current.weight - racket.weight) * 0.8;
-    if (dislikes.includes("E")) parts.current += (headHeaviness(current) - head) * 20 + delta("maneuver") * 3;
-    if (dislikes.includes("F")) parts.current += delta("forgiveness") * 6;
-    if (dislikes.includes("G")) parts.current += delta("effect") * 5;
-    if (dislikes.includes("H")) parts.current += (current.price - racket.price) * 0.12;
-
-    // A switch that does not solve the complaint is pointless, one that makes it worse is wrong
-    dislikes.filter(key => COMPLAINT_GAIN[key]).forEach(key => {
-      const gain = COMPLAINT_GAIN[key](racket, current);
-      if (gain <= 0) parts.current -= gain < 0 ? 22 : 10;
-    });
+    parts.current += complaintPoints(racket, current, dislikes);
 
     if (likes.includes("A")) parts.current -= Math.max(0, -delta("control")) * 6;
     if (likes.includes("B")) parts.current -= Math.max(0, -delta("power")) * 6;
@@ -2141,19 +2146,20 @@ function calculateRawScore(racket, context) {
 let scaleCache = { key: "", scale: null };
 
 function scoreScale() {
-  const key = JSON.stringify([scoringSource || answers, scoringSource ? null : refineWeights]);
+  const key = JSON.stringify([scoringSource || answers, scoringSource ? null : [refineWeights, playerTests]]);
   if (scaleCache.key === key) return scaleCache.scale;
   const context = scoringContext();
-  const all = RACKETS.map(racket => ({ ...scoreBreakdown(racket, context), refine: scoringSource ? 0 : refineBonus(racket) }));
+  const all = RACKETS.map(racket => ({ ...scoreBreakdown(racket, context), refine: scoringSource ? 0 : refineBonus(racket), tests: scoringSource ? 0 : testBonus(racket) }));
   const average = {};
   let best = 0;
   Object.keys(all[0]).forEach(part => {
     const values = all.map(parts => parts[part]);
     average[part] = values.reduce((sum, value) => sum + value, 0) / values.length;
-    best += Math.max(...values);
+    if (part !== "tests") best += Math.max(...values);
   });
   const mean = Object.values(average).reduce((sum, value) => sum + value, 0);
-  const scale = { average, mean, perPoint: 50 / Math.max(1, best - mean) };
+  // Test notes shift scores but do not stretch the scale, otherwise every note would lower all scores
+  const scale = { average, mean, perPoint: 50 / Math.max(1, best - (mean - average.tests)) };
   scaleCache = { key, scale };
   return scale;
 }
@@ -2294,15 +2300,15 @@ function racketCode(name) {
   return hash.toString(36);
 }
 
-function encodeShortState() {
+function encodeShortState(answersIn = answers, mode = testMode, refineIn = refineWeights) {
   const blocks = SHARE_ORDER.map(id => {
-    const value = answers[id];
+    const value = answersIn[id];
     if (value === undefined) return "";
     if (id === "currentRacket") return RACKET_CODES[value] || racketCode(value);
     return Array.isArray(value) ? value.join("") : String(value);
   });
-  const refine = REFINE_KEYS.map(key => refineWeights[key] + 2).join("");
-  const head = `2${testMode === "pro" ? "p" : "q"}${/^2+$/.test(refine) ? "" : refine}`;
+  const refine = REFINE_KEYS.map(key => (refineIn[key] || 0) + 2).join("");
+  const head = `2${mode === "pro" ? "p" : "q"}${/^2+$/.test(refine) ? "" : refine}`;
   return [head, ...blocks].join("-").replace(/-+$/, "");
 }
 
@@ -2345,17 +2351,10 @@ function decodeShareState(str) {
   return /^2[pq]/.test(str) ? decodeShortState(str) : decodeHashPayload(str);
 }
 
+// "#r=<answers>&t=<test notes>&n=<name>", the last two only if there are any
 function buildShareUrl() {
-  const base = location.href.split("#")[0];
-  return `${base}#r=${encodeShareState()}`;
-}
-
-function buildShareText(includeUrl = true) {
-  if (!lastResults) return "";
-  const lines = [t("share.textIntro")(lastResults.topThree[0].score)];
-  lastResults.topThree.forEach((r, i) => lines.push(t("share.textLine")(i + 1, r.name, r.score)));
-  lines.push(includeUrl ? `${t("share.textOutro")} ${buildShareUrl()}` : t("share.textOutro"));
-  return lines.join("\n");
+  const tests = encodeTests(playerTests), name = shareNameNow();
+  return `${location.href.split("#")[0]}#r=${encodeShareState()}${tests ? `&t=${tests}` : ""}${name ? `&n=${encodeURIComponent(name)}` : ""}`;
 }
 
 async function copyToClipboard(text) {
@@ -2392,37 +2391,6 @@ function showToast(message) {
   toast.classList.add("show");
   clearTimeout(showToast.timer);
   showToast.timer = setTimeout(() => toast.classList.remove("show"), 2200);
-}
-
-async function shareResults() {
-  if (navigator.share) {
-    try {
-      // The URL is passed separately; putting it in the text too makes apps show it twice.
-      await navigator.share({ title: t("share.native"), text: buildShareText(false), url: buildShareUrl() });
-      return;
-    } catch (e) {
-      if (e && e.name === "AbortError") return;
-    }
-  }
-  const copied = await copyToClipboard(buildShareText());
-  showToast(copied ? t("share.copiedText") : t("share.copyFailed"));
-}
-
-async function copyShareLink() {
-  const copied = await copyToClipboard(buildShareUrl());
-  showToast(copied ? t("share.copiedLink") : t("share.copyFailed"));
-}
-
-function buildShareSection() {
-  let html = `<section class="analysis anim-in">`;
-  html += `<h2 class="analysis-title">${t("share.title")}</h2>`;
-  html += `<p class="hint">${t("share.desc")}</p>`;
-  html += `<div class="share-actions">`;
-  html += `<button class="primary" onclick="shareResults()">${t("share.button")}</button>`;
-  html += `<button class="secondary" onclick="copyShareLink()">${t("share.copyLink")}</button>`;
-  html += `</div>`;
-  html += `</section>`;
-  return html;
 }
 
 // --- History / progress ---
@@ -2483,17 +2451,10 @@ function recordHistoryEntry(profile, topThree) {
 let ownProfile = null;
 
 function withOwnProfile(fn) {
-  const previous = [answers, refineWeights];
-  answers = ownProfile.a;
-  refineWeights = ownProfile.r;
-  try {
-    return fn();
-  } finally {
-    [answers, refineWeights] = previous;
-  }
+  return asPlayer({ ...ownProfile, tests: ownTests() }, fn);
 }
 
-const currentScoreFor = racket => calculateScore(calculateRawScore(racket) + refineBonus(racket));
+const currentScoreFor = racket => calculateScore(calculateRawScore(racket) + personalBonus(racket));
 const personalScoreFor = racket => withOwnProfile(() => currentScoreFor(racket));
 
 // --- Refine: live re-weighting on top of the quiz result, no retake needed ---
@@ -2506,6 +2467,9 @@ function refineBonus(racket) {
     + refineWeights.comfort * racket.comfort * 2.5
     + refineWeights.price * (150 - racket.price) * 0.15;
 }
+
+// Everything that is not an answer: the sliders on the result page and the notes on tested rackets
+const personalBonus = racket => refineBonus(racket) + testBonus(racket);
 
 // In-budget rackets always come first; over-budget ones are ranked by fit minus overshoot.
 // Reads the budget via getAnswer, so call inside withAnswers when scoring someone else.
@@ -2524,7 +2488,7 @@ function rankForPlayer() {
   const context = scoringContext();
   const ranked = RACKETS
     .filter(racket => racket.name !== currentName)
-    .map(racket => ({ ...racket, rawScore: calculateRawScore(racket, context) + refineBonus(racket) }))
+    .map(racket => ({ ...racket, rawScore: calculateRawScore(racket, context) + personalBonus(racket) }))
     .sort((a, b) => b.rawScore - a.rawScore)
     .map(racket => ({ ...racket, score: calculateScore(racket.rawScore) }));
   return orderByBudget(ranked);
@@ -2600,6 +2564,8 @@ function buildRefinePanel() {
     ${slider("refineComfort", "comfort", t("refine.comfort"))}
     ${slider("refinePrice", "price", t("refine.cheaper"))}
     <button class="secondary" onclick="resetRefine()">${t("refine.reset")}</button>
+    <h3>${t("refine.now")}</h3>
+    <div id="refineTop" class="live-row"></div>
   </section>`;
 }
 
@@ -2676,8 +2642,8 @@ const BREAKDOWN_KEYS = ["style", "wishes", "level", "health", "build", "budget",
 
 function buildScoreBreakdown(racket, options = {}) {
   const { average, perPoint } = scoreScale();
-  const mine = { ...scoreBreakdown(racket), refine: refineBonus(racket) };
-  const rows = BREAKDOWN_KEYS.concat("refine")
+  const mine = { ...scoreBreakdown(racket), refine: refineBonus(racket), tests: testBonus(racket) };
+  const rows = BREAKDOWN_KEYS.concat("refine", "tests")
     .map(key => ({ key, value: (mine[key] - average[key]) * perPoint }))
     .map(row => ({ ...row, points: Math.round(row.value) }));
   // Rounding leftovers go to the biggest row, so 50 plus all rows is exactly the shown score
@@ -2862,6 +2828,8 @@ function renderResultsBody(profile, topThree, instant = false) {
     box.classList.toggle("static", instant);
     animateFillsAndScores(box, instant);
   });
+  getElement("refineTop").innerHTML = topThree.map(r => `<button type="button" class="live-pick" data-racket="${escapeAttr(r.name)}" onclick="openRacket(this.dataset.racket)">${racketImageBlock(r)}<span>${r.name}</span></button>`).join("");
+  if (getElement("resultMap").firstChild) mountCourtMap(getElement("resultMap"), { personal: true });
   if (instant) requestAnimationFrame(() => { body.style.minHeight = ""; });
   if (getElement("currentRacketInput")) applyCurrentRacket();
 }
@@ -2923,8 +2891,7 @@ function recommendAccessories() {
 function buildAccessoriesSection() {
   const picks = recommendAccessories();
   if (!picks.length) return "";
-  let html = `<section class="analysis anim-in"><div class="badge">${t("acc.badge")}</div>`;
-  html += `<h2 class="analysis-title">${t("acc.title")}</h2><p class="hint">${t("acc.desc")}</p><div class="acc-grid">`;
+  let html = `<section class="analysis anim-in"><h2 class="analysis-title">${t("acc.title")}</h2><p class="hint">${t("acc.desc")}</p><div class="acc-grid">`;
   html += picks.map(({ item, matched }) => `<article class="acc-card">
     ${racketImageBlock(item)}
     <div class="acc-body">
@@ -2944,7 +2911,6 @@ function buildAccessoriesSection() {
 function buildCurrentRacketSection() {
   const known = findRacketByName(getAnswer("currentRacket"));
   return `<section class="analysis anim-in">
-    <div class="badge">${t("current.badge")}</div>
     <h2 class="analysis-title">${t(known ? "current.knownTitle" : "current.title")}</h2>
     <p class="hint">${t(known ? "current.knownDesc" : "current.desc")}</p>
     <input type="text" id="currentRacketInput" class="text-input" placeholder="${t("current.placeholder")}" aria-label="${t("current.placeholder")}" value="${known ? known.name : ""}" oninput="applyCurrentRacket()" autocomplete="off">
@@ -3024,16 +2990,6 @@ function buildHistorySection(profile, topThree) {
 
 // --- Partner / doubles check ---
 
-function buildPartnerSection() {
-  return `<section class="analysis anim-in" id="partnerSection">
-    <div class="badge">${t("partner.badge")}</div>
-    <h2 class="analysis-title">${t("partner.title")}</h2>
-    <p class="hint">${t("partner.desc")(PARTNER_QUESTION_DEFS.length)}</p>
-    <div id="partnerContent"><button class="primary" onclick="startPartnerQuiz()">${t("partner.start")}</button></div>
-    <button class="link-btn partner-invite-link" onclick="copyPartnerInvite()">${t("partner.inviteLink")}</button>
-  </section>`;
-}
-
 let partnerStage = "idle"; // idle | quiz | done — lets a language switch restore the partner block
 let partnerTargetId = "partnerContent"; // swapped to "inviteContent" when opened via an invite link
 let invitedProfile = null; // set when this page was opened via a partner invite link
@@ -3046,24 +3002,7 @@ function startPartnerQuiz() {
   renderPartnerQuestion();
 }
 
-// --- Partner invite link: lets you send your profile so a friend can run the
-// doubles check from their own device, without doing the full quiz themselves ---
-
-function buildPartnerInviteUrl() {
-  const profile = lastResults ? lastResults.profile : getUserProfile();
-  const half = v => Math.round(v * 2) / 2;
-  const payload = {
-    p: [profile.control, profile.power, profile.forgive, profile.comfort, profile.net, profile.defense].map(half),
-    pos: getAnswer("position")
-  };
-  const base = location.href.split("#")[0];
-  return `${base}#invite=${btoa(encodeURIComponent(JSON.stringify(payload)))}`;
-}
-
-async function copyPartnerInvite() {
-  const copied = await copyToClipboard(buildPartnerInviteUrl());
-  showToast(copied ? t("share.copiedLink") : t("share.copyFailed"));
-}
+// --- Partner invite links from earlier versions still open the short doubles check ---
 
 function decodeInviteState(str) {
   try {
@@ -3208,6 +3147,7 @@ function finishPartnerQuiz() {
   html += `<p class="reason">${compatText}</p>`;
   html += `<h3>${t(invitedProfile ? "partner.yourTop" : "partner.partnerTop")}</h3>`;
   html += partnerCard;
+  if (!invitedProfile) html += `<form class="partner-add" onsubmit="event.preventDefault(); addPartnerToRound()"><input type="text" id="partnerName" class="text-input" maxlength="16" placeholder="${t("round.name")}" aria-label="${t("round.name")}" autocomplete="off"><button type="submit" class="primary">${t("round.quickAdd")}</button></form>`;
   html += `<button class="secondary" onclick="startPartnerQuiz()">${t("partner.restart")}</button>`;
   if (invitedProfile) html += `<button class="primary invite-own-test" onclick="restartApp()">${t("invite.ownTest")}</button>`;
 
@@ -3217,10 +3157,55 @@ function finishPartnerQuiz() {
 
 // --- Results page ---
 
+const RESULT_TABS = ["match", "why", "test", "game"];
+let resultTab = "match";
+
+const tabIcon = path => `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${path}</svg>`;
+const TAB_ICONS = {
+  match: tabIcon('<ellipse cx="12" cy="8.5" rx="6" ry="6.5"/><path d="M12 15v6.500M10 7h.01M14 7h.01M12 10h.01"/>'),
+  why: tabIcon('<rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M12 5v14M6 12h12"/>'),
+  test: tabIcon('<path d="M6 3.500h12v17H6z"/><path d="M9 9l1.500 1.500L13.500 7.500M9 15.500h6"/>'),
+  game: tabIcon('<circle cx="8.500" cy="8" r="3"/><circle cx="16.500" cy="9" r="2.500"/><path d="M3 19.500c.4-3.600 2.600-5.500 5.500-5.500s5.100 1.900 5.500 5.500M16 14.500c2.800-.2 4.600 1.600 5 4.500"/>')
+};
+
+function selectTab(tab, focus) {
+  resultTab = tab;
+  RESULT_TABS.forEach(name => {
+    const button = getElement("tab-" + name), on = name === tab;
+    getElement("panel-" + name).hidden = !on;
+    button.setAttribute("aria-selected", on);
+    button.tabIndex = on ? 0 : -1;
+    if (on && focus) button.focus({ preventScroll: true });
+  });
+  mountTab();
+  window.scrollTo(0, 0);
+}
+
+// The map and the court need a visible container, so they are drawn when their tab opens
+function mountTab() {
+  if (resultTab === "why" && !getElement("resultMap").firstChild) mountCourtMap(getElement("resultMap"), { personal: true });
+}
+
+function moveTab(event) {
+  const step = { ArrowRight: 1, ArrowLeft: -1 }[event.key];
+  if (!step) return;
+  event.preventDefault();
+  selectTab(RESULT_TABS[(RESULT_TABS.indexOf(resultTab) + step + RESULT_TABS.length) % RESULT_TABS.length], true);
+}
+
+function buildMapSection() {
+  return `<section class="analysis map-section">
+    <h2 class="analysis-title">${t("map.title")}</h2>
+    <p class="hint">${t("map.desc")(RACKETS.length)}</p>
+    <div id="resultMap"></div>
+    <p class="map-note">${t("map.note")}</p>
+    ${isSharedView ? "" : `<button class="secondary results-browse" onclick="openBrowse()">${t("results.browseCta")}</button>`}
+  </section>`;
+}
+
 function showResults(options = {}) {
   const profile = getUserProfile();
   const topThree = computeTopThree();
-  const modeLabel = testMode === "pro" ? t("results.proLabel") : t("results.quickLabel");
 
   lastResults = { profile, topThree, mode: testMode };
   recordHistoryEntry(profile, topThree);
@@ -3234,38 +3219,35 @@ function showResults(options = {}) {
     history.replaceState({ screen: "results" }, "");
   }
 
-  let html = `<div class="results-head anim-in"><div>`;
-  html += `<div class="badge">${RACKET_ICON}${t("results.badge")} · ${modeLabel}</div>`;
-  html += `<h1>${t("results.title")}</h1>`;
-  html += `<p>${t("results.desc")(RACKETS.length)}</p>`;
-  html += `</div><div class="results-actions">`;
-  html += `<button class="secondary" onclick="compareTopThree()">${t("results.compareTop")}</button>`;
-  html += `<button class="secondary" onclick="shareResults()">${t("results.share")}</button>`;
-  html += `</div></div>`;
+  const sharedName = isSharedView && sharedPlayer ? escapeAttr(sharedPlayer.n) : "";
+  const next = tab => `<button type="button" class="next-tab" onclick="selectTab('${tab}')"><span>${t(`tab.${tab}Next`)}</span>${STEP_ICON("M9 6l6 6-6 6")}</button>`;
+  // Upgrade check, diary and round are about the viewer's own game, not a friend's shared result.
+  const panels = {
+    match: `<div class="results-head"><div>
+        <h1>${isSharedView ? t("results.sharedTitle")(sharedName) : t("results.title")}</h1>
+        <p>${t(testMode === "pro" ? "results.modePro" : "results.modeQuick")}. ${t(isSharedView ? "results.sharedDesc" : "results.desc")(RACKETS.length)}</p>
+      </div><div class="results-actions">
+        <button class="secondary" onclick="compareTopThree()">${t("results.compareTop")}</button>
+        <button class="secondary" onclick="openShareSheet()">${t("results.share")}</button>
+      </div></div>
+      ${isSharedView ? buildSharedBanner() : ""}
+      <div id="resultsBody"></div>${next("why")}`,
+    why: `<h1 class="tab-title">${t("tab.whyTitle")}</h1>${buildMapSection()}<div id="resultsProfile"></div>${buildRefinePanel()}${buildAnswerList()}${next("test")}`,
+    test: `<h1 class="tab-title">${t("tab.testTitle")}</h1>${isSharedView ? "" : buildDiary(topThree)}${buildTestGuide()}${isSharedView ? "" : buildCurrentRacketSection()}${buildAccessoriesSection()}${next("game")}`,
+    game: `<h1 class="tab-title">${t("tab.gameTitle")}</h1>${isSharedView ? "" : buildRoundSection()}${buildPlayerAnalysis(profile)}${buildHistorySection(profile, topThree)}`
+  };
 
-  html += `<div id="resultsBody"></div>`;
-  html += `<div id="resultsProfile"></div>`;
-  html += buildAnswerList();
-  html += buildRefinePanel();
-  html += buildTestGuide();
-  if (!isSharedView) {
-    html += `<button class="secondary results-browse" onclick="openBrowse()">
-      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M8 3v18M16 3v18M4 8l4-5 4 5M20 16l-4 5-4-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      ${t("results.browseCta")}
-    </button>`;
-  }
-  // Upgrade check and doubles check are about the viewer's own game, not a friend's shared result.
-  if (!isSharedView) html += buildCurrentRacketSection();
-  html += buildAccessoriesSection();
-  html += buildPlayerAnalysis(profile);
-  html += buildHistorySection(profile, topThree);
-  if (!isSharedView) html += buildPartnerSection();
-  html += buildShareSection();
-  html += `<div class="notice anim-in">${t("notice")(RACKETS.length)}</div>`;
-  html += `<button class="${isSharedView ? "primary" : "secondary"} restart" onclick="restartApp()">${t(isSharedView ? "restartShared" : "restart")}</button>`;
-
-  getElement("results").innerHTML = html;
+  getElement("results").innerHTML = `<nav class="result-tabs" role="tablist" aria-label="${t("tab.label")}" onkeydown="moveTab(event)">${RESULT_TABS.map(tab =>
+    `<button type="button" role="tab" id="tab-${tab}" aria-controls="panel-${tab}" aria-selected="${tab === resultTab}" tabindex="${tab === resultTab ? 0 : -1}" onclick="selectTab('${tab}')">${TAB_ICONS[tab]}<span>${t("tab." + tab)}</span></button>`).join("")}</nav>
+    ${RESULT_TABS.map(tab => `<div class="result-panel" id="panel-${tab}" role="tabpanel" aria-labelledby="tab-${tab}"${tab === resultTab ? "" : " hidden"}>${panels[tab]}</div>`).join("")}
+    <div class="results-foot">
+      <div class="notice">${t("notice")(RACKETS.length)}</div>
+      <button class="secondary restart" onclick="restartApp()">${t(isSharedView ? "restartShared" : "restart")}</button>
+    </div>`;
   renderResultsBody(profile, topThree, !!options.keepScroll);
+  renderRound();
+  mountDiary();
+  mountTab();
   animateFillsAndScores(getElement("results"), !!options.keepScroll);
   if (partnerStage === "quiz") renderPartnerQuestion({ restore: true });
   if (partnerStage === "done") finishPartnerQuiz();
@@ -3335,14 +3317,20 @@ function racketWarnings(racket) {
     + (racket.price > getMaxBudget() ? `<p class="nogo-warning">${t("card.overBudget")}</p>` : "");
 }
 
+// "Top match · Tested: it fits"
+function placeLabel(racket, place) {
+  const test = !scoringSource && playerTests.find(entry => entry.name === racket.name);
+  return t("card.rank")(place) + (test ? ` · ${noteStatus(test.v)}` : "");
+}
+
 function createTopCard(racket) {
   return `<article class="recommendation top-pick anim-in">
     <div class="top-grid">
-      ${courtTile(racket)}
+      <div class="tile-wrap">${courtTile(racket)}${saveButton(racket)}</div>
       <div class="top-main">
         <div class="rec-title">
           <div>
-            <div class="rank">${t("card.rank")(1)}</div>
+            <div class="rank">${placeLabel(racket, 1)}</div>
             <h2>${racket.name}</h2>
           </div>
           ${scoreRing(racket.score)}
@@ -3369,10 +3357,10 @@ function createTopCard(racket) {
 function createAltCard(racket, index, top) {
   const name = escapeAttr(racket.name);
   return `<article class="recommendation alt-card anim-in" style="animation-delay:${index * 0.08}s">
-    <button type="button" class="tile-button" data-racket="${name}" onclick="openRacket(this.dataset.racket)" aria-label="${name}: ${t("card.details")}">${racketImageBlock(racket)}</button>
+    <div class="tile-wrap"><button type="button" class="tile-button" data-racket="${name}" onclick="openRacket(this.dataset.racket)" aria-label="${name}: ${t("card.details")}">${racketImageBlock(racket)}</button>${saveButton(racket)}</div>
     <div class="rec-title">
       <div>
-        <div class="rank">${t("card.rank")(index + 1)}</div>
+        <div class="rank">${placeLabel(racket, index + 1)}</div>
         <h2>${racket.name}</h2>
       </div>
       ${scoreRing(racket.score)}
@@ -3444,6 +3432,7 @@ function buildRacketDetails(racket) {
   const onSharedResult = isSharedView && !getElement("results").classList.contains("hidden");
   const score = onSharedResult ? currentScoreFor(racket) : ownProfile ? personalScoreFor(racket) : null;
   const deal = previousSeasonDeal(racket);
+  const noted = (listEntry(racket.name) || {}).v;
   const specs = [
     ["detail.shape", t("shape." + racket.form)],
     ["detail.weight", `${formatNumber(racket.weight)} g`],
@@ -3453,7 +3442,7 @@ function buildRacketDetails(racket) {
   ];
   return `<button type="button" class="dialog-close" onclick="closeRacket()" aria-label="${t("detail.close")}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
     <div class="top-grid">
-      ${courtTile(racket)}
+      <div class="tile-wrap">${courtTile(racket)}${saveButton(racket)}</div>
       <div class="top-main">
         <div class="rec-title">
           <div>
@@ -3471,6 +3460,7 @@ function buildRacketDetails(racket) {
         </div>
         ${buildShopLinksHtml(racket)}
         <p class="source-note">${t("card.source")}. ${t("card.priceText")}</p>
+        <details class="note-box"${noted ? " open" : ""}><summary>${t(noted ? "note.edit" : "note.form")}</summary>${buildNoteForm(racket)}</details>
       </div>
     </div>
     ${deal ? buildTipCard(deal, t("tip.older"), t("tip.olderText")(deal.season, Math.round(racket.price - deal.price))) : ""}
@@ -3763,7 +3753,6 @@ function buildPlayerAnalysis(profile) {
   ideas.push(S.idea6);
 
   let html = `<section class="player-analysis anim-in">`;
-  html += `<div class="badge">${t("player.badge")}</div>`;
   html += `<h2 class="analysis-title">${t("player.typeTitle")(type.name)}</h2>`;
   html += `<p class="reason">${type.text}</p>`;
 
@@ -3796,32 +3785,15 @@ let deferredInstallPrompt = null;
 window.addEventListener("beforeinstallprompt", e => {
   e.preventDefault();
   deferredInstallPrompt = e;
-  if (!safeGet("padelFinderInstallDismissed")) showInstallBanner();
+  renderOwnCorner();
 });
 
-function showInstallBanner() {
-  if (getElement("installBanner")) return;
-  const banner = document.createElement("div");
-  banner.id = "installBanner";
-  banner.className = "install-banner anim-in";
-  banner.innerHTML = `<div><b>${t("pwa.installTitle")}</b><p>${t("pwa.installDesc")}</p></div>
-    <div class="install-banner-actions">
-      <button class="primary" id="installBtn">${t("pwa.installBtn")}</button>
-      <button class="secondary" id="installDismissBtn">${t("pwa.installDismiss")}</button>
-    </div>`;
-  document.body.appendChild(banner);
-  getElement("installBtn").onclick = async () => {
-    banner.remove();
-    if (deferredInstallPrompt) {
-      deferredInstallPrompt.prompt();
-      await deferredInstallPrompt.userChoice;
-      deferredInstallPrompt = null;
-    }
-  };
-  getElement("installDismissBtn").onclick = () => {
-    banner.remove();
-    safeSet("padelFinderInstallDismissed", "1");
-  };
+async function installApp() {
+  if (!deferredInstallPrompt) return;
+  deferredInstallPrompt.prompt();
+  await deferredInstallPrompt.userChoice;
+  deferredInstallPrompt = null;
+  renderOwnCorner();
 }
 
 // Share links are untrusted input: only keep answers that are valid for a known question.
@@ -3850,10 +3822,19 @@ function sanitizeAnswers(raw) {
 
 function tryRestoreSharedResult() {
   if (!location.hash.startsWith("#r=")) return false;
-  const decoded = decodeShareState(location.hash.slice(3));
+  const link = splitShareHash(location.hash.slice(3));
+  const decoded = decodeShareState(link.code);
   if (!decoded || typeof decoded !== "object") return false;
   const cleanAnswers = sanitizeAnswers(decoded.a);
   if (!Object.keys(cleanAnswers).length) return false;
+  if (ownProfile && link.code === encodeShortState(ownProfile.a, ownProfile.m, ownProfile.r)) {
+    history.replaceState({ screen: "results" }, "", location.pathname + location.search);
+    openLastResult();
+    return true;
+  }
+  sharedPlayer = { n: link.name, c: link.code, t: link.tests };
+  playerTests = decodeTests(link.tests);
+  resultTab = "match";
   answers = cleanAnswers;
   testMode = decoded.m === "pro" ? "pro" : "quick";
   activeQuestions = questionsFor(testMode);
@@ -3901,6 +3882,7 @@ function renderHeroStats(animate = true) {
 }
 
 // Hero visual: one real racket from the finder on a large court-white tile
+// or the top match of a returning player
 let heroFeatureRacket = null;
 function renderHeroFeature() {
   const container = getElement("heroFeature");
@@ -3910,14 +3892,17 @@ function renderHeroFeature() {
     const pool = RACKETS.filter(r => r.image && r.name !== "Oxdog Ultimate Court 2026");
     heroFeatureRacket = pool[Math.floor(Math.random() * pool.length)];
   }
-  const r = heroFeatureRacket;
-  if (!r) return;
+  const own = ownProfile && findRacketByName(ownProfile.top);
+  const r = own || heroFeatureRacket;
+  const key = `${LANG}|${r ? r.name : ""}|${own ? personalScoreFor(r) : ""}`;
+  if (!r || container.dataset.shown === key) return;
+  container.dataset.shown = key;
   container.innerHTML = `
     <button type="button" class="hero-feature-tile" data-racket="${escapeAttr(r.name)}" onclick="openRacket(this.dataset.racket)" aria-label="${escapeAttr(r.name)}: ${t("card.details")}">
       ${COURT_LINES}
       <img src="${escapeAttr(thumbnailUrl(r.image, 720))}" alt="" onerror="this.remove()">
     </button>
-    <figcaption><b>${r.name}</b><span>${t("shape." + r.form)} · ${formatNumber(r.weight)} g · ${formatEuro(r.price)}</span></figcaption>`;
+    <figcaption><b>${r.name}</b><span>${own ? t("own.top")(personalScoreFor(r)) : `${t("shape." + r.form)} · ${formatNumber(r.weight)} g`} · ${formatEuro(r.price)}</span></figcaption>`;
 }
 
 // New season on the home page: four models from different brands, a fresh mix per visit
@@ -3936,10 +3921,18 @@ function renderHomeNew() {
     <div class="mini-grid">${homeNewPicks.map(miniCard).join("")}</div>`;
 }
 
-// Returning visitors: continue an unfinished quiz or reopen the last result
+function renderHome() {
+  renderHeroFeature();
+  renderResume();
+  renderOwnCorner();
+}
+
+// Returning visitors: the main button opens the last result, a link continues an unfinished quiz
 function renderResume() {
   const draft = loadSaved(DRAFT_KEY);
-  const last = ownProfile;
+  const label = getElement("startBtn").querySelector("[data-i18n]");
+  label.dataset.i18n = ownProfile ? "own.open" : "hero.cta";
+  label.textContent = t(label.dataset.i18n);
   let html = "";
   if (draft) {
     const saved = answers, savedQuestions = activeQuestions;
@@ -3952,28 +3945,32 @@ function renderResume() {
     activeQuestions = savedQuestions;
     html += `<button type="button" class="link-btn" onclick="resumeQuiz()">${t("home.resumeQuiz")(Math.min(position + 1, total), total)}</button>`;
   }
-  if (last && last.top && findRacketByName(last.top)) {
-    html += `<button type="button" class="link-btn" onclick="openLastResult()">${t("home.lastResult")(findRacketByName(last.top).name)}</button>`;
+  if (ownProfile) {
+    html += `<button type="button" class="link-btn" onclick="openModeSelect()">${t("own.retake")}</button>`;
   }
   getElement("heroResume").innerHTML = html;
 }
 
-ownProfile = loadSaved(LAST_KEY);
-renderHeroStats();
-renderHeroFeature();
-renderHomeNew();
-renderResume();
-applyStaticTranslations();
-{
-  const dialog = getElement("racketDialog");
-  dialog.addEventListener("cancel", event => { event.preventDefault(); closeRacket(); });
-  dialog.addEventListener("click", event => { if (event.target === dialog) closeRacket(); });
-}
-getElement("langToggle").textContent = LANG === "de" ? "EN" : "DE";
 function restoreFromHash() {
   if (tryRestoreSharedResult() || tryRestoreInvite()) return;
   if (/^#(r|invite)=/.test(location.hash)) showToast(t("share.invalid"));
 }
 
-restoreFromHash();
-window.addEventListener("hashchange", restoreFromHash);
+// Called by index.html once all scripts are loaded
+function boot() {
+  ownProfile = loadSaved(LAST_KEY);
+  if (ownProfile && !findRacketByName(ownProfile.top)) ownProfile.top = "";
+  playerTests = ownTests();
+  checkNews();
+  renderHeroStats();
+  renderHomeNew();
+  renderHomeMap();
+  renderHome();
+  applyStaticTranslations();
+  const dialog = getElement("racketDialog");
+  dialog.addEventListener("cancel", event => { event.preventDefault(); closeRacket(); });
+  dialog.addEventListener("click", event => { if (event.target === dialog) closeRacket(); });
+  getElement("langToggle").textContent = LANG === "de" ? "EN" : "DE";
+  restoreFromHash();
+  window.addEventListener("hashchange", restoreFromHash);
+}

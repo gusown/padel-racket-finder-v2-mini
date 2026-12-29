@@ -1,12 +1,14 @@
 // Every gusown Pages project shares the github.io origin, so only caches with this prefix are ours.
 const CACHE_PREFIX = "padel-finder-";
-const CACHE_NAME = CACHE_PREFIX + "v11";
+const CACHE_NAME = CACHE_PREFIX + "v12";
 const APP_SHELL = [
   "./",
   "./index.html",
   "./style.css",
   "./app.js",
   "./browse.js",
+  "./map.js",
+  "./club.js",
   "./manifest.json",
   "./fonts/instrument-sans-latin.woff2",
   "./fonts/geist-mono-latin.woff2",

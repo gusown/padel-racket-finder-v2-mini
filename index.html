@@ -53,7 +53,11 @@
       </div>
       <figure id="heroFeature" class="hero-feature anim-in" style="animation-delay:.2s"></figure>
     </header>
-    <section id="homeNew" class="home-new"></section>
+    <div id="homeSections">
+      <section id="homeOwn" class="home-own"></section>
+      <section id="homeMap" class="home-map"></section>
+      <section id="homeNew" class="home-new"></section>
+    </div>
 
     <section id="modeSelect" class="hidden mode-select">
       <div class="badge" data-i18n="mode.badge">Wähle deinen Test</div>
@@ -116,7 +120,10 @@
   <dialog id="racketDialog" class="racket-dialog" aria-labelledby="racketDialogTitle"></dialog>
   <script src="app.js"></script>
   <script src="browse.js"></script>
+  <script src="map.js"></script>
+  <script src="club.js"></script>
   <script>
+    boot();
     if ("serviceWorker" in navigator) {
       window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(() => {}));
     }

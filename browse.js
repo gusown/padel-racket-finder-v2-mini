@@ -123,7 +123,7 @@ function getFilteredRackets() {
   // Unrounded, so the order matches the result page even when two rackets show the same score
   const fit = new Map(sort !== "personal" ? [] : withOwnProfile(() => {
     const context = scoringContext();
-    return RACKETS.map(r => [r, calculateRawScore(r, context) + refineBonus(r)]);
+    return RACKETS.map(r => [r, calculateRawScore(r, context) + personalBonus(r)]);
   }));
   const byRating = stat => (a, b) => b[stat] - a[stat] || a.price - b.price;
   const sorters = {
@@ -159,7 +159,7 @@ function browseCard(racket) {
     <button type="button" class="tile-button" data-racket="${name}" onclick="openRacket(this.dataset.racket)">
       ${racketImageBlock(racket, true)}
       <h3>${racket.name}</h3>
-    </button>
+    </button>${saveButton(racket)}
     <div class="browse-card-body">
       <div class="browse-card-meta">${t("shape." + racket.form)} · ${t("level." + racket.level)}</div>
       <div class="browse-price">${formatEuro(racket.price)}</div>

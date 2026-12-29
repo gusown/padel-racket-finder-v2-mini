@@ -23,9 +23,14 @@ Ein persönlicher Finder für den passenden Padel-Schläger — mit echten Model
 - **Top 3 Empfehlungen** mit großem Produktbild, Stat-Vergleich und nachvollziehbarer Begründung — dazu Tipps: ein günstigeres Modell, eins knapp über dem Budget oder das fast gleiche Vorjahresmodell
 - **Detailansicht für jeden Schläger:** Bild, technische Daten, Testwerte, Preis, dein persönlicher Score und ähnliche Modelle
 - **Nichts geht verloren:** Ein angefangener Test lässt sich später fortsetzen, dein letztes Ergebnis bleibt auf dem Gerät gespeichert
-- **Ergebnis teilen:** Ein kurzer Link öffnet dein Ergebnis 1:1 nach, inklusive aller drei empfohlenen Schläger. Zusätzlich als Text zum Einfügen in WhatsApp & Co. kopierbar
-- **Doppel-Check:** Dein:e Partner:in macht einen kurzen Check, ihr bekommt ein gemeinsames Team-Profil, eine Rollenverteilungs-Einschätzung (Netz/Hinten) und den passenden Schläger für beide
-- **Partner-Einladungslink:** Den Doppel-Check als Link verschicken — dein:e Partner:in macht ihn auf dem eigenen Handy und sieht direkt, wie gut ihr zusammenpasst
+- **Ergebnis teilen:** Als Bild für WhatsApp und Instagram, auf Wunsch mit deinem Namen, oder als kurzer Link, der dein Ergebnis 1:1 öffnet
+- **Vier Bereiche statt einer langen Seite:** Match, Warum, Testen und Runde, auf dem Handy als Leiste am unteren Rand
+- **Alle Schläger auf einem Court:** Jeder Punkt ist ein Modell, sortiert nach Kontrolle, Power und Fehlertoleranz. Nach dem Test leuchten die Schläger umso heller, je besser sie zu dir passen
+- **Testtagebuch:** Notiere nach dem Probespielen, ob ein Schläger passt und was gestört hat. Die Empfehlung rechnet das sofort ein
+- **Merkliste:** Schläger merken und auf der Startseite sehen, ob sich der Preis in den Daten seitdem geändert hat
+- **Deine Runde:** Freunde schicken dir ihren Ergebnis-Link und stehen dann mit auf dem Court. Bei vier Leuten gibt es faire Teams und einen Vorschlag, wer links und wer rechts spielt
+- **Startseite für Wiederkehrer:** Dein Top-Match, deine Schläger und Hinweise auf neue Modelle seit dem letzten Besuch
+- **Doppel-Check:** Sitzt dein:e Partner:in neben dir, reichen 11 kurze Fragen für ein gemeinsames Team-Profil und den passenden Schläger für beide
 - **Schläger vergleichen** direkt als Button auf der Startseite und der Ergebnisseite (mit deinem persönlichen Score)
 - **Fortschritt über Zeit:** Frühere Testergebnisse werden lokal gespeichert; beim nächsten Test siehst du, was sich verändert hat
 - **Browse & Vergleichen:** Alle 317 Schläger durchsuchen, nach Form, Marke, Niveau, Saison und Preis filtern, sortieren und bis zu 3 direkt im Netzdiagramm und in einer Vergleichstabelle gegenüberstellen — der beste Wert pro Zeile wird hervorgehoben, ganz ohne Quiz
@@ -38,7 +43,7 @@ Ein persönlicher Finder für den passenden Padel-Schläger — mit echten Model
 - **Sanfte Animationen** — Übergänge, Zähl-Effekte und Balken-Animationen bei den Ergebnissen
 - **Dunkles Design** in Tennisball-Grün
 - **Mobile-optimiert** — perfekt für Smartphone und Tablet
-- **Vollständig privat** — keine Anmeldung, kein Backend, kein Tracking (Verlauf & Sprache liegen nur lokal im Browser)
+- **Vollständig privat** — keine Anmeldung, kein Backend, kein Tracking (Verlauf, Merkliste, Testnotizen und Runde liegen nur lokal im Browser)
 
 ## Schnelleinstieg
 
@@ -90,6 +95,8 @@ index.html    — Markup, Semantik, Meta-Tags, PWA-Verknüpfung
 style.css     — Responsive Design, Theming, Animationen
 app.js        — Daten, i18n, Quiz-Logik, Matching, Share/Verlauf/Partner-Modus
 browse.js     — Browse- & Vergleichs-Modus (baut auf app.js auf)
+map.js        — Court-Karte aller Schläger und Enthüllung nach dem Test
+club.js       — Merkliste, Testtagebuch, Runde, Teilen-Bild, Startseite für Wiederkehrer
 sw.js         — Service Worker fürs Offline-Caching
 manifest.json — PWA-Manifest
 icons/        — App-Icons und Link-Vorschaubild (generiert)
@@ -102,9 +109,8 @@ Die App ist selbstständig — alles läuft im Browser, keine externe API oder B
 
 ## Roadmap / Ideen
 
-- [ ] Export der Ergebnisse als Bild (Canvas-Screenshot)
 - [ ] Weitere Sprachen (ES, FR)
-- [ ] Team-Modus für mehr als 2 Spieler:innen (Americano/Mixicano-Vorbereitung)
+- [ ] Americano-Turnierplan für die Runde
 
 ## Feedback & Bugs
 

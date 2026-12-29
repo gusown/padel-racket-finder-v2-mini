@@ -1,25 +1,26 @@
-// All specs, test ratings, prices and links: padelreference.com product pages (September 2026)
+// All specs, test ratings, prices and links: padelreference.com product pages (December 2026).
+// `retired`: no longer listed by the shop. Still selectable as "my current racket", never recommended.
 const PADELREFERENCE_DATA = [
-  { name: "HEAD Extreme Pro 2026", brand: "HEAD", url: "https://www.padelreference.com/en/padel-rackets/p/head-extreme-pro-2026", image: "https://www.padelreference.com/storage/26336/Raquette-de-padel-Head-Extreme-Pro-2026-Face_03eecb49-db9b-42c7-a981-d0629cfd7827.webp", price: 279.90, shape: "Diamond", weight: 367.5, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 10, control: 7, comfort: 7, maneuverability: 8, effect: 8, tolerance: 8 } },
-  { name: "HEAD Coello Motion 2026", brand: "HEAD", url: "https://www.padelreference.com/en/padel-rackets/p/head-coello-motion-2026", image: "https://www.padelreference.com/storage/22257/hqrVnnKtQpdmeYFEL64oEnl3VQ1BXt-metaMS5wbmc%3D-.webp", price: 279.90, shape: "Diamond", weight: 360, balance: "Head Heavy", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 9, control: 7, comfort: 8, maneuverability: 7, effect: 8, tolerance: 7 } },
-  { name: "HEAD Radical Motion 2026", brand: "HEAD", url: "https://www.padelreference.com/en/padel-rackets/p/head-radical-motion-2026", image: "https://www.padelreference.com/storage/21773/IeGShXWxjrUdoTBQQPglSvzVsrNdZz-metaMjIyMDQ2IFJhZGljYWwgTW90aW9uIDIwMjZfMl8xIEtvcGllLnBuZw%3D%3D-.webp", price: 158.90, shape: "Teardrop", weight: 360, balance: "Balanced", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 7, control: 8, comfort: 9, maneuverability: 8, effect: 6, tolerance: 9 } },
-  { name: "HEAD Coello Vibe 2026", brand: "HEAD", url: "https://www.padelreference.com/en/padel-rackets/p/head-coello-vibe-2026", image: "https://www.padelreference.com/storage/22263/EN9a0GJvbyTc4TCBRTgMkdP18QQFhS-metaMS5wbmc%3D-.webp", price: 115.90, shape: "Teardrop", weight: 355, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Beginner", ratings: { power: 7, control: 7, comfort: 9, maneuverability: 8, effect: 5, tolerance: 8 } },
-  { name: "HEAD Xenon 2026", brand: "HEAD", url: "https://www.padelreference.com/en/padel-rackets/p/head-xenon-2026", image: "https://www.padelreference.com/storage/25598/raquette-de-padel-head-xenon-2026-face.webp", price: 67.90, shape: "Round", weight: 363, balance: "Handle Heavy", feel: "Flexible / Comfort", level: "Beginner", ratings: { power: 5, control: 8, comfort: 8, maneuverability: 8, effect: 6, tolerance: 8 } },
-  { name: "Adidas Metalbone 3.5 2026", brand: "Adidas", url: "https://www.padelreference.com/en/padel-rackets/p/adidas-metalbone-35-2026", image: "https://www.padelreference.com/storage/20340/sYCWhWTghFUrNzTRiFlVq07xXrjb51-metaSkQtWHF3dmcucG5n-.webp", price: 284.90, shape: "Diamond", weight: 360, balance: "Head Heavy", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 9, control: 8, comfort: 8, maneuverability: 7, effect: 9, tolerance: 8 } },
-  { name: "Adidas Cross It Light 3.5 2026", brand: "Adidas", url: "https://www.padelreference.com/en/padel-rackets/p/adidas-cross-it-light-35-2026", image: "https://www.padelreference.com/storage/20571/wCwASkSGFT9k64OitaJ1kYs1Gla5eh-metaMWoxWHEzVmcucG5n-.webp", price: 239.90, shape: "Round", weight: 357.5, balance: "Handle Heavy", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 7, control: 8, comfort: 9, maneuverability: 9, effect: 7, tolerance: 8 } },
+  { name: "HEAD Extreme Pro 2026", brand: "HEAD", url: "https://www.padelreference.com/en/padel-rackets/p/head-extreme-pro-2026", image: "https://www.padelreference.com/storage/26336/Raquette-de-padel-Head-Extreme-Pro-2026-Face_03eecb49-db9b-42c7-a981-d0629cfd7827.webp", price: 249.9, shape: "Diamond", weight: 367.5, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 10, control: 7, comfort: 7, maneuverability: 8, effect: 8, tolerance: 8 } },
+  { name: "HEAD Coello Motion 2026", brand: "HEAD", url: "https://www.padelreference.com/en/padel-rackets/p/head-coello-motion-2026", image: "https://www.padelreference.com/storage/22257/hqrVnnKtQpdmeYFEL64oEnl3VQ1BXt-metaMS5wbmc%3D-.webp", price: 209.9, shape: "Diamond", weight: 360, balance: "Head Heavy", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 9, control: 7, comfort: 8, maneuverability: 7, effect: 8, tolerance: 7 } },
+  { name: "HEAD Radical Motion 2026", brand: "HEAD", url: "https://www.padelreference.com/en/padel-rackets/p/head-radical-motion-2026", image: "https://www.padelreference.com/storage/21773/IeGShXWxjrUdoTBQQPglSvzVsrNdZz-metaMjIyMDQ2IFJhZGljYWwgTW90aW9uIDIwMjZfMl8xIEtvcGllLnBuZw%3D%3D-.webp", price: 149.9, shape: "Teardrop", weight: 360, balance: "Balanced", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 7, control: 8, comfort: 9, maneuverability: 8, effect: 6, tolerance: 9 } },
+  { name: "HEAD Coello Vibe 2026", brand: "HEAD", url: "https://www.padelreference.com/en/padel-rackets/p/head-coello-vibe-2026", image: "https://www.padelreference.com/storage/22263/EN9a0GJvbyTc4TCBRTgMkdP18QQFhS-metaMS5wbmc%3D-.webp", price: 109.9, shape: "Teardrop", weight: 355, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Beginner", ratings: { power: 7, control: 7, comfort: 9, maneuverability: 8, effect: 5, tolerance: 8 } },
+  { name: "HEAD Xenon 2026", brand: "HEAD", url: "https://www.padelreference.com/en/padel-rackets/p/head-xenon-2026", image: "https://www.padelreference.com/storage/25598/raquette-de-padel-head-xenon-2026-face.webp", price: 59.9, shape: "Round", weight: 363, balance: "Handle Heavy", feel: "Flexible / Comfort", level: "Beginner", ratings: { power: 5, control: 8, comfort: 8, maneuverability: 8, effect: 6, tolerance: 8 } },
+  { name: "Adidas Metalbone 3.5 2026", brand: "Adidas", url: "https://www.padelreference.com/en/padel-rackets/p/adidas-metalbone-35-2026", image: "https://www.padelreference.com/storage/20340/sYCWhWTghFUrNzTRiFlVq07xXrjb51-metaSkQtWHF3dmcucG5n-.webp", price: 249.9, shape: "Diamond", weight: 360, balance: "Head Heavy", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 9, control: 8, comfort: 8, maneuverability: 7, effect: 9, tolerance: 8 } },
+  { name: "Adidas Cross It Light 3.5 2026", brand: "Adidas", url: "https://www.padelreference.com/en/padel-rackets/p/adidas-cross-it-light-35-2026", image: "https://www.padelreference.com/storage/20571/wCwASkSGFT9k64OitaJ1kYs1Gla5eh-metaMWoxWHEzVmcucG5n-.webp", price: 197.9, shape: "Round", weight: 357.5, balance: "Handle Heavy", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 7, control: 8, comfort: 9, maneuverability: 9, effect: 7, tolerance: 8 } },
   { name: "Adidas Cross It Team Control 3.5 2026", brand: "Adidas", url: "https://www.padelreference.com/en/palas-de-padel/p/adidas-cross-it-team-control-35-2026", image: "https://www.padelreference.com/storage/21302/bB2t2g8BvCJ9nMgwkyzzSrCcxuZBRI-metaUmFxdWV0dGUtZGUtcGFkZWwtQWRpZGFzLUNyb3NzLUl0LVRlYW0tQ29udHJvbC0yMDI2LUZhY2UucG5nLndlYnA%3D-.webp", price: 149.90, shape: "Round", weight: 365, balance: "Balanced", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 7, control: 8, comfort: 9, maneuverability: 8, effect: 7, tolerance: 8 } },
-  { name: "Babolat Technical Viper 3.0", brand: "Babolat", url: "https://www.padelreference.com/en/padel-rackets/p/babolat-technical-viper-3-padel-racket", image: "https://www.padelreference.com/storage/22696/f1Qx1rUcLx6SNc4xNzDPeAdex84crs-metaMS5wbmc%3D-.webp", price: 309.90, shape: "Diamond", weight: 370, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 10, control: 6, comfort: 7, maneuverability: 6, effect: 9, tolerance: 6 } },
-  { name: "Babolat Veron Juan Lebron 3.0 2026", brand: "Babolat", url: "https://www.padelreference.com/en/babolat-padel-rackets/p/babolat-veron-juan-lebron-3.0-2026", image: "https://www.padelreference.com/storage/21016/VRswmWAQ16xXlJbIzr93BIBneL3qOV-metaMS5wbmc%3D-.webp", price: 215.90, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 8, control: 7, comfort: 8, maneuverability: 7, effect: 8, tolerance: 7 } },
-  { name: "Babolat Air Veron 2026", brand: "Babolat", url: "https://www.padelreference.com/en/padel-rackets/p/babolat-air-veron-2026-padel-racket", image: "https://www.padelreference.com/storage/22654/MvvY8bR18eLojM1eNxXxSPnfCVPHUX-metaMS5wbmc%3D-.webp", price: 198.90, shape: "Teardrop", weight: 355, balance: "Head Heavy", feel: "Hybrid / Intermediate", level: "Intermediate", ratings: { power: 8, control: 7, comfort: 7, maneuverability: 9, effect: 8, tolerance: 8 } },
-  { name: "Babolat Air Origin 2025", brand: "Babolat", url: "https://www.padelreference.com/en/padel-rackets/p/babolat-air-origin-2025", image: "https://www.padelreference.com/storage/17554/DfbgljEbx6PjcEiR4UnvQqkyiHSwoA-metaUmFxdWV0dGUtZGUtcGFkZWwtQmFib2xhdEFpci1PcmlnaW4tMjAyNS1GYWNlXzEyMDB4LndlYnA%3D-.webp", price: 99.90, shape: "Teardrop", weight: 345, balance: "Balanced", feel: "Flexible / Comfort", level: "Beginner", ratings: { power: 6, control: 7, comfort: 8, maneuverability: 9, effect: 4, tolerance: 9 } },
-  { name: "Babolat Counter Origin 2025", brand: "Babolat", url: "https://www.padelreference.com/en/padel-rackets/p/babolat-counter-origin", image: "https://www.padelreference.com/storage/17544/ZW2moQ1ATPGjcKN4rT1B8xHtHClWVs-metaUmFxdWV0dGUtZGUtcGFkZWwtQmFib2xhdC1Db3VudGVyLU9yaWdpbi0yMDI1LUZhY2VfMTIwMHgud2VicA%3D%3D-.webp", price: 89.90, shape: "Round", weight: 355, balance: "Handle Heavy", feel: "Flexible / Comfort", level: "Beginner", ratings: { power: 4, control: 7, comfort: 8, maneuverability: 8, effect: 7, tolerance: 9 } },
-  { name: "Wilson Bela Pro V3 2025", brand: "Wilson", url: "https://www.padelreference.com/en/padel-rackets/p/wilson-bela-pro-v3-2025", image: "https://www.padelreference.com/storage/16658/0aT0GmC2YriC5JAo0QwbRqSthhOCIh-metad2lsc29uLWJlbGEtcHJvLXYzLTIwMjUuanBn-.webp", price: 209.90, shape: "Diamond", weight: 367.5, balance: "Head Heavy", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 9, control: 7, comfort: 7, maneuverability: 6, effect: 7, tolerance: 7 } },
-  { name: "Wilson Defy V1 2025", brand: "Wilson", url: "https://www.padelreference.com/en/padel-rackets/p/wilson-defy-v1-2025", image: "https://www.padelreference.com/storage/14948/A13XUARoGwdPR6RoFxgXaSUAOVRMht-metaMS53ZWJw-.webp", price: 168.90, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 9, control: 8, comfort: 7, maneuverability: 5, effect: 9, tolerance: 6 } },
-  { name: "Wilson Blade V4 2026", brand: "Wilson", url: "https://www.padelreference.com/en/padel-rackets/p/wilson-blade-v4-2026", image: "https://www.padelreference.com/storage/25465/Raquette-de-padel-Wilson-Blade-V4-2026-Face_46fd3774-dca0-47d1-bade-d7e0decac61a.png.webp", price: 189.90, shape: "Teardrop", weight: 365, balance: "Balanced", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 8, control: 8, comfort: 7, maneuverability: 8, effect: 8, tolerance: 8 } },
-  { name: "Wilson Optix V2 Lite Lilac", brand: "Wilson", url: "https://www.padelreference.com/en/padel-rackets/p/wilson-optix-v2-lite-lilac", image: "https://www.padelreference.com/storage/24863/Raquette-de-padel-wilson-optix-v2-lite-bleu-face.png.webp", price: 99.90, shape: "Round", weight: 360, balance: "Handle Heavy", feel: "Flexible / Comfort", level: "Beginner", ratings: { power: 6, control: 8, comfort: 8, maneuverability: 9, effect: 5, tolerance: 8 } },
+  { name: "Babolat Technical Viper 3.0", brand: "Babolat", url: "https://www.padelreference.com/en/padel-rackets/p/babolat-technical-viper-3-padel-racket", image: "https://www.padelreference.com/storage/22696/f1Qx1rUcLx6SNc4xNzDPeAdex84crs-metaMS5wbmc%3D-.webp", price: 234.9, shape: "Diamond", weight: 370, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 10, control: 6, comfort: 7, maneuverability: 6, effect: 9, tolerance: 6 } },
+  { name: "Babolat Veron Juan Lebron 3.0 2026", brand: "Babolat", url: "https://www.padelreference.com/en/babolat-padel-rackets/p/babolat-veron-juan-lebron-3.0-2026", image: "https://www.padelreference.com/storage/21016/VRswmWAQ16xXlJbIzr93BIBneL3qOV-metaMS5wbmc%3D-.webp", price: 164.9, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 8, control: 7, comfort: 8, maneuverability: 7, effect: 8, tolerance: 7 } },
+  { name: "Babolat Air Veron 2026", brand: "Babolat", url: "https://www.padelreference.com/en/padel-rackets/p/babolat-air-veron-2026-padel-racket", image: "https://www.padelreference.com/storage/22654/MvvY8bR18eLojM1eNxXxSPnfCVPHUX-metaMS5wbmc%3D-.webp", price: 179.9, shape: "Teardrop", weight: 355, balance: "Head Heavy", feel: "Hybrid / Intermediate", level: "Intermediate", ratings: { power: 8, control: 7, comfort: 7, maneuverability: 9, effect: 8, tolerance: 8 } },
+  { name: "Babolat Air Origin 2025", brand: "Babolat", url: "https://www.padelreference.com/en/padel-rackets/p/babolat-air-origin-2025", image: "https://www.padelreference.com/storage/17554/DfbgljEbx6PjcEiR4UnvQqkyiHSwoA-metaUmFxdWV0dGUtZGUtcGFkZWwtQmFib2xhdEFpci1PcmlnaW4tMjAyNS1GYWNlXzEyMDB4LndlYnA%3D-.webp", price: 78.9, shape: "Teardrop", weight: 345, balance: "Balanced", feel: "Flexible / Comfort", level: "Beginner", ratings: { power: 6, control: 7, comfort: 8, maneuverability: 9, effect: 4, tolerance: 9 } },
+  { name: "Babolat Counter Origin 2025", brand: "Babolat", url: "https://www.padelreference.com/en/padel-rackets/p/babolat-counter-origin", image: "https://www.padelreference.com/storage/17544/ZW2moQ1ATPGjcKN4rT1B8xHtHClWVs-metaUmFxdWV0dGUtZGUtcGFkZWwtQmFib2xhdC1Db3VudGVyLU9yaWdpbi0yMDI1LUZhY2VfMTIwMHgud2VicA%3D%3D-.webp", price: 85.9, shape: "Round", weight: 355, balance: "Handle Heavy", feel: "Flexible / Comfort", level: "Beginner", ratings: { power: 4, control: 7, comfort: 8, maneuverability: 8, effect: 7, tolerance: 9 } },
+  { name: "Wilson Bela Pro V3 2025", brand: "Wilson", url: "https://www.padelreference.com/en/padel-rackets/p/wilson-bela-pro-v3-2025", image: "https://www.padelreference.com/storage/16658/0aT0GmC2YriC5JAo0QwbRqSthhOCIh-metad2lsc29uLWJlbGEtcHJvLXYzLTIwMjUuanBn-.webp", price: 199.9, shape: "Diamond", weight: 367.5, balance: "Head Heavy", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 9, control: 7, comfort: 7, maneuverability: 6, effect: 7, tolerance: 7 } },
+  { name: "Wilson Defy V1 2025", brand: "Wilson", url: "https://www.padelreference.com/en/padel-rackets/p/wilson-defy-v1-2025", image: "https://www.padelreference.com/storage/14948/A13XUARoGwdPR6RoFxgXaSUAOVRMht-metaMS53ZWJw-.webp", price: 149.9, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 9, control: 8, comfort: 7, maneuverability: 5, effect: 9, tolerance: 6 } },
+  { name: "Wilson Blade V4 2026", brand: "Wilson", url: "https://www.padelreference.com/en/padel-rackets/p/wilson-blade-v4-2026", image: "https://www.padelreference.com/storage/25465/Raquette-de-padel-Wilson-Blade-V4-2026-Face_46fd3774-dca0-47d1-bade-d7e0decac61a.png.webp", price: 119.9, shape: "Teardrop", weight: 365, balance: "Balanced", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 8, control: 8, comfort: 7, maneuverability: 8, effect: 8, tolerance: 8 } },
+  { name: "Wilson Optix V2 Lite Lilac", brand: "Wilson", url: "https://www.padelreference.com/en/padel-rackets/p/wilson-optix-v2-lite-lilac", image: "https://www.padelreference.com/storage/24863/Raquette-de-padel-wilson-optix-v2-lite-bleu-face.png.webp", price: 69.9, shape: "Round", weight: 360, balance: "Handle Heavy", feel: "Flexible / Comfort", level: "Beginner", ratings: { power: 6, control: 8, comfort: 8, maneuverability: 9, effect: 5, tolerance: 8 } },
   { name: "Bullpadel Vertex 03 Light X-Series", brand: "Bullpadel", url: "https://www.padelreference.com/en/padel-rackets/p/bullpadel-vertex-03-light-x-series", image: "https://www.padelreference.com/storage/15677/j3HBRbojimblrN8QyogpD38fjXZFoQ-metaMS53ZWJw-.webp", price: 149.90, shape: "Diamond", weight: 355, balance: "Head Heavy", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 8, control: 7, comfort: 8, maneuverability: 9, effect: 9, tolerance: 8 } },
-  { name: "Bullpadel Hack 04 2026", brand: "Bullpadel", url: "https://www.padelreference.com/en/padel-rackets/p/bullpadel-hack-04-26", image: "https://www.padelreference.com/storage/18669/BUvPSSXYXvdx7JDheMWHu1V32ojDBs-metaQlVMTFBBREVMSEFDSzA0MjAyNlBBUVVJVE9OQVZBUlJPX1BhbGFfMV85NjB4OTYwX2Nyb3BfY2VudGVyLmpwZy53ZWJw-.webp", price: 209.90, shape: "Diamond", weight: 367.5, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 10, control: 8, comfort: 7, maneuverability: 7, effect: 9, tolerance: 7 } },
-  { name: "Bullpadel Neuron 02 2026", brand: "Bullpadel", url: "https://www.padelreference.com/en/padel-rackets/p/bullpadel-neuron-02-2026", image: "https://www.padelreference.com/storage/18817/c5VYJ9Y3AelxwkKpnMlfI46QJxFxsP-metaUmFxdWV0dGUtZGUtcGFkZWwtQnVsbHBhZGVsLU5ldXJvbi0wMi0yMDI2LUZhY2UucG5nLndlYnA%3D-.webp", price: 216.90, shape: "Teardrop", weight: 362.5, balance: "Balanced", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 8, control: 9, comfort: 7, maneuverability: 7, effect: 5, tolerance: 7 } },
+  { name: "Bullpadel Hack 04 2026", brand: "Bullpadel", url: "https://www.padelreference.com/en/padel-rackets/p/bullpadel-hack-04-26", image: "https://www.padelreference.com/storage/18669/BUvPSSXYXvdx7JDheMWHu1V32ojDBs-metaQlVMTFBBREVMSEFDSzA0MjAyNlBBUVVJVE9OQVZBUlJPX1BhbGFfMV85NjB4OTYwX2Nyb3BfY2VudGVyLmpwZy53ZWJw-.webp", price: 199.9, shape: "Diamond", weight: 367.5, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 10, control: 8, comfort: 7, maneuverability: 7, effect: 9, tolerance: 7 } },
+  { name: "Bullpadel Neuron 02 2026", brand: "Bullpadel", url: "https://www.padelreference.com/en/padel-rackets/p/bullpadel-neuron-02-2026", image: "https://www.padelreference.com/storage/18817/c5VYJ9Y3AelxwkKpnMlfI46QJxFxsP-metaUmFxdWV0dGUtZGUtcGFkZWwtQnVsbHBhZGVsLU5ldXJvbi0wMi0yMDI2LUZhY2UucG5nLndlYnA%3D-.webp", price: 205.9, shape: "Teardrop", weight: 362.5, balance: "Balanced", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 8, control: 9, comfort: 7, maneuverability: 7, effect: 5, tolerance: 7 } },
   { name: "Bullpadel Vertex 05 Hybrid 2026", brand: "Bullpadel", url: "https://www.padelreference.com/en/padel-rackets/p/bullpadel-vertex-05-hybrid-2026", image: "https://www.padelreference.com/storage/18620/oLn8h18tGiiQX1xqfyJbks8CjGvz89-metadmVydGV4MDVoeWJyaWQyNi5qcGcud2VicA%3D%3D-.webp", price: 224.90, shape: "Teardrop", weight: 365, balance: "Balanced", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 9, control: 9, comfort: 8, maneuverability: 7, effect: 8, tolerance: 8 } },
   { name: "Bullpadel Flow 27", brand: "Bullpadel", url: "https://www.padelreference.com/en/padel-rackets/p/bullpadel-flow-27", image: "https://www.padelreference.com/storage/26272/1.webp", price: 269.90, shape: "Diamond", weight: 355, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 7, control: 8, comfort: 8, maneuverability: 9, effect: 8, tolerance: 8 } },
   { name: "NOX X-Hero Blue 2026", brand: "NOX", url: "https://www.padelreference.com/en/padel-rackets/p/nox-x-hero-blue-2026", image: "https://www.padelreference.com/storage/19650/NlSmlXttZvbHE7lpmes8CW1io6Rj7z-metaMS5qcGc%3D-.webp", price: 64.90, shape: "Round", weight: 355, balance: "Handle Heavy", feel: "Flexible / Comfort", level: "Beginner", ratings: { power: 5, control: 8, comfort: 8, maneuverability: 8, effect: 5, tolerance: 8 } },
@@ -29,16 +30,16 @@ const PADELREFERENCE_DATA = [
   { name: "NOX EA10 Ventus Attack 12K Xtrem 2026", brand: "NOX", url: "https://www.padelreference.com/en/padel-rackets/p/nox-EA10-ventus-attack-12K-xtrem-2026", image: "https://www.padelreference.com/storage/19735/qzwjvXHVjwojr43owQUo0s1JhAjGnE-metaZWExMC12ZW50dXMtYXR0YWNrLTEyay14dHJlbS1ieS1lZHUtYWxvbnNvLXBlYTEwdmVudHVzYTEyMjYtODQzNTc3ODkwM.webp", price: 234.90, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 9, control: 7, comfort: 7, maneuverability: 8, effect: 7, tolerance: 8 } },
   { name: "Siux Beat Play Control 2026", brand: "Siux", url: "https://www.padelreference.com/en/padel-rackets/p/siux-beat-play-control-2026", image: "https://www.padelreference.com/storage/19219/qB5CH2LdkxqF58KOGBMxH4jXgike1l-metaYmVhdCBjb250cm9sLnBuZw%3D%3D-.webp", price: 78.90, shape: "Round", weight: 362.5, balance: "Handle Heavy", feel: "Flexible / Comfort", level: "Beginner", ratings: { power: 5, control: 6, comfort: 8, maneuverability: 8, effect: 5, tolerance: 9 } },
   { name: "Siux Astra Go Control 2026", brand: "Siux", url: "https://www.padelreference.com/en/siux-padel-rackets/p/siux-astra-go-control-2026", image: "https://www.padelreference.com/storage/21859/WXiAQRf3GlUQUAD96APueImpEI5JyZ-metaMS5qcGc%3D-.webp", price: 94.90, shape: "Round", weight: 355, balance: "Handle Heavy", feel: "Hybrid / Intermediate", level: "Intermediate", ratings: { power: 7, control: 8, comfort: 8, maneuverability: 8, effect: 6, tolerance: 6 } },
-  { name: "Siux Trilogy Elite 2026", brand: "Siux", url: "https://www.padelreference.com/en/padel-rackets/p/siux-trilogy-elite-2026", image: "https://www.padelreference.com/storage/19174/4w6f89jpyV3nebYLxwN0VNgGMJVzut-metaMS5wbmc%3D-.webp", price: 169.90, shape: "Round", weight: 367.5, balance: "Handle Heavy", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 7, control: 10, comfort: 8, maneuverability: 8, effect: 7, tolerance: 8 } },
-  { name: "Siux Fenix Elite 2026", brand: "Siux", url: "https://www.padelreference.com/en/padel-rackets/p/siux-fenix-elite-2026", image: "https://www.padelreference.com/storage/19209/plmBLDnl8omVDf9yktGQ94MrNgzo7E-metaMS5wbmc%3D-.webp", price: 169.90, shape: "Diamond", weight: 362.5, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 9, control: 7, comfort: 7, maneuverability: 7, effect: 7, tolerance: 7 } },
-  { name: "Siux Electra Elite 2026", brand: "Siux", url: "https://www.padelreference.com/en/padel-rackets/p/siux-electra-elite-2026", image: "https://www.padelreference.com/storage/19194/OorKLp9u4xuxfkonF5FKSpL6Ffaa3N-metaMS5wbmc%3D-.webp", price: 169.90, shape: "Teardrop", weight: 362.5, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 8, control: 9, comfort: 7, maneuverability: 7, effect: 9, tolerance: 8 } },
+  { name: "Siux Trilogy Elite 2026", brand: "Siux", url: "https://www.padelreference.com/en/padel-rackets/p/siux-trilogy-elite-2026", image: "https://www.padelreference.com/storage/19174/4w6f89jpyV3nebYLxwN0VNgGMJVzut-metaMS5wbmc%3D-.webp", price: 130.9, shape: "Round", weight: 367.5, balance: "Handle Heavy", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 7, control: 10, comfort: 8, maneuverability: 8, effect: 7, tolerance: 8 } },
+  { name: "Siux Fenix Elite 2026", brand: "Siux", url: "https://www.padelreference.com/en/padel-rackets/p/siux-fenix-elite-2026", image: "https://www.padelreference.com/storage/19209/plmBLDnl8omVDf9yktGQ94MrNgzo7E-metaMS5wbmc%3D-.webp", price: 159.9, shape: "Diamond", weight: 362.5, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 9, control: 7, comfort: 7, maneuverability: 7, effect: 7, tolerance: 7 } },
+  { name: "Siux Electra Elite 2026", brand: "Siux", url: "https://www.padelreference.com/en/padel-rackets/p/siux-electra-elite-2026", image: "https://www.padelreference.com/storage/19194/OorKLp9u4xuxfkonF5FKSpL6Ffaa3N-metaMS5wbmc%3D-.webp", price: 159.9, shape: "Teardrop", weight: 362.5, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 8, control: 9, comfort: 7, maneuverability: 7, effect: 9, tolerance: 8 } },
   { name: "StarVie Helion 2024", brand: "StarVie", url: "https://www.padelreference.com/en/starvie-padel-rackets/p/starvie-helion-2024", image: "https://www.padelreference.com/storage/9074/gbeNT8e0OxyRqfYY6L8Zmg73Q8n8xW-metaMzgucG5n-.webp", price: 99.90, shape: "Round", weight: 365, balance: "Handle Heavy", feel: "Flexible / Comfort", level: "Intermediate", ratings: { power: 7, control: 9, comfort: 8, maneuverability: 8, effect: 7, tolerance: 7 } },
   { name: "StarVie Aquila 2025", brand: "StarVie", url: "https://www.padelreference.com/en/starvie-padel-rackets/p/starvie-aquila-2025", image: "https://www.padelreference.com/storage/12366/n5cK5rjjzlyhYoLLT3gjq3wWe1JPV0-metaMi5wbmc%3D-.webp", price: 160.90, shape: "Teardrop", weight: 365, balance: "Balanced", feel: "Flexible / Comfort", level: "Intermediate", ratings: { power: 8, control: 7, comfort: 7, maneuverability: 7, effect: 7, tolerance: 7 } },
   { name: "StarVie Metheora Pro Touch 2025", brand: "StarVie", url: "https://www.padelreference.com/en/padel-rackets/p/starvie-metheora-pro-touch-2025", image: "https://www.padelreference.com/storage/14771/lsz79NK0ZxR6brt71bKR4pp4i5n4bu-metaQ29waWUgZGUgU2FucyB0aXRyZSAoMSkucG5n-.webp", price: 169.90, shape: "Round", weight: 365, balance: "Handle Heavy", feel: "Flexible / Comfort", level: "Intermediate", ratings: { power: 7, control: 10, comfort: 7, maneuverability: 7, effect: 8, tolerance: 8 } },
-  { name: "StarVie Triton Pro 2025", brand: "StarVie", url: "https://www.padelreference.com/en/starvie-padel-rackets/p/starvie-triton-pro-2025", image: "https://www.padelreference.com/storage/12392/s3l7vzCHiajgxy9D5PE9hBrdRDY0Nw-metaMi5wbmc%3D-.webp", price: 229, shape: "Teardrop", weight: 365, balance: "Balanced", feel: "Stiff / Power", level: "Intermediate", ratings: { power: 9, control: 8, comfort: 7, maneuverability: 6, effect: 8, tolerance: 9 } },
-  { name: "StarVie Brava Pro 2025", brand: "StarVie", url: "https://www.padelreference.com/en/padel-rackets/p/starvie-brava-pro-2025", image: "https://www.padelreference.com/storage/12454/RCt6yn1Z8s2iaSr0KQM9W0DsLHRJ7a-metaNC5wbmc%3D-.webp", price: 159, shape: "Teardrop", weight: 367.5, balance: "Balanced", feel: "Stiff / Power", level: "Intermediate", ratings: { power: 8, control: 9, comfort: 8, maneuverability: 9, effect: 9, tolerance: 8 } },
-  { name: "Tecnifibre Curva Power 2026", brand: "Tecnifibre", url: "https://www.padelreference.com/en/padel-rackets/p/tecnifibre-curva-power-2026", image: "https://www.padelreference.com/storage/25782/16CURPOW26-01.webp", price: 249.90, shape: "Teardrop", weight: 360, balance: "Balanced", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 9, control: 7, comfort: 7, maneuverability: 7, effect: 7, tolerance: 8 } },
-  { name: "Tecnifibre Curva Soft 2026", brand: "Tecnifibre", url: "https://www.padelreference.com/en/padel-rackets/p/tecnifibre-curva-soft-2026", image: "https://www.padelreference.com/storage/25778/16CURSOF26-01.webp", price: 199.90, shape: "Teardrop", weight: 358, balance: "Balanced", feel: "Flexible / Comfort", level: "Intermediate", ratings: { power: 7, control: 8, comfort: 8, maneuverability: 9, effect: 7, tolerance: 8 } },
+  { name: "StarVie Triton Pro 2025", brand: "StarVie", url: "https://www.padelreference.com/en/starvie-padel-rackets/p/starvie-triton-pro-2025", image: "https://www.padelreference.com/storage/12392/s3l7vzCHiajgxy9D5PE9hBrdRDY0Nw-metaMi5wbmc%3D-.webp", price: 229, shape: "Teardrop", weight: 365, balance: "Balanced", feel: "Stiff / Power", level: "Intermediate", ratings: { power: 9, control: 8, comfort: 7, maneuverability: 6, effect: 8, tolerance: 9 }, retired: true },
+  { name: "StarVie Brava Pro 2025", brand: "StarVie", url: "https://www.padelreference.com/en/padel-rackets/p/starvie-brava-pro-2025", image: "https://www.padelreference.com/storage/12454/RCt6yn1Z8s2iaSr0KQM9W0DsLHRJ7a-metaNC5wbmc%3D-.webp", price: 159, shape: "Teardrop", weight: 367.5, balance: "Balanced", feel: "Stiff / Power", level: "Intermediate", ratings: { power: 8, control: 9, comfort: 8, maneuverability: 9, effect: 9, tolerance: 8 }, retired: true },
+  { name: "Tecnifibre Curva Power 2026", brand: "Tecnifibre", url: "https://www.padelreference.com/en/padel-rackets/p/tecnifibre-curva-power-2026", image: "https://www.padelreference.com/storage/25782/16CURPOW26-01.webp", price: 224.9, shape: "Teardrop", weight: 360, balance: "Balanced", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 9, control: 7, comfort: 7, maneuverability: 7, effect: 7, tolerance: 8 } },
+  { name: "Tecnifibre Curva Soft 2026", brand: "Tecnifibre", url: "https://www.padelreference.com/en/padel-rackets/p/tecnifibre-curva-soft-2026", image: "https://www.padelreference.com/storage/25778/16CURSOF26-01.webp", price: 179.9, shape: "Teardrop", weight: 358, balance: "Balanced", feel: "Flexible / Comfort", level: "Intermediate", ratings: { power: 7, control: 8, comfort: 8, maneuverability: 9, effect: 7, tolerance: 8 } },
   { name: "Tecnifibre Bomba Lite", brand: "Tecnifibre", url: "https://www.padelreference.com/en/padel-rackets/p/tecnifibre-bomba-lite", image: "https://www.padelreference.com/storage/23616/OKNCMVffB0objxI6dWQgjRfD7VQvyo-metaMS5wbmc%3D-.webp", price: 135.90, shape: "Diamond", weight: 345, balance: "Balanced", feel: "Flexible / Comfort", level: "Beginner", ratings: { power: 6, control: 7, comfort: 9, maneuverability: 9, effect: 6, tolerance: 9 } },
   { name: "Tecnifibre Bomba Max", brand: "Tecnifibre", url: "https://www.padelreference.com/en/padel-rackets/p/tecnifibre-bomba-max", image: "https://www.padelreference.com/storage/23597/r6ZrDBWZudILa4zP5BV0gZOXK9fxfy-metaMS5wbmc%3D-.webp", price: 215.90, shape: "Diamond", weight: 365, balance: "Balanced", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 9, control: 8, comfort: 6, maneuverability: 7, effect: 7, tolerance: 6 } },
   { name: "Tecnifibre Wall Master 370", brand: "Tecnifibre", url: "https://www.padelreference.com/en/padel-rackets/p/wall-master-370", image: "https://www.padelreference.com/storage/9483/7WfVvSDYTjhkKZm3VleFo7RDn7wimM-metacmFxdWV0dGUtZGUtcGFkZWwtdGVjbmlmaWJyZS13YWxsLW1hc3Rlci0yMDIzLTM3MC1mYWNlXzEyMDB4LmpwZw%3D%3D-.webp", price: 109.90, shape: "Round", weight: 370, balance: "Handle Heavy", feel: "Stiff / Power", level: "Intermediate", ratings: { power: 7, control: 8, comfort: 8, maneuverability: 8, effect: 7, tolerance: 8 } },
@@ -46,7 +47,7 @@ const PADELREFERENCE_DATA = [
   { name: "Dunlop Nanomax Lite 2026", brand: "Dunlop", url: "https://www.padelreference.com/en/padel-rackets/p/dunlop-nanomax-lite-2026", image: "https://www.padelreference.com/storage/23786/xBwk7rqqAA5hENc1RZMCFnodXJpIjx-metacmFxdWV0dGUtZGUtcGFkZWwtZHVubG9wLW5hbm9tYXgtbGl0ZS0yMDI2LWZhY2Uud2VicA%3D%3D-.webp", price: 74.90, shape: "Teardrop", weight: 360, balance: "Balanced", feel: "Flexible / Comfort", level: "Beginner", ratings: { power: 7, control: 7, comfort: 8, maneuverability: 9, effect: 6, tolerance: 8 } },
   { name: "Dunlop Nanomax Pro 2026", brand: "Dunlop", url: "https://www.padelreference.com/en/padel-rackets/p/dunlop-nanomax-pro-2026", image: "https://www.padelreference.com/storage/23779/lhQxsoWF8QBsSk2mIMSRJu35RvfRbv-metaUmFxdWV0dGUtZGUtcGFkZWwtRHVubG9wLU5hbm9tYXgtUHJvLTIwMjYtRmFjZS53ZWJw-.webp", price: 84.90, shape: "Teardrop", weight: 365, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Intermediate", ratings: { power: 7, control: 8, comfort: 8, maneuverability: 8, effect: 6, tolerance: 8 } },
   { name: "Dunlop Galactica OS 2025", brand: "Dunlop", url: "https://www.padelreference.com/en/padel-rackets/p/dunlop-galactica-os-2025", image: "https://www.padelreference.com/storage/18023/beRgQbJZB42vXIchhc7KBOg3he6oyo-metaZHVubG9wLWdhbGFjdGljYS1vcy0yMDI1LmpwZw%3D%3D-.webp", price: 128.90, shape: "Round", weight: 355, balance: "Handle Heavy", feel: "Hybrid / Intermediate", level: "Intermediate", ratings: { power: 8, control: 8, comfort: 7, maneuverability: 8, effect: 7, tolerance: 6 } },
-  { name: "Dunlop PDL 25 Galactica Pro", brand: "Dunlop", url: "https://www.padelreference.com/en/padel-rackets/p/dunlop-pdl-25-galactica-pro", image: "https://www.padelreference.com/storage/13853/DF2ftDD7tTqIsYMI1o7jnJ6OyAOrkZ-metaRGVzaWduIHNhbnMgdGl0cmUtNi5wbmc%3D-.webp", price: 189.90, shape: "Teardrop", weight: 370, balance: "Balanced", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 9, control: 9, comfort: 7, maneuverability: 6, effect: 9, tolerance: 7 } },
+  { name: "Dunlop PDL 25 Galactica Pro", brand: "Dunlop", url: "https://www.padelreference.com/en/padel-rackets/p/dunlop-pdl-25-galactica-pro", image: "https://www.padelreference.com/storage/13853/DF2ftDD7tTqIsYMI1o7jnJ6OyAOrkZ-metaRGVzaWduIHNhbnMgdGl0cmUtNi5wbmc%3D-.webp", price: 179.9, shape: "Teardrop", weight: 370, balance: "Balanced", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 9, control: 9, comfort: 7, maneuverability: 6, effect: 9, tolerance: 7 } },
   { name: "Oxdog Ultimate Court 2026", brand: "Oxdog", url: "https://www.padelreference.com/en/padel-rackets/p/oxdog-ultimate-court-2026", image: "https://www.padelreference.com/storage/21452/1hkpgPuniCsz0gvAkf2sb27HdxvwKe-metaMS5wbmc%3D-.webp", price: 129.90, shape: "Diamond", weight: 365, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Intermediate", ratings: { power: 8, control: 6, comfort: 8, maneuverability: 7, effect: 9, tolerance: 8 } },
   { name: "Osaka Deshi Control Green/Black", brand: "Osaka", url: "https://www.padelreference.com/en/padel-rackets/p/osaka-deshi-control-greenblack", image: "https://www.padelreference.com/storage/25056/1.webp", price: 89.90, shape: "Round", weight: 360, balance: "Handle Heavy", feel: "Flexible / Comfort", level: "Beginner", ratings: { power: 7, control: 8, comfort: 7, maneuverability: 8, effect: 8, tolerance: 6 } },
   { name: "Drop Shot Axion Attack 2.0", brand: "Drop Shot", url: "https://www.padelreference.com/en/padel-rackets/p/drop-shot-axion-attack-20", image: "https://www.padelreference.com/storage/24714/124164-pala-drop-shot-axion-attack-2-0-dp344018-1200x1200-1.jpg.webp", price: 287.90, shape: "Diamond", weight: 360, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 9, control: 7, comfort: 7, maneuverability: 8, effect: 8, tolerance: 7 } },
@@ -54,44 +55,44 @@ const PADELREFERENCE_DATA = [
   { name: "Drop Shot Conqueror Attack 2.0 2026", brand: "Drop Shot", url: "https://www.padelreference.com/en/padel-rackets/p/drop-shot-conqueror-attack-20-2026", image: "https://www.padelreference.com/storage/24727/drop-shot-conqueror-attack-20-2026.webp", price: 280.90, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 9, control: 7, comfort: 7, maneuverability: 8, effect: 8, tolerance: 8 } },
   { name: "Drop Shot Explorer Pro Attack Soft 2026", brand: "Drop Shot", url: "https://www.padelreference.com/en/padel-rackets/p/drop-shot-explorer-pro-attack-soft-2026", image: "https://www.padelreference.com/storage/24722/124175-pala-drop-shot-explorer-pro-attack-soft-dp344009-1500x1500-vista1.jpg.webp", price: 251.90, shape: "Teardrop", weight: 365, balance: "Balanced", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 8, control: 9, comfort: 8, maneuverability: 8, effect: 9, tolerance: 8 } },
   { name: "Drop Shot Explorer Pro Attack 2.0", brand: "Drop Shot", url: "https://www.padelreference.com/en/padelschlager/p/drop-shot-explorer-pro-attack-20", image: "https://www.padelreference.com/storage/24710/124174-pala-drop-shot-explorer-pro-attack-2-0-dp3440416-1500x1500-1.jpg.webp", price: 271.90, shape: "Teardrop", weight: 360, balance: "Head Heavy", feel: "Stiff / Power", level: "Intermediate", ratings: { power: 9, control: 8, comfort: 6, maneuverability: 6, effect: 8, tolerance: 7 } },
-  { name: "Joma Hyper Pro HRD", brand: "Joma", url: "https://www.padelreference.com/en/padel-rackets/p/joma-hyper-pro-hrd", image: "https://www.padelreference.com/storage/26303/394c09bfa887d8b98d0a055bd9d013916e9bae48_712600015_1.webp", price: 169.90, shape: "Diamond", weight: 370, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 9, control: 8, comfort: 7, maneuverability: 6, effect: 9, tolerance: 8 } },
-  { name: "HEAD Coello Pro 2026", brand: "HEAD", url: "https://www.padelreference.com/en/padel-rackets/p/head-coello-pro-2026", image: "https://www.padelreference.com/storage/22251/kgpSUg2NHnTOYp0aIIkj4NZ5LrH932-metaMS5wbmc%3D-.webp", price: 279.90, shape: "Diamond", weight: 375, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 10, control: 8, comfort: 8, maneuverability: 7, effect: 7, tolerance: 7 } },
+  { name: "Joma Hyper Pro HRD", brand: "Joma", url: "https://www.padelreference.com/en/padel-rackets/p/joma-hyper-pro-hrd", image: "https://www.padelreference.com/storage/26303/394c09bfa887d8b98d0a055bd9d013916e9bae48_712600015_1.webp", price: 159.9, shape: "Diamond", weight: 370, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 9, control: 8, comfort: 7, maneuverability: 6, effect: 9, tolerance: 8 } },
+  { name: "HEAD Coello Pro 2026", brand: "HEAD", url: "https://www.padelreference.com/en/padel-rackets/p/head-coello-pro-2026", image: "https://www.padelreference.com/storage/22251/kgpSUg2NHnTOYp0aIIkj4NZ5LrH932-metaMS5wbmc%3D-.webp", price: 209.9, shape: "Diamond", weight: 375, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 10, control: 8, comfort: 8, maneuverability: 7, effect: 7, tolerance: 7 } },
   { name: "Head Radical Pro 2026", brand: "HEAD", url: "https://www.padelreference.com/en/raquettes-de-padel/p/head-radical-pro-2026", image: "https://www.padelreference.com/storage/21762/byOwd7x0pWjj9rejNTkCqceLuDQKZ8-metaMjIyMDM2IFJhZGljYWwgUHJvIDIwMjZfMiBLb3BpZS5wbmc%3D-.webp", price: 174.90, shape: "Teardrop", weight: 370, balance: "Balanced", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 8, control: 9, comfort: 8, maneuverability: 8, effect: 6, tolerance: 8 } },
   { name: "Head Speed XTR 2026", brand: "HEAD", url: "https://www.padelreference.com/en/padel-rackets/p/head-speed-xtr-2026", image: "https://www.padelreference.com/storage/25590/raquette-de-padel-head-speed-xtr-2026-face2.webp", price: 119.90, shape: "Teardrop", weight: 368, balance: "Balanced", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 8, control: 8, comfort: 6, maneuverability: 7, effect: 6, tolerance: 7 } },
-  { name: "Adidas Metalbone Carbon 3.5 2026", brand: "Adidas", url: "https://www.padelreference.com/en/padel-rackets/p/adidas-metalbone-carbon-35-2026", image: "https://www.padelreference.com/storage/20369/siCsngEFYngAZSnXV2dRa9fOrommUZ-metabG0wM3BKNHcucG5n-.webp", price: 214.90, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 9, control: 8, comfort: 8, maneuverability: 8, effect: 8, tolerance: 9 } },
+  { name: "Adidas Metalbone Carbon 3.5 2026", brand: "Adidas", url: "https://www.padelreference.com/en/padel-rackets/p/adidas-metalbone-carbon-35-2026", image: "https://www.padelreference.com/storage/20369/siCsngEFYngAZSnXV2dRa9fOrommUZ-metabG0wM3BKNHcucG5n-.webp", price: 179.9, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 9, control: 8, comfort: 8, maneuverability: 8, effect: 8, tolerance: 9 } },
   { name: "Adidas Arrow Hit Carbon 2026", brand: "Adidas", url: "https://www.padelreference.com/en/padel-rackets/p/adidas-arrow-hit-carbon-2026", image: "https://www.padelreference.com/storage/22093/wgQaN0NRvwTmsSGdIzxCp81l1RhFOw-metaMDAzMDYwMDBfMDAwLndlYnA%3D-.webp", price: 190.90, shape: "Round", weight: 365, balance: "Head Heavy", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 8, control: 7, comfort: 8, maneuverability: 7, effect: 7, tolerance: 8 } },
-  { name: "Babolat Counter Viper 2026", brand: "Babolat", url: "https://www.padelreference.com/en/babolat-padel-rackets/p/babolat-counter-viper-2026-padel-racket", image: "https://www.padelreference.com/storage/22645/ds7kvpkp6EgHfHRDKf40CZDW01nV2u-metaMS5wbmc%3D-.webp", price: 254.90, shape: "Round", weight: 365, balance: "Handle Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 7, control: 9, comfort: 7, maneuverability: 7, effect: 8, tolerance: 8 } },
-  { name: "Babolat Air Viper 2026", brand: "Babolat", url: "https://www.padelreference.com/en/padel-rackets/p/babolat-air-viper-2026-padel-racket", image: "https://www.padelreference.com/storage/22636/ryM8UdqMPrdi9wd0S06EhmC2e70iO5-metaMS5wbmc%3D-.webp", price: 280.90, shape: "Diamond", weight: 355, balance: "Balanced", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 9, control: 8, comfort: 7, maneuverability: 9, effect: 8, tolerance: 8 } },
+  { name: "Babolat Counter Viper 2026", brand: "Babolat", url: "https://www.padelreference.com/en/babolat-padel-rackets/p/babolat-counter-viper-2026-padel-racket", image: "https://www.padelreference.com/storage/22645/ds7kvpkp6EgHfHRDKf40CZDW01nV2u-metaMS5wbmc%3D-.webp", price: 214.9, shape: "Round", weight: 365, balance: "Handle Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 7, control: 9, comfort: 7, maneuverability: 7, effect: 8, tolerance: 8 } },
+  { name: "Babolat Air Viper 2026", brand: "Babolat", url: "https://www.padelreference.com/en/padel-rackets/p/babolat-air-viper-2026-padel-racket", image: "https://www.padelreference.com/storage/22636/ryM8UdqMPrdi9wd0S06EhmC2e70iO5-metaMS5wbmc%3D-.webp", price: 249.9, shape: "Diamond", weight: 355, balance: "Balanced", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 9, control: 8, comfort: 7, maneuverability: 9, effect: 8, tolerance: 8 } },
   { name: "Wilson Bela V3 2025", brand: "Wilson", url: "https://www.padelreference.com/en/padel-rackets/p/wilson-bela-v3-2025", image: "https://www.padelreference.com/storage/16664/NXVxhBaRw0QFiHchXnFd9DylqFMkDF-metad2lsc29uLWJlbGEtdjMtMjAyNS5qcGc%3D-.webp", price: 179.90, shape: "Diamond", weight: 365, balance: "Balanced", feel: "Stiff / Power", level: "Intermediate", ratings: { power: 8, control: 9, comfort: 8, maneuverability: 8, effect: 8, tolerance: 8 } },
-  { name: "Wilson Defy Pro V1 2025", brand: "Wilson", url: "https://www.padelreference.com/en/raquettes-de-padel/p/wilson-defy-pro-v1-2025", image: "https://www.padelreference.com/storage/14960/hl3xHnw5bWElEDGSjMcmUXamxk33vw-metaMS53ZWJw-.webp", price: 199.90, shape: "Diamond", weight: 370, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 9, control: 8, comfort: 7, maneuverability: 5, effect: 9, tolerance: 7 } },
-  { name: "Wilson Endure Pro V1", brand: "Wilson", url: "https://www.padelreference.com/en/padel-rackets/p/wilson-endure-pro-v1", image: "https://www.padelreference.com/storage/23577/jN77NvPAcHB38rCcHuVWgjg8WMyQ12-metaMS5wbmc%3D-.webp", price: 200.90, shape: "Round", weight: 365, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 7, control: 10, comfort: 7, maneuverability: 9, effect: 8, tolerance: 7 } },
+  { name: "Wilson Defy Pro V1 2025", brand: "Wilson", url: "https://www.padelreference.com/en/raquettes-de-padel/p/wilson-defy-pro-v1-2025", image: "https://www.padelreference.com/storage/14960/hl3xHnw5bWElEDGSjMcmUXamxk33vw-metaMS53ZWJw-.webp", price: 169.9, shape: "Diamond", weight: 370, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 9, control: 8, comfort: 7, maneuverability: 5, effect: 9, tolerance: 7 } },
+  { name: "Wilson Endure Pro V1", brand: "Wilson", url: "https://www.padelreference.com/en/padel-rackets/p/wilson-endure-pro-v1", image: "https://www.padelreference.com/storage/23577/jN77NvPAcHB38rCcHuVWgjg8WMyQ12-metaMS5wbmc%3D-.webp", price: 179.9, shape: "Round", weight: 365, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 7, control: 10, comfort: 7, maneuverability: 9, effect: 8, tolerance: 7 } },
   { name: "Bullpadel Vertex 05 2027", brand: "Bullpadel", url: "https://www.padelreference.com/en/padel-rackets/p/bullpadel-vertex-05-2027", image: "https://www.padelreference.com/storage/26175/vertex-05.webp", price: 349.90, shape: "Diamond", weight: 365, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 9, control: 9, comfort: 8, maneuverability: 8, effect: 9, tolerance: 8 } },
-  { name: "Bullpadel Hack 04 Hybrid 2026", brand: "Bullpadel", url: "https://www.padelreference.com/en/padel-rackets/p/bullpadel-hack-04-hybrid-2026", image: "https://www.padelreference.com/storage/18637/Hjs50i7l9fvp9BeQ48fVroWHufaWIp-metaUmFxdWV0dGUtZGUtcGFkZWwtQnVsbHBhZGVsLUhhY2stMDQtSHlicmlkLTIwMjYtRmFjZS5wbmc%3D-.webp", price: 209.90, shape: "Teardrop", weight: 365, balance: "Balanced", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 9, control: 9, comfort: 7, maneuverability: 7, effect: 8, tolerance: 8 } },
-  { name: "Bullpadel Vertex 05 GEO 2026", brand: "Bullpadel", url: "https://www.padelreference.com/en/palas-de-padel/p/bullpadel-vertex-05-geo-2026", image: "https://www.padelreference.com/storage/18625/ecsNM6BcUbVuxUWipkzVN7AynGwfY8-metaUmFxdWV0dGUtZGUtcGFkZWwtQnVsbHBhZGVsLVZlcnRleC0wNS1HZW8tMjAyNi1GYWNlLnBuZw%3D%3D-.webp", price: 219.90, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 9, control: 8, comfort: 7, maneuverability: 7, effect: 8, tolerance: 7 } },
+  { name: "Bullpadel Hack 04 Hybrid 2026", brand: "Bullpadel", url: "https://www.padelreference.com/en/padel-rackets/p/bullpadel-hack-04-hybrid-2026", image: "https://www.padelreference.com/storage/18637/Hjs50i7l9fvp9BeQ48fVroWHufaWIp-metaUmFxdWV0dGUtZGUtcGFkZWwtQnVsbHBhZGVsLUhhY2stMDQtSHlicmlkLTIwMjYtRmFjZS5wbmc%3D-.webp", price: 199.9, shape: "Teardrop", weight: 365, balance: "Balanced", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 9, control: 9, comfort: 7, maneuverability: 7, effect: 8, tolerance: 8 } },
+  { name: "Bullpadel Vertex 05 GEO 2026", brand: "Bullpadel", url: "https://www.padelreference.com/en/palas-de-padel/p/bullpadel-vertex-05-geo-2026", image: "https://www.padelreference.com/storage/18625/ecsNM6BcUbVuxUWipkzVN7AynGwfY8-metaUmFxdWV0dGUtZGUtcGFkZWwtQnVsbHBhZGVsLVZlcnRleC0wNS1HZW8tMjAyNi1GYWNlLnBuZw%3D%3D-.webp", price: 199.9, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 9, control: 8, comfort: 7, maneuverability: 7, effect: 8, tolerance: 7 } },
   { name: "NOX AT10 Genius Attack 18K Alum 2026", brand: "NOX", url: "https://www.padelreference.com/en/padel-rackets/p/nox-AT10-genius-attack-18K-alum-2026", image: "https://www.padelreference.com/storage/19675/HEfbXd1kaCFdovXPFYidO64R1qO7XJ-metaYXQxMC1sdXh1cnktZ2VuaXVzLWF0dGFjay0xOGstYWx1bS0yMDI2LWJ5LWFndXN0aW4tdGFwaWEtcGF0MTBnZW5pdXNhd.webp", price: 229.90, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 10, control: 8, comfort: 8, maneuverability: 8, effect: 8, tolerance: 9 } },
   { name: "NOX VK10 Ventus Control 12K 2026", brand: "NOX", url: "https://www.padelreference.com/en/padel-rackets/p/nox-vk10-ventus-control-12k-2026", image: "https://www.padelreference.com/storage/19727/qKgVFvN2Kfp1czXsULqIJdAX3HVvfO-metacmFxdWV0dGUtZGUtcGFkZWwtTm94LVZLMTAtQ29udHJvbGUteHRyZW1lLWZhY2Uud2VicA%3D%3D-.webp", price: 219.90, shape: "Round", weight: 365, balance: "Balanced", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 7, control: 9, comfort: 8, maneuverability: 7, effect: 8, tolerance: 7 } },
-  { name: "Siux Trilogy Pro Black FOG 2026", brand: "Siux", url: "https://www.padelreference.com/en/padel-rackets/p/siux-trilogy-pro-black-fog-2026", image: "https://www.padelreference.com/storage/20737/g5ixFwd9yi7aaGpgVlb4Fn46Rqxx2o-metacmFxdWV0dGUtZGUtcGFkZWwtc2l1eC10cmlsb2d5LXByby02LW5vaXItMjAyNi1GQUNFLnBuZy53ZWJw-.webp", price: 179.90, shape: "Round", weight: 362.5, balance: "Handle Heavy", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 7, control: 10, comfort: 8, maneuverability: 8, effect: 7, tolerance: 8 } },
-  { name: "Siux Pegasus Elite 4 2026", brand: "Siux", url: "https://www.padelreference.com/en/padel-rackets/p/siux-pegasus-elite-4-2026", image: "https://www.padelreference.com/storage/20954/us4C5vDpiies0db12qb9YDLuCzovrM-metaUmFxdWV0dGUtZGUtcGFkZWwtU2l1eC1QZWdhc3VzLUVsaXRlLTQtMjAyNi1GYWNlLnBuZy53ZWJw-.webp", price: 180.90, shape: "Teardrop", weight: 367.5, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 9, control: 9, comfort: 7, maneuverability: 7, effect: 7, tolerance: 9 } },
-  { name: "Varlion Bourne Summum Carbon Black 2024", brand: "Varlion", url: "https://www.padelreference.com/en/padel-rackets/p/varlion-bourne-summum-carbon-black-24", image: "https://www.padelreference.com/storage/9269/2RLuHjvwJG8VuVZsfD5mqCesIvKkec-metaQm91cm5lIENCIFN1bW11bSAxLmpwZWc%3D-.webp", price: 214, shape: "Teardrop", weight: 367.5, balance: "Balanced", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 7, control: 8, comfort: 8, maneuverability: 6, effect: 6, tolerance: 7 } },
-  { name: "Varlion LW Summum Carbon Black", brand: "Varlion", url: "https://www.padelreference.com/en/padel-rackets/p/lw-summum-carbon-black", image: "https://www.padelreference.com/storage/9263/PYmRivuoTS2rV42uDmYPMUOSkeXWQy-metaTFcgU3VtbXVtIENCIC5qcGVn-.webp", price: 159, shape: "Round", weight: 355, balance: "Balanced", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 6, control: 8, comfort: 9, maneuverability: 10, effect: 7, tolerance: 9 } },
-  { name: "Varlion Bourne Hexagon 8.8", brand: "Varlion", url: "https://www.padelreference.com/en/padel-rackets/p/bourne-hexagon-88", image: "https://www.padelreference.com/storage/9253/DROFQwlMNshdM6b9XkspfetPQXt96E-metaVmFybGlvbiBCb3VybmUgLmpwZWc%3D-.webp", price: 79, shape: "Diamond", weight: 345, balance: "Head Heavy", feel: "Stiff / Power", level: "Beginner", ratings: { power: 6, control: 6, comfort: 8, maneuverability: 8, effect: 5, tolerance: 7 } },
-  { name: "Varlion Maxima Summum Prisma Soft", brand: "Varlion", url: "https://www.padelreference.com/en/padelschlager/p/varlion-maxima-summum-prisma-soft-2", image: "https://www.padelreference.com/storage/9306/sxMm4H5AUvVifXyLSRn89TunoEbnoh-metaTWF4aW1hLmpwZWc%3D-.webp", price: 169, shape: "Teardrop", weight: 365, balance: "Balanced", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 7, control: 8, comfort: 8, maneuverability: 7, effect: 6, tolerance: 7 } },
-  { name: "Black Crown Patron Xtrem 2025", brand: "Black Crown", url: "https://www.padelreference.com/en/padel-rackets/p/black-crown-patron-xtrem-2025", image: "https://www.padelreference.com/storage/16113/fHhpUEo5NFXi0GZOgtmXQv2UxH8niU-metaMS53ZWJw-.webp", price: 233, shape: "Teardrop", weight: 360, balance: "Balanced", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 8, control: 9, comfort: 7, maneuverability: 8, effect: 9, tolerance: 7 } },
-  { name: "Black Crown Special Invictus 2025", brand: "Black Crown", url: "https://www.padelreference.com/en/padel-rackets/p/black-crown-special-invictus-2025", image: "https://www.padelreference.com/storage/16063/WZOnYbsdiGU2j1MABWPA3qP68jSz7k-metacmFxdWV0dGUtZGUtcGFkZWwtYmxhY2stY3Jvd24tc3BlY2lhbC1pbnZpY3R1cy0yMDI1LndlYnA%3D-.webp", price: 237, shape: "Teardrop", weight: 360, balance: "Balanced", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 7, control: 7, comfort: 8, maneuverability: 7, effect: 9, tolerance: 6 } },
-  { name: "Black Crown Piton 4.0 2025", brand: "Black Crown", url: "https://www.padelreference.com/en/padel-rackets/p/black-crown-piton-40-2025", image: "https://www.padelreference.com/storage/15964/B96Jz3KwZddkDaRSEugJYPoQj61M3T-metaUmFxdWV0dGUtZGUtcGFkZWwtQmxhY2stQ3Jvd24tUGl0b24tNC4wLUZhY2VfMTIwMHgud2VicA%3D%3D-.webp", price: 99, shape: "Round", weight: 370, balance: "Handle Heavy", feel: "Flexible / Comfort", level: "Intermediate", ratings: { power: 5, control: 8, comfort: 7, maneuverability: 8, effect: 5, tolerance: 8 } },
-  { name: "Black Crown Piton Epic Energy 2025", brand: "Black Crown", url: "https://www.padelreference.com/en/padel-rackets/p/black-crown-piton-epic-energy-2025", image: "https://www.padelreference.com/storage/15857/s22cTMOzT0LKNcc2OXaWZYbryrCujC-metaMS53ZWJw-.webp", price: 314, shape: "Teardrop", weight: 362.5, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 9, control: 9, comfort: 7, maneuverability: 7, effect: 9, tolerance: 7 } },
-  { name: "Joma Tournament Pro 2.0", brand: "Joma", url: "https://www.padelreference.com/en/padel-rackets/p/joma-tournament-pro-20", image: "https://www.padelreference.com/storage/16153/QhTWuQL8HXBamrzVEENIdJur3EP5Ab-metaMS5qcGc%3D-.webp", price: 238.50, shape: "Teardrop", weight: 355, balance: "Handle Heavy", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 8, control: 9, comfort: 7, maneuverability: 7, effect: 6, tolerance: 7 } },
+  { name: "Siux Trilogy Pro Black FOG 2026", brand: "Siux", url: "https://www.padelreference.com/en/padel-rackets/p/siux-trilogy-pro-black-fog-2026", image: "https://www.padelreference.com/storage/20737/g5ixFwd9yi7aaGpgVlb4Fn46Rqxx2o-metacmFxdWV0dGUtZGUtcGFkZWwtc2l1eC10cmlsb2d5LXByby02LW5vaXItMjAyNi1GQUNFLnBuZy53ZWJw-.webp", price: 174.9, shape: "Round", weight: 362.5, balance: "Handle Heavy", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 7, control: 10, comfort: 8, maneuverability: 8, effect: 7, tolerance: 8 } },
+  { name: "Siux Pegasus Elite 4 2026", brand: "Siux", url: "https://www.padelreference.com/en/padel-rackets/p/siux-pegasus-elite-4-2026", image: "https://www.padelreference.com/storage/20954/us4C5vDpiies0db12qb9YDLuCzovrM-metaUmFxdWV0dGUtZGUtcGFkZWwtU2l1eC1QZWdhc3VzLUVsaXRlLTQtMjAyNi1GYWNlLnBuZy53ZWJw-.webp", price: 159.9, shape: "Teardrop", weight: 367.5, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 9, control: 9, comfort: 7, maneuverability: 7, effect: 7, tolerance: 9 } },
+  { name: "Varlion Bourne Summum Carbon Black 2024", brand: "Varlion", url: "https://www.padelreference.com/en/padel-rackets/p/varlion-bourne-summum-carbon-black-24", image: "https://www.padelreference.com/storage/9269/2RLuHjvwJG8VuVZsfD5mqCesIvKkec-metaQm91cm5lIENCIFN1bW11bSAxLmpwZWc%3D-.webp", price: 214.9, shape: "Teardrop", weight: 367.5, balance: "Balanced", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 7, control: 8, comfort: 8, maneuverability: 6, effect: 6, tolerance: 7 } },
+  { name: "Varlion LW Summum Carbon Black", brand: "Varlion", url: "https://www.padelreference.com/en/padel-rackets/p/lw-summum-carbon-black", image: "https://www.padelreference.com/storage/9263/PYmRivuoTS2rV42uDmYPMUOSkeXWQy-metaTFcgU3VtbXVtIENCIC5qcGVn-.webp", price: 159.9, shape: "Round", weight: 355, balance: "Balanced", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 6, control: 8, comfort: 9, maneuverability: 10, effect: 7, tolerance: 9 } },
+  { name: "Varlion Bourne Hexagon 8.8", brand: "Varlion", url: "https://www.padelreference.com/en/padel-rackets/p/bourne-hexagon-88", image: "https://www.padelreference.com/storage/9253/DROFQwlMNshdM6b9XkspfetPQXt96E-metaVmFybGlvbiBCb3VybmUgLmpwZWc%3D-.webp", price: 79.9, shape: "Diamond", weight: 345, balance: "Head Heavy", feel: "Stiff / Power", level: "Beginner", ratings: { power: 6, control: 6, comfort: 8, maneuverability: 8, effect: 5, tolerance: 7 } },
+  { name: "Varlion Maxima Summum Prisma Soft", brand: "Varlion", url: "https://www.padelreference.com/en/padelschlager/p/varlion-maxima-summum-prisma-soft-2", image: "https://www.padelreference.com/storage/9306/sxMm4H5AUvVifXyLSRn89TunoEbnoh-metaTWF4aW1hLmpwZWc%3D-.webp", price: 169.9, shape: "Teardrop", weight: 365, balance: "Balanced", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 7, control: 8, comfort: 8, maneuverability: 7, effect: 6, tolerance: 7 } },
+  { name: "Black Crown Patron Xtrem 2025", brand: "Black Crown", url: "https://www.padelreference.com/en/padel-rackets/p/black-crown-patron-xtrem-2025", image: "https://www.padelreference.com/storage/16113/fHhpUEo5NFXi0GZOgtmXQv2UxH8niU-metaMS53ZWJw-.webp", price: 233.99, shape: "Teardrop", weight: 360, balance: "Balanced", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 8, control: 9, comfort: 7, maneuverability: 8, effect: 9, tolerance: 7 } },
+  { name: "Black Crown Special Invictus 2025", brand: "Black Crown", url: "https://www.padelreference.com/en/padel-rackets/p/black-crown-special-invictus-2025", image: "https://www.padelreference.com/storage/16063/WZOnYbsdiGU2j1MABWPA3qP68jSz7k-metacmFxdWV0dGUtZGUtcGFkZWwtYmxhY2stY3Jvd24tc3BlY2lhbC1pbnZpY3R1cy0yMDI1LndlYnA%3D-.webp", price: 237.9, shape: "Teardrop", weight: 360, balance: "Balanced", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 7, control: 7, comfort: 8, maneuverability: 7, effect: 9, tolerance: 6 } },
+  { name: "Black Crown Piton 4.0 2025", brand: "Black Crown", url: "https://www.padelreference.com/en/padel-rackets/p/black-crown-piton-40-2025", image: "https://www.padelreference.com/storage/15964/B96Jz3KwZddkDaRSEugJYPoQj61M3T-metaUmFxdWV0dGUtZGUtcGFkZWwtQmxhY2stQ3Jvd24tUGl0b24tNC4wLUZhY2VfMTIwMHgud2VicA%3D%3D-.webp", price: 99.9, shape: "Round", weight: 370, balance: "Handle Heavy", feel: "Flexible / Comfort", level: "Intermediate", ratings: { power: 5, control: 8, comfort: 7, maneuverability: 8, effect: 5, tolerance: 8 } },
+  { name: "Black Crown Piton Epic Energy 2025", brand: "Black Crown", url: "https://www.padelreference.com/en/padel-rackets/p/black-crown-piton-epic-energy-2025", image: "https://www.padelreference.com/storage/15857/s22cTMOzT0LKNcc2OXaWZYbryrCujC-metaMS53ZWJw-.webp", price: 314.9, shape: "Teardrop", weight: 362.5, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 9, control: 9, comfort: 7, maneuverability: 7, effect: 9, tolerance: 7 } },
+  { name: "Joma Tournament Pro 2.0", brand: "Joma", url: "https://www.padelreference.com/en/padel-rackets/p/joma-tournament-pro-20", image: "https://www.padelreference.com/storage/16153/QhTWuQL8HXBamrzVEENIdJur3EP5Ab-metaMS5qcGc%3D-.webp", price: 238.50, shape: "Teardrop", weight: 355, balance: "Handle Heavy", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 8, control: 9, comfort: 7, maneuverability: 7, effect: 6, tolerance: 7 }, retired: true },
   { name: "Joma Tournament Pro Juani Mieres", brand: "Joma", url: "https://www.padelreference.com/en/padel-rackets/p/joma-tournament-pro-juani-mieres", image: "https://www.padelreference.com/storage/11062/epx5iY0HkIyEqEvzGhJ60qGEXKd3Pd-metaam9tYS1yYXF1ZXR0ZS1kZS1wYWRlbC1wb3VyLWZlbW1lLXRvdXJuYW1lbnQtanVhbmktbWllcmVzLndlYnA%3D-.webp", price: 169.90, shape: "Teardrop", weight: 355, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 8, control: 9, comfort: 7, maneuverability: 7, effect: 9, tolerance: 7 } },
   { name: "Joma Tournament Pro Black/Red", brand: "Joma", url: "https://www.padelreference.com/en/padel-rackets/p/joma-tournament-pro-black-red", image: "https://www.padelreference.com/storage/11060/44RriDe6EroSOU2g70SoWL9rEWiUU8-metaam9tYS10b3VybmFtZW50LXByby1ub2lyLXJvdWdlLTIwMjQuanBn-.webp", price: 109.90, shape: "Diamond", weight: 355, balance: "Head Heavy", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 9, control: 7, comfort: 7, maneuverability: 7, effect: 8, tolerance: 7 } },
   { name: "Joma Tournament Pro Yellow Black 2024", brand: "Joma", url: "https://www.padelreference.com/en/padel-rackets/p/joma-tournament-pro-yellow-black-2024", image: "https://www.padelreference.com/storage/9669/ED76HXkfEtYxEiuD1FMNKYWQXq5lKJ-metaam9tYS10b3VybmFtZW50LXByby15ZWxsb3ctYmxhY2stMjAyNCAoMSkuanBn-.webp", price: 149.90, shape: "Teardrop", weight: 365, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 8, control: 9, comfort: 7, maneuverability: 7, effect: 9, tolerance: 7 } },
-  { name: "Joma Slam Soft 2.0", brand: "Joma", url: "https://www.padelreference.com/en/raquettes-de-padel/p/joma-slam-soft-20", image: "https://www.padelreference.com/storage/16117/FPowuAvJuN5KLU5CKvdVfWay5zLXAg-metaMS5qcGc%3D-.webp", price: 99.00, shape: "Diamond", weight: 360, balance: "Head Heavy", feel: "Hybrid / Intermediate", level: "Beginner", ratings: { power: 7, control: 8, comfort: 8, maneuverability: 7, effect: 5, tolerance: 7 } },
+  { name: "Joma Slam Soft 2.0", brand: "Joma", url: "https://www.padelreference.com/en/padel-rackets/p/joma-slam-soft-20", image: "https://www.padelreference.com/storage/16117/FPowuAvJuN5KLU5CKvdVfWay5zLXAg-metaMS5qcGc%3D-.webp", price: 99.00, shape: "Diamond", weight: 360, balance: "Head Heavy", feel: "Hybrid / Intermediate", level: "Beginner", ratings: { power: 7, control: 8, comfort: 8, maneuverability: 7, effect: 5, tolerance: 7 } },
   { name: "Joma Slam Pro 2.0 Black/Turquoise", brand: "Joma", url: "https://www.padelreference.com/en/padelracketar/p/joma-slam-pro-20-black-and-turquoise", image: "https://www.padelreference.com/storage/15647/2gxqKw9PEuLW0kqQFcr1e8h10O1hp4-metacGFsYS1qb21hLXNsYW0tcHJvLTItMC1uZWdyby10dXJxdWVzYS0yMDI1LTEtMTEwMHgxMTAwLmpwZw%3D%3D-.webp", price: 166.90, shape: "Diamond", weight: 355, balance: "Head Heavy", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 7, control: 8, comfort: 8, maneuverability: 7, effect: 7, tolerance: 8 } },
   { name: "Joma Slam Pro White Gold 2024", brand: "Joma", url: "https://www.padelreference.com/en/padel-rackets/p/joma-slam-pro-white-gold-2024", image: "https://www.padelreference.com/storage/15595/RtURWjb9j8BHz0CBusEyUwg8vCjp3s-metaam9tYS1zbGFtLXByby1hMS1ibGFuYy1vci0yMDI0LmpwZw%3D%3D-.webp", price: 126.90, shape: "Teardrop", weight: 370, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 9, control: 9, comfort: 7, maneuverability: 7, effect: 7, tolerance: 7 } },
   { name: "Joma Slam Pro Black/Silver", brand: "Joma", url: "https://www.padelreference.com/en/raquette-de-padel-joma/p/joma-slam-pro-black-silver", image: "https://www.padelreference.com/storage/11027/Rfm9whqe9m6GqGR7SdONMTr6U9m0rK-metaam9tYS1zbGFtLXByby1ub2lyLWFyZ2VudC0yMDI0LmpwZw%3D%3D-.webp", price: 99.90, shape: "Diamond", weight: 355, balance: "Head Heavy", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 8, control: 6, comfort: 7, maneuverability: 6, effect: 5, tolerance: 8 } },
   { name: "Joma Slam Anthracite Green", brand: "Joma", url: "https://www.padelreference.com/en/raquette-de-padel-joma/p/joma-slam-anthracite-green", image: "https://www.padelreference.com/storage/9676/NKYxDiKQe3xBRCOOuzCCdJ46oFRGCY-metaam9tYS1zbGFtLXZlcnQtYW50aHJhY2l0ZS0yMDIzICgzKS5qcGc%3D-.webp", price: 94.90, shape: "Teardrop", weight: 365, balance: "Handle Heavy", feel: "Hybrid / Intermediate", level: "Intermediate", ratings: { power: 6, control: 7, comfort: 9, maneuverability: 7, effect: 5, tolerance: 8 } },
   { name: "Joma Gold Pro Black Gold", brand: "Joma", url: "https://www.padelreference.com/en/padel-rackets/p/joma-gold-pro-black-gold", image: "https://www.padelreference.com/storage/15641/cCtUGHqPJQHxjzzQg4tfS3mDhZLSbP-metacGFsYS1qb21hLWdvbGQtcHJvLTItMC1uZWdyby1hbWFyaWxsby0yMDI1LTEwMDB4MTAwMC5qcGc%3D-.webp", price: 149.90, shape: "Diamond", weight: 355, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 9, control: 7, comfort: 7, maneuverability: 7, effect: 6, tolerance: 7 } },
   { name: "Joma Gold Pro Yellow Fluor", brand: "Joma", url: "https://www.padelreference.com/en/raquettes-de-padel/p/joma-gold-pro-yellow-fluor", image: "https://www.padelreference.com/storage/9659/nWYhc1rGEgK8mZAp59DOvpq0PFEAJo-metaam9tYS1nb2xkLXByby1ibGFjay15ZWxsb3ctZmx1b3ItMjAyNC5qcGc%3D-.webp", price: 149.90, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 9, control: 8, comfort: 8, maneuverability: 7, effect: 8, tolerance: 6 } },
-  { name: "Joma Gold Pro Green/Yellow", brand: "Joma", url: "https://www.padelreference.com/en/padelracketar/p/joma-gold-pro-green-and-yellow", image: "https://www.padelreference.com/storage/9657/ctFrehNA5qLUP6cMUc1i1tFzsWq9nC-metaam9tYS1nb2xkLXByby1ncmVlbi15ZWxsb3ctMjAyNC5qcGc%3D-.webp", price: 139.90, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 9, control: 8, comfort: 7, maneuverability: 6, effect: 8, tolerance: 6 } },
+  { name: "Joma Gold Pro Green/Yellow", brand: "Joma", url: "https://www.padelreference.com/en/padel-rackets/p/joma-gold-pro-green-and-yellow", image: "https://www.padelreference.com/storage/9657/ctFrehNA5qLUP6cMUc1i1tFzsWq9nC-metaam9tYS1nb2xkLXByby1ncmVlbi15ZWxsb3ctMjAyNC5qcGc%3D-.webp", price: 139.90, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 9, control: 8, comfort: 7, maneuverability: 6, effect: 8, tolerance: 6 } },
   { name: "Joma Gold Pro Black/Gray", brand: "Joma", url: "https://www.padelreference.com/en/padel-rackets/p/joma-gold-pro-black", image: "https://www.padelreference.com/storage/9623/Pv8kw2nyp1JwBXjhKAE4ghyKDvjo9a-metaSm9tYSBHb2xkIFByby0yLTIucG5nMS5wbmc%3D-.webp", price: 149.90, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 9, control: 8, comfort: 7, maneuverability: 6, effect: 8, tolerance: 6 } },
   { name: "Royal Padel 760 Carrera 2023", brand: "Royal Padel", url: "https://www.padelreference.com/en/padel-rackets/p/royal-padel-760-carrera-2023", image: "https://www.padelreference.com/storage/6235/raquette-royal-padel-760-carrera-2023.webp", price: 109.90, shape: "Round", weight: 360, balance: "Handle Heavy", feel: "Hybrid / Intermediate", level: "Intermediate", ratings: { power: 7, control: 9, comfort: 7, maneuverability: 8, effect: 5, tolerance: 8 } },
   { name: "Royal Padel 760 Carrera Woman 2023", brand: "Royal Padel", url: "https://www.padelreference.com/en/padel-rackets/p/royal-padel-rp-760-carrera-woman-2023", image: "https://www.padelreference.com/storage/6234/u.webp", price: 109.90, shape: "Round", weight: 367.5, balance: "Handle Heavy", feel: "Hybrid / Intermediate", level: "Intermediate", ratings: { power: 7, control: 8, comfort: 8, maneuverability: 7, effect: 5, tolerance: 8 } },
@@ -107,31 +108,31 @@ const PADELREFERENCE_DATA = [
   { name: "Royal Padel M27 Control-X 2023", brand: "Royal Padel", url: "https://www.padelreference.com/en/royal-padel-padel-rackets/p/royal-padel-m27-control-x-2023", image: "https://www.padelreference.com/storage/6178/raquette-royal-padel-m27-control-x-2023.webp", price: 299.90, shape: "Round", weight: 362.5, balance: "Handle Heavy", feel: "Flexible / Comfort", level: "Intermediate", ratings: { power: 7, control: 8, comfort: 7, maneuverability: 7, effect: 7, tolerance: 8 } },
   { name: "Royal Padel RP 24 Whip Polietileno 2024", brand: "Royal Padel", url: "https://www.padelreference.com/en/padel-rackets/p/royal-padel-rp-24-whip-polietileno-2024", image: "https://www.padelreference.com/storage/6174/raquette-royal-padel-rp-24-whip-polietileno-2024.webp", price: 179.90, shape: "Round", weight: 362.5, balance: "Handle Heavy", feel: "Flexible / Comfort", level: "Intermediate", ratings: { power: 7, control: 7, comfort: 9, maneuverability: 7, effect: 9, tolerance: 9 } },
   { name: "Royal Padel 4.0 Oxide Mexico WPT", brand: "Royal Padel", url: "https://www.padelreference.com/en/padel-rackets/p/royal-padel-40-oxide-mexico-wpt", image: "https://www.padelreference.com/storage/6240/raquette-royal-padel-40-oxide-mexico-wpt.webp", price: 229.90, shape: "Diamond", weight: 370, balance: "Head Heavy", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 7, control: 8, comfort: 8, maneuverability: 7, effect: 9, tolerance: 6 } },
-  { name: "Adidas Metalbone HRD+ 2026", brand: "Adidas", url: "https://www.padelreference.com/en/padel-rackets/p/adidas-metalbone-hrd-2026", image: "https://www.padelreference.com/storage/20343/xgGcdrKKfQTZaFVCpgiF8bwHse7KNL-metaOGFESTN5SWcucG5n-.webp", price: 284.90, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 10, control: 8, comfort: 7, maneuverability: 7, effect: 8, tolerance: 7 } },
+  { name: "Adidas Metalbone HRD+ 2026", brand: "Adidas", url: "https://www.padelreference.com/en/padel-rackets/p/adidas-metalbone-hrd-2026", image: "https://www.padelreference.com/storage/20343/xgGcdrKKfQTZaFVCpgiF8bwHse7KNL-metaOGFESTN5SWcucG5n-.webp", price: 221.9, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 10, control: 8, comfort: 7, maneuverability: 7, effect: 8, tolerance: 7 } },
   { name: "Adidas Metalbone CTRL 3.5 2026", brand: "Adidas", url: "https://www.padelreference.com/en/padel-rackets/p/adidas-metalbone-ctrl-35-2026", image: "https://www.padelreference.com/storage/20354/UXyv6AZogZAmYI4HoeXyemYxvAlxDs-metaOHZSODFmVmcucG5n-.webp", price: 259.90, shape: "Round", weight: 360, balance: "Handle Heavy", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 7, control: 7, comfort: 7, maneuverability: 9, effect: 7, tolerance: 8 } },
   { name: "Adidas Metalbone Team 3.5 2026", brand: "Adidas", url: "https://www.padelreference.com/en/adidas-padel-rackets/p/adidas-metalbone-team-35-2026", image: "https://www.padelreference.com/storage/20395/ONU8FWoDajSfj8XesWcks6lmVbe42w-metadlRCR1U3WUEucG5n-.webp", price: 149.90, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Flexible / Comfort", level: "Intermediate", ratings: { power: 8, control: 7, comfort: 8, maneuverability: 9, effect: 8, tolerance: 8 } },
-  { name: "Adidas Cross It Carbon 3.5 2026", brand: "Adidas", url: "https://www.padelreference.com/en/padel-rackets/p/adidas-cross-it-carbon-2026", image: "https://www.padelreference.com/storage/20582/VzbYAMKBcoRVJnQUEmh9GziPr5wKyT-metaUFpjRHd5SncucG5n-.webp", price: 199.90, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 9, control: 8, comfort: 8, maneuverability: 8, effect: 8, tolerance: 8 } },
-  { name: "Adidas Arrow Hit Attack 2026", brand: "Adidas", url: "https://www.padelreference.com/en/padel-rackets/p/adidas-arrow-hit-attack-2026", image: "https://www.padelreference.com/storage/22076/BDNaC0EsVOFUMniELNxJ5kewJ7CK4e-metacmFxdWV0dGUtcGFkZWwtYWRpZGFzLWFycm93LWhpdC1hdHRhY2stMjAyNi53ZWJw-.webp", price: 310.90, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 9, control: 8, comfort: 8, maneuverability: 7, effect: 8, tolerance: 8 } },
-  { name: "Adidas RX Series 2026", brand: "Adidas", url: "https://www.padelreference.com/en/padel-rackets/p/adidas-rx-series-2026", image: "https://www.padelreference.com/storage/21320/rTLwNN8UNzSTE2LejJjnfQgJSbVS9Z-metaUmFxdWV0dGUtZGUtcGFkZWwtQWRpZGFzLVJYLVNlcmllcy0yMDI2LUZhY2UucG5nLndlYnA%3D-.webp", price: 107.90, shape: "Round", weight: 365, balance: "Handle Heavy", feel: "Flexible / Comfort", level: "Beginner", ratings: { power: 6, control: 7, comfort: 9, maneuverability: 8, effect: 5, tolerance: 6 } },
+  { name: "Adidas Cross It Carbon 3.5 2026", brand: "Adidas", url: "https://www.padelreference.com/en/padel-rackets/p/adidas-cross-it-carbon-2026", image: "https://www.padelreference.com/storage/20582/VzbYAMKBcoRVJnQUEmh9GziPr5wKyT-metaUFpjRHd5SncucG5n-.webp", price: 161.9, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 9, control: 8, comfort: 8, maneuverability: 8, effect: 8, tolerance: 8 } },
+  { name: "Adidas Arrow Hit Attack 2026", brand: "Adidas", url: "https://www.padelreference.com/en/padel-rackets/p/adidas-arrow-hit-attack-2026", image: "https://www.padelreference.com/storage/22077/uKzyU39yf0sfleVVwgF6XtyzUFhYsU-metacmFxdWV0dGUtcGFkZWwtYWRpZGFzLWFycm93LWhpdC1hdHRhY2stMjAyNi1jb3RlLndlYnA%3D-.webp", price: 236.9, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 9, control: 8, comfort: 8, maneuverability: 7, effect: 8, tolerance: 8 } },
+  { name: "Adidas RX Series 2026", brand: "Adidas", url: "https://www.padelreference.com/en/padel-rackets/p/adidas-rx-series-2026", image: "https://www.padelreference.com/storage/21320/rTLwNN8UNzSTE2LejJjnfQgJSbVS9Z-metaUmFxdWV0dGUtZGUtcGFkZWwtQWRpZGFzLVJYLVNlcmllcy0yMDI2LUZhY2UucG5nLndlYnA%3D-.webp", price: 85.9, shape: "Round", weight: 365, balance: "Handle Heavy", feel: "Flexible / Comfort", level: "Beginner", ratings: { power: 6, control: 7, comfort: 9, maneuverability: 8, effect: 5, tolerance: 6 } },
   { name: "Adidas Drive Light 3.5 2026", brand: "Adidas", url: "https://www.padelreference.com/en/padel-rackets/p/adidas-drive-light-35-2026", image: "https://www.padelreference.com/storage/21339/BCw6OqbvNXz8WuqDDzqi6iCUWPjB9k-metaQ2FwdHVyZSBk4oCZw6ljcmFuIDIwMjUtMTItMDIgw6AgMTMuMDUuMjcucG5n-.webp", price: 71.90, shape: "Round", weight: 355, balance: "Handle Heavy", feel: "Flexible / Comfort", level: "Beginner", ratings: { power: 6, control: 7, comfort: 6, maneuverability: 9, effect: 5, tolerance: 6 } },
-  { name: "Babolat Viper Juan Lebron 3.0 2026", brand: "Babolat", url: "https://www.padelreference.com/en/padel-rackets/p/babolat-viper-juan-lebron-2026", image: "https://www.padelreference.com/storage/21006/JlZ1I40M9sQmB6utZT6mf6Ik4arzN6-metaMS5wbmc%3D-.webp", price: 299.90, shape: "Diamond", weight: 372.5, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 10, control: 8, comfort: 8, maneuverability: 6, effect: 9, tolerance: 7 } },
-  { name: "Babolat Technical Viper Soft 3.0", brand: "Babolat", url: "https://www.padelreference.com/en/padel-rackets/p/babolat-technical-viper-soft-30", image: "https://www.padelreference.com/storage/22810/ubOqSSmkcIWmi3udcG2dwp3nYfttbp-metaMS5wbmc%3D-.webp", price: 239.90, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 9, control: 7, comfort: 7, maneuverability: 7, effect: 8, tolerance: 7 } },
+  { name: "Babolat Viper Juan Lebron 3.0 2026", brand: "Babolat", url: "https://www.padelreference.com/en/padel-rackets/p/babolat-viper-juan-lebron-2026", image: "https://www.padelreference.com/storage/21006/JlZ1I40M9sQmB6utZT6mf6Ik4arzN6-metaMS5wbmc%3D-.webp", price: 239.9, shape: "Diamond", weight: 372.5, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 10, control: 8, comfort: 8, maneuverability: 6, effect: 9, tolerance: 7 } },
+  { name: "Babolat Technical Viper Soft 3.0", brand: "Babolat", url: "https://www.padelreference.com/en/padel-rackets/p/babolat-technical-viper-soft-30", image: "https://www.padelreference.com/storage/22810/ubOqSSmkcIWmi3udcG2dwp3nYfttbp-metaMS5wbmc%3D-.webp", price: 169.9, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 9, control: 7, comfort: 7, maneuverability: 7, effect: 8, tolerance: 7 } },
   { name: "Babolat Air Vertuo 2026", brand: "Babolat", url: "https://www.padelreference.com/en/padel-rackets/p/babolat-air-vertuo-2026-padel-racket", image: "https://www.padelreference.com/storage/22677/1xdYI3fuey8hXyMwkFedJXU1NmayQj-metaMS5wbmc%3D-.webp", price: 119.90, shape: "Teardrop", weight: 345, balance: "Balanced", feel: "Flexible / Comfort", level: "Intermediate", ratings: { power: 7, control: 7, comfort: 7, maneuverability: 8, effect: 6, tolerance: 8 } },
   { name: "Babolat Counter Vertuo 2026", brand: "Babolat", url: "https://www.padelreference.com/en/padel-rackets/p/babolat-counter-vertuo-2026-padel-racket", image: "https://www.padelreference.com/storage/22687/kfxEM1mUblg5OQ69xkGz3pCyD04q0w-metaMS5wbmc%3D-.webp", price: 161.90, shape: "Round", weight: 355, balance: "Balanced", feel: "Flexible / Comfort", level: "Intermediate", ratings: { power: 7, control: 8, comfort: 8, maneuverability: 8, effect: 7, tolerance: 9 } },
-  { name: "Babolat Stima Spirit", brand: "Babolat", url: "https://www.padelreference.com/en/padel-rackets/p/babolat-stima-spirit", image: "https://www.padelreference.com/storage/5449/raquette-babolat-stima-spirit.webp", price: 123.90, shape: "Round", weight: 320, balance: "Balanced", feel: "Stiff / Power", level: "Intermediate", ratings: { power: 5, control: 7, comfort: 8, maneuverability: 10, effect: 7, tolerance: 9 } },
+  { name: "Babolat Stima Spirit", brand: "Babolat", url: "https://www.padelreference.com/en/padel-rackets/p/babolat-stima-spirit", image: "https://www.padelreference.com/storage/5449/raquette-babolat-stima-spirit.webp", price: 123.90, shape: "Round", weight: 320, balance: "Balanced", feel: "Stiff / Power", level: "Intermediate", ratings: { power: 5, control: 7, comfort: 8, maneuverability: 10, effect: 7, tolerance: 9 }, retired: true },
   { name: "Babolat Dyna Energy", brand: "Babolat", url: "https://www.padelreference.com/en/padel-rackets/p/babolat-dyna-energy", image: "https://www.padelreference.com/storage/5438/raquette-babolat-dyna-energy-.webp", price: 170.90, shape: "Teardrop", weight: 320, balance: "Balanced", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 6, control: 8, comfort: 7, maneuverability: 10, effect: 7, tolerance: 8 } },
   { name: "Bullpadel Hack 05 2027", brand: "Bullpadel", url: "https://www.padelreference.com/en/padel-rackets/p/bullpadel-hack-05-2027", image: "https://www.padelreference.com/storage/26163/hack-05.webp", price: 349.90, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 10, control: 8, comfort: 7, maneuverability: 7, effect: 9, tolerance: 6 } },
   { name: "Bullpadel Hack 05 Hybrid 2027", brand: "Bullpadel", url: "https://www.padelreference.com/en/padel-rackets/p/bullpadel-hack-05-hybrid-2027", image: "https://www.padelreference.com/storage/26169/hack-hybrid.webp", price: 349.90, shape: "Teardrop", weight: 365, balance: "Handle Heavy", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 7, control: 10, comfort: 8, maneuverability: 10, effect: 9, tolerance: 8 } },
-  { name: "Bullpadel Xplo 02 2027", brand: "Bullpadel", url: "https://www.padelreference.com/en/padel-rackets/p/bullpadel-xplo-02-2027", image: "https://www.padelreference.com/storage/26221/raquette-de-padel-Bullpadel-xplo-02-2027-face1_36f9a623-9f36-41a9-828a-87012a1474d7.webp", price: 329.90, shape: "Diamond", weight: 370, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 10, control: 9, comfort: 7, maneuverability: 7, effect: 8, tolerance: 8 } },
+  { name: "Bullpadel Xplo 02 2027", brand: "Bullpadel", url: "https://www.padelreference.com/en/padel-rackets/p/bullpadel-xplo-02-2027", image: "https://www.padelreference.com/storage/26221/raquette-de-padel-Bullpadel-xplo-02-2027-face1_36f9a623-9f36-41a9-828a-87012a1474d7.webp", price: 318.9, shape: "Diamond", weight: 370, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 10, control: 9, comfort: 7, maneuverability: 7, effect: 8, tolerance: 8 } },
   { name: "Bullpadel Neuron 02 Edge 2027", brand: "Bullpadel", url: "https://www.padelreference.com/en/padel-rackets/p/bullpadel-neuron-02-edge-2027", image: "https://www.padelreference.com/storage/26199/raquette-de-padel-Bullpadel-neuron-edge-02-2027-face1.webp", price: 339.90, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 9, control: 10, comfort: 7, maneuverability: 9, effect: 9, tolerance: 7 } },
   { name: "Bullpadel Wonder 2027", brand: "Bullpadel", url: "https://www.padelreference.com/en/padel-rackets/p/bullapdel-wonder-2027", image: "https://www.padelreference.com/storage/26232/raquette-de-padel-Bullpadel-wonder-2027-face.webp", price: 284.90, shape: "Teardrop", weight: 357, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 8, control: 8, comfort: 8, maneuverability: 8, effect: 7, tolerance: 9 } },
-  { name: "Bullpadel Elite 02 Woman 2027", brand: "Bullpadel", url: "https://www.padelreference.com/en/padel-rackets/p/bullpadel-elite-02-woman-2027", image: "https://www.padelreference.com/storage/26238/raquette-de-padel-Bullpadel-elite-2027-face_6d3620ac-21fe-4d07-bf24-d106287ff647.webp", price: 294.90, shape: "Teardrop", weight: 355, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 8, control: 8, comfort: 8, maneuverability: 7, effect: 7, tolerance: 8 } },
+  { name: "Bullpadel Elite 02 Woman 2027", brand: "Bullpadel", url: "https://www.padelreference.com/en/padel-rackets/p/bullpadel-elite-02-woman-2027", image: "https://www.padelreference.com/storage/26238/raquette-de-padel-Bullpadel-elite-2027-face_6d3620ac-21fe-4d07-bf24-d106287ff647.webp", price: 249.9, shape: "Teardrop", weight: 355, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 8, control: 8, comfort: 8, maneuverability: 7, effect: 7, tolerance: 8 } },
   { name: "Bullpadel Ionic Power 26", brand: "Bullpadel", url: "https://www.padelreference.com/en/padel-rackets/p/bullpadel-ionic-power-26", image: "https://www.padelreference.com/storage/20512/z2ZcWw79xr74QZztK3AaNHwpwwTei2-metadW5uYW1lZCAoMykuanBn-.webp", price: 139.90, shape: "Diamond", weight: 367.5, balance: "Head Heavy", feel: "Hybrid / Intermediate", level: "Intermediate", ratings: { power: 7, control: 5, comfort: 7, maneuverability: 6, effect: 7, tolerance: 8 } },
   { name: "Bullpadel Vertex Advance 2026", brand: "Bullpadel", url: "https://www.padelreference.com/en/padel-rackets/p/bullpadel-vertex-advance-2026", image: "https://www.padelreference.com/storage/22373/ddY2zmnAER5hSvAcj8UNLdJ27zjtUH-metaUmFxdWV0dGUtZGUtcGFkZWwtQnVsbHBhZGVsLVZlcnRleC1BZHZhbmNlLTIwMjYtRmFjZS53ZWJw-.webp", price: 110.90, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Flexible / Comfort", level: "Intermediate", ratings: { power: 8, control: 7, comfort: 7, maneuverability: 7, effect: 7, tolerance: 7 } },
   { name: "Bullpadel Hack 02 Advance 2026", brand: "Bullpadel", url: "https://www.padelreference.com/en/padel-rackets/p/bullpadel-hack-02-advance-2026", image: "https://www.padelreference.com/storage/22367/xbcOf9jbxbX6OLdShpcRpWQ9lhy7ao-metaUmFxdWV0dGUtZGUtcGFkZWwtQnVsbHBhZGVsLUhhY2stMDItQWR2YW5jZS0yMDI2LUZhY2Uud2VicA%3D%3D-.webp", price: 109.90, shape: "Round", weight: 365, balance: "Handle Heavy", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 7, control: 8, comfort: 9, maneuverability: 8, effect: 7, tolerance: 8 } },
-  { name: "HEAD Extreme Motion 2026", brand: "HEAD", url: "https://www.padelreference.com/en/padel-rackets/p/head-extreme-motion-2026", image: "https://www.padelreference.com/storage/26341/Raquette-de-padel-Head-Extreme-Motion-2026-Face_301ed7c7-7a6b-4643-a226-64867109cab3.webp", price: 239.90, shape: "Diamond", weight: 362.5, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 8, control: 8, comfort: 7, maneuverability: 7, effect: 8, tolerance: 8 } },
+  { name: "HEAD Extreme Motion 2026", brand: "HEAD", url: "https://www.padelreference.com/en/padel-rackets/p/head-extreme-motion-2026", image: "https://www.padelreference.com/storage/26341/Raquette-de-padel-Head-Extreme-Motion-2026-Face_301ed7c7-7a6b-4643-a226-64867109cab3.webp", price: 215.9, shape: "Diamond", weight: 362.5, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 8, control: 8, comfort: 7, maneuverability: 7, effect: 8, tolerance: 8 } },
   { name: "HEAD Extreme XTR 2026", brand: "HEAD", url: "https://www.padelreference.com/en/padel-rackets/p/head-extreme-xtr-2026", image: "https://www.padelreference.com/storage/25600/raquette-de-padel-head-extreme-xtr-2026-face2.webp", price: 119.90, shape: "Diamond", weight: 368, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 8, control: 7, comfort: 6, maneuverability: 7, effect: 6, tolerance: 7 } },
-  { name: "HEAD Coello Team 2026", brand: "HEAD", url: "https://www.padelreference.com/en/padel-rackets/p/head-coello-team-2026", image: "https://www.padelreference.com/storage/22260/ioncCgSenppyBT8Aiad5rlghmeVVhp-metaMS5wbmc%3D-.webp", price: 181.90, shape: "Diamond", weight: 360, balance: "Head Heavy", feel: "Hybrid / Intermediate", level: "Intermediate", ratings: { power: 7, control: 7, comfort: 9, maneuverability: 6, effect: 6, tolerance: 7 } },
+  { name: "HEAD Coello Team 2026", brand: "HEAD", url: "https://www.padelreference.com/en/padel-rackets/p/head-coello-team-2026", image: "https://www.padelreference.com/storage/22260/ioncCgSenppyBT8Aiad5rlghmeVVhp-metaMS5wbmc%3D-.webp", price: 128.9, shape: "Diamond", weight: 360, balance: "Head Heavy", feel: "Hybrid / Intermediate", level: "Intermediate", ratings: { power: 7, control: 7, comfort: 9, maneuverability: 6, effect: 6, tolerance: 7 } },
   { name: "HEAD Cyber 2026", brand: "HEAD", url: "https://www.padelreference.com/en/padel-rackets/p/head-cyber-2026", image: "https://www.padelreference.com/storage/25603/raquette-de-padel-head-cyber-2026-face.webp", price: 89.90, shape: "Teardrop", weight: 363, balance: "Balanced", feel: "Flexible / Comfort", level: "Intermediate", ratings: { power: 7, control: 8, comfort: 8, maneuverability: 8, effect: 6, tolerance: 8 } },
   { name: "HEAD Master 2026", brand: "HEAD", url: "https://www.padelreference.com/en/padel-rackets/p/head-master-2026", image: "https://www.padelreference.com/storage/25596/raquette-de-padel-head-master-2026-face.webp", price: 179.90, shape: "Round", weight: 363, balance: "Handle Heavy", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 6, control: 8, comfort: 8, maneuverability: 9, effect: 6, tolerance: 9 } },
   { name: "HEAD Radical Team 2026", brand: "HEAD", url: "https://www.padelreference.com/en/padel-rackets/p/head-radical-team-2026", image: "https://www.padelreference.com/storage/21784/YfdC4gDQI5Q3ndMRDiYxGqHG0krllO-metaMjIyMDU2IFJhZGljYWwgVGVhbSAyMDI2XzIgS29waWUucG5n-.webp", price: 113.90, shape: "Teardrop", weight: 365, balance: "Balanced", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 6, control: 9, comfort: 9, maneuverability: 9, effect: 6, tolerance: 9 } },
@@ -141,25 +142,25 @@ const PADELREFERENCE_DATA = [
   { name: "NOX EA10 Ventus Hybrid 12K Xtrem 2026", brand: "NOX", url: "https://www.padelreference.com/en/padel-rackets/p/nox-EA10-ventus-hybrid-12K-xtrem-2026", image: "https://www.padelreference.com/storage/19739/UAwcl8IL7dTpU3ha5JHiCAjBGDJohR-metaZWExMC12ZW50dXMtaHlicmlkLTEyay14dHJlbS1ieS1lZHUtYWxvbnNvLXBlYTEwdmVudHVzaDEyMjYtODQzNTc3ODkwM.webp", price: 213.90, shape: "Teardrop", weight: 365, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 8, control: 9, comfort: 7, maneuverability: 7, effect: 8, tolerance: 8 } },
   { name: "NOX NextGen Pro Attack 12K NFA Series 2026", brand: "NOX", url: "https://www.padelreference.com/en/padel-rackets/p/nox-nextgen-pro-attack-12k-nfa-series-2026", image: "https://www.padelreference.com/storage/25306/nextgen-pro-attack-12k-nfa-series-palas-pnfangat1226nox-3380371.webp", price: 199.90, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Stiff / Power", level: "Intermediate", ratings: { power: 9, control: 7, comfort: 8, maneuverability: 8, effect: 8, tolerance: 8 } },
   { name: "NOX NextGen Pro Hybrid 12K NFA Series 2026", brand: "NOX", url: "https://www.padelreference.com/en/padel-rackets/p/nox-nextgen-pro-hybrid-12k-nfa-series-2026", image: "https://www.padelreference.com/storage/25301/nextgen-pro-hybrid-12k-nfa-series-palas-pnfanghy1226nox-5304296.webp", price: 199.90, shape: "Teardrop", weight: 365, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Intermediate", ratings: { power: 7, control: 9, comfort: 8, maneuverability: 8, effect: 7, tolerance: 8 } },
-  { name: "NOX Equation Hard 2026", brand: "NOX", url: "https://www.padelreference.com/en/padel-rackets/p/nox-equation-hard-2026", image: "https://www.padelreference.com/storage/19908/uJKnGIw1kDaz33TjAJ85EwaNBZwNF8-metaZXF1YXRpb24taGFyZC1hZHZhbmNlZC1wZXF1aGFkdjI2LTg0MzU3Nzg5MDI3NDQtNzE0MzIzMC53ZWJw-.webp", price: 109.90, shape: "Round", weight: 360, balance: "Balanced", feel: "Stiff / Power", level: "Intermediate", ratings: { power: 8, control: 9, comfort: 7, maneuverability: 8, effect: 7, tolerance: 6 } },
+  { name: "NOX Equation Hard 2026", brand: "NOX", url: "https://www.padelreference.com/en/padel-rackets/p/nox-equation-hard-2026", image: "https://www.padelreference.com/storage/19908/uJKnGIw1kDaz33TjAJ85EwaNBZwNF8-metaZXF1YXRpb24taGFyZC1hZHZhbmNlZC1wZXF1aGFkdjI2LTg0MzU3Nzg5MDI3NDQtNzE0MzIzMC53ZWJw-.webp", price: 109.90, shape: "Round", weight: 360, balance: "Balanced", feel: "Stiff / Power", level: "Intermediate", ratings: { power: 8, control: 9, comfort: 7, maneuverability: 8, effect: 7, tolerance: 6 }, retired: true },
   { name: "NOX X-ZERO Red", brand: "NOX", url: "https://www.padelreference.com/en/padel-rackets/p/nox-Xzero-red-2026", image: "https://www.padelreference.com/storage/19547/dyFvToJtMGD23d7Dcmq2ONiBXAI0vc-metaTk9YWC1aRVJPUmVkMjAyNl9QYWxhXzFfZmE5NzBlN2YtYTAzZC00N2E2LTlhZTQtNjkwMWRiYjM3ZDdiXzk2MHg5NjBfY.webp", price: 64.90, shape: "Round", weight: 355, balance: "Handle Heavy", feel: "Flexible / Comfort", level: "Beginner", ratings: { power: 5, control: 9, comfort: 8, maneuverability: 9, effect: 6, tolerance: 9 } },
   { name: "Siux Diablo Elite 2026", brand: "Siux", url: "https://www.padelreference.com/en/padel-rackets/p/siux-diablo-elite-2026", image: "https://www.padelreference.com/storage/20813/H47iFmd3rfIib0C8JoYMoYATWeU37s-metaMS5wbmc%3D-.webp", price: 169.90, shape: "Teardrop", weight: 365, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Intermediate", ratings: { power: 8, control: 10, comfort: 7, maneuverability: 6, effect: 5, tolerance: 8 } },
-  { name: "Siux Electra Stupa Pro 2026 Black", brand: "Siux", url: "https://www.padelreference.com/en/padel-rackets/p/siux-electra-stupa-pro-2026-shadow-red", image: "https://www.padelreference.com/storage/19052/EdAVlYGySGHBBbDj6cesCcvbN5uAn1-metaMS5wbmc%3D-.webp", price: 207.90, shape: "Teardrop", weight: 362.5, balance: "Balanced", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 8, control: 9, comfort: 7, maneuverability: 7, effect: 9, tolerance: 7 } },
-  { name: "Siux Fenix Pro 2026 Black", brand: "Siux", url: "https://www.padelreference.com/en/padel-rackets/p/siux-fenix-pro-2026-black", image: "https://www.padelreference.com/storage/19076/OiNMyIE3M6aGolUS9GiT1U7rdyCmBu-metaMS5wbmc%3D-.webp", price: 204.90, shape: "Diamond", weight: 367.5, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 10, control: 7, comfort: 7, maneuverability: 7, effect: 7, tolerance: 7 } },
+  { name: "Siux Electra Stupa Pro 2026 Black", brand: "Siux", url: "https://www.padelreference.com/en/padel-rackets/p/siux-electra-stupa-pro-2026-shadow-red", image: "https://www.padelreference.com/storage/19052/EdAVlYGySGHBBbDj6cesCcvbN5uAn1-metaMS5wbmc%3D-.webp", price: 189.9, shape: "Teardrop", weight: 362.5, balance: "Balanced", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 8, control: 9, comfort: 7, maneuverability: 7, effect: 9, tolerance: 7 } },
+  { name: "Siux Fenix Pro 2026 Black", brand: "Siux", url: "https://www.padelreference.com/en/padel-rackets/p/siux-fenix-pro-2026-black", image: "https://www.padelreference.com/storage/19076/OiNMyIE3M6aGolUS9GiT1U7rdyCmBu-metaMS5wbmc%3D-.webp", price: 199.9, shape: "Diamond", weight: 367.5, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 10, control: 7, comfort: 7, maneuverability: 7, effect: 7, tolerance: 7 } },
   { name: "Siux Pegasus Pro 2026 Storm Grey", brand: "Siux", url: "https://www.padelreference.com/en/padel-rackets/p/siux-pegasus-pro-2026-storm-grey", image: "https://www.padelreference.com/storage/19169/btcFuzHTxlcwCqYoBHQwggm9QqOEk2-metaMS5wbmc%3D-.webp", price: 199.90, shape: "Teardrop", weight: 362.5, balance: "Head Heavy", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 9, control: 7, comfort: 7, maneuverability: 6, effect: 5, tolerance: 7 } },
   { name: "Siux Valkiria Elite 2026", brand: "Siux", url: "https://www.padelreference.com/en/padel-rackets/p/siux-valkiria-elite-2026", image: "https://www.padelreference.com/storage/19182/H5hQhPrWZb1wXGuARWmCaDkITUwSXk-metaMS5wbmc%3D-.webp", price: 169.90, shape: "Round", weight: 350, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 8, control: 9, comfort: 7, maneuverability: 7, effect: 5, tolerance: 7 } },
   { name: "Siux Beat Play Hybrid 2026", brand: "Siux", url: "https://www.padelreference.com/en/padel-rackets/p/siux-beat-play-hybrid-2026", image: "https://www.padelreference.com/storage/19224/UmhuZzz91GN4iuPkiq0jYPU2EoERid-metaYmVhdCBoeWJyaWQucG5n-.webp", price: 54.90, shape: "Teardrop", weight: 362.5, balance: "Balanced", feel: "Flexible / Comfort", level: "Beginner", ratings: { power: 5, control: 6, comfort: 8, maneuverability: 7, effect: 5, tolerance: 8 } },
   { name: "StarVie Astrum Pro 2025", brand: "StarVie", url: "https://www.padelreference.com/en/padel-rackets/p/starvie-astrum-pro-2025", image: "https://www.padelreference.com/storage/14653/IlSUWqBRzzrdngiEmFCcKLs0AQ4Ta5-metaQ29waWUgZGUgU2FucyB0aXRyZS5wbmc%3D-.webp", price: 249.90, shape: "Round", weight: 365, balance: "Balanced", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 8, control: 9, comfort: 8, maneuverability: 7, effect: 8, tolerance: 8 } },
-  { name: "StarVie Basalto 2025", brand: "StarVie", url: "https://www.padelreference.com/en/starvie-padel-rackets/p/starvie-basalto-2025", image: "https://www.padelreference.com/storage/12451/VcOCrsC5objiiUWIpWurVuOybYppb9-metaNS5wbmc%3D-.webp", price: 179.90, shape: "Teardrop", weight: 365, balance: "Balanced", feel: "Flexible / Comfort", level: "Intermediate", ratings: { power: 7, control: 9, comfort: 7, maneuverability: 7, effect: 7, tolerance: 7 } },
+  { name: "StarVie Basalto 2025", brand: "StarVie", url: "https://www.padelreference.com/en/starvie-padel-rackets/p/starvie-basalto-2025", image: "https://www.padelreference.com/storage/12451/VcOCrsC5objiiUWIpWurVuOybYppb9-metaNS5wbmc%3D-.webp", price: 179.90, shape: "Teardrop", weight: 365, balance: "Balanced", feel: "Flexible / Comfort", level: "Intermediate", ratings: { power: 7, control: 9, comfort: 7, maneuverability: 7, effect: 7, tolerance: 7 }, retired: true },
   { name: "StarVie Dronos Galaxy 2.0 Speed", brand: "StarVie", url: "https://www.padelreference.com/en/padel-rackets/p/starvie-dronos-galaxy-20-speed-2023", image: "https://www.padelreference.com/storage/5164/raquette-starvie-dronos-galaxy-20-speed-2023.webp", price: 159.90, shape: "Teardrop", weight: 372.5, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Intermediate", ratings: { power: 8, control: 9, comfort: 7, maneuverability: 6, effect: 7, tolerance: 7 } },
-  { name: "Dunlop FX Hybrid", brand: "Dunlop", url: "https://www.padelreference.com/en/padel-rackets/p/dunlop-fx-hybrid", image: "https://www.padelreference.com/storage/25516/1.webp", price: 269.90, shape: "Teardrop", weight: 365, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 9, control: 8, comfort: 8, maneuverability: 7, effect: 9, tolerance: 8 } },
+  { name: "Dunlop FX Hybrid", brand: "Dunlop", url: "https://www.padelreference.com/en/padel-rackets/p/dunlop-fx-hybrid", image: "https://www.padelreference.com/storage/25516/1.webp", price: 219.9, shape: "Teardrop", weight: 365, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 9, control: 8, comfort: 8, maneuverability: 7, effect: 9, tolerance: 8 } },
   { name: "Dunlop FX Lite", brand: "Dunlop", url: "https://www.padelreference.com/en/padel-rackets/p/dunlop-fx-lite", image: "https://www.padelreference.com/storage/21928/S41Mf2IiOuNUJXqxGJey60bI5sPkJ1-metaMS5wbmc%3D-.webp", price: 169.90, shape: "Diamond", weight: 355, balance: "Balanced", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 9, control: 7, comfort: 9, maneuverability: 8, effect: 8, tolerance: 8 } },
   { name: "Dunlop FX Start", brand: "Dunlop", url: "https://www.padelreference.com/en/padel-rackets/p/dunlop-fx-start", image: "https://www.padelreference.com/storage/21970/bWgu2RRzgrdvILAZoe2IEjemzodZb3-metaUmFxdWV0dGUtZGUtcGFkZWwtRHVubG9wLUZYLVN0YXJ0LTIwMjYtRmFjZS5wbmcud2VicA%3D%3D-.webp", price: 79.90, shape: "Teardrop", weight: 365, balance: "Handle Heavy", feel: "Hybrid / Intermediate", level: "Beginner", ratings: { power: 8, control: 7, comfort: 8, maneuverability: 7, effect: 8, tolerance: 7 } },
   { name: "Dunlop Megamax Silver 2026", brand: "Dunlop", url: "https://www.padelreference.com/en/padel-rackets/p/dunlop-megamax-silver-2026", image: "https://www.padelreference.com/storage/23772/zj0hDKhMIl0cRqL6gFrTQ55bnFwQBS-metaUmFxdWV0dGUtZGUtcGFkZWwtRHVubG9wLU1lZ2FtYXgtU2lsdmVyLTIwMjYtRmFjZS53ZWJw-.webp", price: 59.90, shape: "Round", weight: 365, balance: "Handle Heavy", feel: "Hybrid / Intermediate", level: "Beginner", ratings: { power: 7, control: 7, comfort: 9, maneuverability: 9, effect: 6, tolerance: 8 } },
   { name: "Dunlop Tristorm Lite 2025", brand: "Dunlop", url: "https://www.padelreference.com/en/padel-rackets/p/dunlop-tristorm-lite-2025", image: "https://www.padelreference.com/storage/22058/a95vMKukv0rCHyHpBGZlx3danmjuG1-metaUmFxdWV0dGUtZGUtcGFkZWwtRHVubG9wLVRyaXN0b3JtLUxpdGUtMjAyNS1GYWNlLnBuZy53ZWJw-.webp", price: 94.90, shape: "Diamond", weight: 350, balance: "Head Heavy", feel: "Flexible / Comfort", level: "Intermediate", ratings: { power: 8, control: 7, comfort: 8, maneuverability: 8, effect: 6, tolerance: 8 } },
   { name: "Tecnifibre Bomba Soft", brand: "Tecnifibre", url: "https://www.padelreference.com/en/padel-rackets/p/tecnifibre-bomba-soft", image: "https://www.padelreference.com/storage/23610/dB6YDj8jPxteonIbKcyyU5pSVidTbs-metaMS5wbmc%3D-.webp", price: 159.90, shape: "Diamond", weight: 355, balance: "Balanced", feel: "Flexible / Comfort", level: "Intermediate", ratings: { power: 7, control: 7, comfort: 9, maneuverability: 8, effect: 6, tolerance: 8 } },
   { name: "Tecnifibre Bomba Speed", brand: "Tecnifibre", url: "https://www.padelreference.com/en/padel-rackets/p/tecnifibre-bomba-speed", image: "https://www.padelreference.com/storage/23603/0ncRuhdUfeBcfILJE8anjjVWDAicj7-metaMS5wbmc%3D-.webp", price: 191.90, shape: "Diamond", weight: 360, balance: "Balanced", feel: "Flexible / Comfort", level: "Intermediate", ratings: { power: 8, control: 9, comfort: 7, maneuverability: 8, effect: 7, tolerance: 7 } },
-  { name: "Tecnifibre Curva Speed 2026", brand: "Tecnifibre", url: "https://www.padelreference.com/en/padel-rackets/p/tecnifibre-curva-speed-2026", image: "https://www.padelreference.com/storage/25787/16CURSPE26-01_BD.webp", price: 229.90, shape: "Teardrop", weight: 355, balance: "Balanced", feel: "Flexible / Comfort", level: "Intermediate", ratings: { power: 7, control: 8, comfort: 8, maneuverability: 8, effect: 8, tolerance: 8 } },
+  { name: "Tecnifibre Curva Speed 2026", brand: "Tecnifibre", url: "https://www.padelreference.com/en/padel-rackets/p/tecnifibre-curva-speed-2026", image: "https://www.padelreference.com/storage/25787/16CURSPE26-01_BD.webp", price: 183.9, shape: "Teardrop", weight: 355, balance: "Balanced", feel: "Flexible / Comfort", level: "Intermediate", ratings: { power: 7, control: 8, comfort: 8, maneuverability: 8, effect: 8, tolerance: 8 } },
   { name: "Tecnifibre Curva Team 2025", brand: "Tecnifibre", url: "https://www.padelreference.com/en/padel-rackets/p/tecnifibre-curva-team-2025", image: "https://www.padelreference.com/storage/17384/HEu3brMLX0VO6KC7WUGCtWj2VEghO7-metaNC5wbmc%3D-.webp", price: 135.90, shape: "Teardrop", weight: 340, balance: "Balanced", feel: "Flexible / Comfort", level: "Intermediate", ratings: { power: 5, control: 8, comfort: 9, maneuverability: 7, effect: 5, tolerance: 7 } },
   { name: "Tecnifibre Wall Breaker 360", brand: "Tecnifibre", url: "https://www.padelreference.com/en/tecnifibre-padel-rackets/p/tecnifibre-wall-breaker-360", image: "https://www.padelreference.com/storage/5542/raquette-tecnifibre-wall-breaker-360.webp", price: 79.90, shape: "Teardrop", weight: 360, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Intermediate", ratings: { power: 8, control: 9, comfort: 8, maneuverability: 8, effect: 7, tolerance: 8 } },
   { name: "Oxdog Ultimate Pro 2026", brand: "Oxdog", url: "https://www.padelreference.com/en/padel-rackets/p/oxdog-ultimate-pro-2026", image: "https://www.padelreference.com/storage/21391/9D0DCUPy852fADNhjLUxbo8Mm9IXPZ-metaMS5wbmc%3D-.webp", price: 329.90, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Hybrid / Intermediate", level: "Intermediate", ratings: { power: 9, control: 8, comfort: 7, maneuverability: 8, effect: 8, tolerance: 7 } },
@@ -168,22 +169,138 @@ const PADELREFERENCE_DATA = [
   { name: "Oxdog Pure Pro+ 2026", brand: "Oxdog", url: "https://www.padelreference.com/en/padel-rackets/p/oxdog-pure-pro-2026", image: "https://www.padelreference.com/storage/21583/njg0grHIGGSZGcfM1ImaWyc5qNNsHU-metaMS5wbmc%3D-.webp", price: 299.90, shape: "Teardrop", weight: 370, balance: "Head Heavy", feel: "Stiff / Power", level: "Intermediate", ratings: { power: 8, control: 9, comfort: 7, maneuverability: 8, effect: 8, tolerance: 7 } },
   { name: "Oxdog Sense Pro 2026", brand: "Oxdog", url: "https://www.padelreference.com/en/padel-rackets/p/oxdog-sense-pro-2026", image: "https://www.padelreference.com/storage/21473/xUwFhrxSDD7Lac7RJeNnT0OxgRnlfz-metaMS5wbmc%3D-.webp", price: 224.90, shape: "Round", weight: 363, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Intermediate", ratings: { power: 9, control: 10, comfort: 8, maneuverability: 8, effect: 8, tolerance: 8 } },
   { name: "Osaka Pro Tour LTD Power 2026", brand: "Osaka", url: "https://www.padelreference.com/en/padel-rackets/p/osaka-pro-tour-ltd-power-2026", image: "https://www.padelreference.com/storage/25213/raquette-osaka-pro-tour-ltd-power-2026.webp", price: 239.90, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 9, control: 7, comfort: 7, maneuverability: 6, effect: 7, tolerance: 7 } },
-  { name: "Osaka Vision Pro Control", brand: "Osaka", url: "https://www.padelreference.com/en/padel-rackets/p/osaka-vision-pro-control-padel-racket", image: "https://www.padelreference.com/storage/23732/gnyHuMrjA25HMOoa8Bdoxb06AziqTZ-metaUmFxdWV0dGUtZGUtcGFkZWwtT3Nha2EtVmlzaW9uLVByby1Db250cm9sLTIwMjYtRmFjZS53ZWJw-.webp", price: 189.90, shape: "Round", weight: 360, balance: "Balanced", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 7, control: 9, comfort: 8, maneuverability: 8, effect: 7, tolerance: 8 } },
+  { name: "Osaka Vision Pro Control", brand: "Osaka", url: "https://www.padelreference.com/en/padel-rackets/p/osaka-vision-pro-control-padel-racket", image: "https://www.padelreference.com/storage/23732/gnyHuMrjA25HMOoa8Bdoxb06AziqTZ-metaUmFxdWV0dGUtZGUtcGFkZWwtT3Nha2EtVmlzaW9uLVByby1Db250cm9sLTIwMjYtRmFjZS53ZWJw-.webp", price: 169.9, shape: "Round", weight: 360, balance: "Balanced", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 7, control: 9, comfort: 8, maneuverability: 8, effect: 7, tolerance: 8 } },
   { name: "Osaka Vision Pro Power", brand: "Osaka", url: "https://www.padelreference.com/en/padel-rackets/p/osaka-vision-pro-power-padel-racket", image: "https://www.padelreference.com/storage/23730/OHgB1xei0vgbbfjsXY9W8TqgMJmrvX-metaUmFxdWV0dGUtZGUtcGFkZWwtT3Nha2EtVmlzaW9uLVByby1Qb3dlci0yMDI2LUZhY2Uud2VicA%3D%3D-.webp", price: 199.90, shape: "Teardrop", weight: 360, balance: "Head Heavy", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 9, control: 8, comfort: 7, maneuverability: 8, effect: 8, tolerance: 7 } },
   { name: "Black Crown Hurricane Pro 3.0", brand: "Black Crown", url: "https://www.padelreference.com/en/padel-rackets/p/black-crown-hurricane-pro-30-padel-racket", image: "https://www.padelreference.com/storage/16083/zyfvVlZ5yDAWbqKx0K7LjyLYvJCs7K-metaUmFxdWV0dGUtZGUtcGFkZWwtQmxhY2stQ3Jvd24tSHVycmljYW5lLVByby0zLjAtRmFjZV8xMjAweC53ZWJw-.webp", price: 199.90, shape: "Round", weight: 360, balance: "Balanced", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 7, control: 9, comfort: 8, maneuverability: 9, effect: 7, tolerance: 8 } },
   { name: "Black Crown Piton 13 2025", brand: "Black Crown", url: "https://www.padelreference.com/en/padel-rackets/p/black-crown-piton-13-2025", image: "https://www.padelreference.com/storage/16075/VT9HbId0HsifyOqdPEqE9DqAG7hacv-metaUmFxdWV0dGUtZGUtcGFkZWwtQmxhY2stQ3Jvd24tUGl0b24tMTMtMjAyNS1GYWNlXzEyMDB4LndlYnA%3D-.webp", price: 199.90, shape: "Round", weight: 360, balance: "Handle Heavy", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 6, control: 7, comfort: 5, maneuverability: 7, effect: 8, tolerance: 8 } },
-  { name: "Black Crown Special Power", brand: "Black Crown", url: "https://www.padelreference.com/en/padel-rackets/p/black-crown-special-power", image: "https://www.padelreference.com/storage/4651/raquette-black-crown-special-power.webp", price: 80.90, shape: "Teardrop", weight: 355, balance: "Balanced", feel: "Stiff / Power", level: "Intermediate", ratings: { power: 8, control: 9, comfort: 7, maneuverability: 8, effect: 9, tolerance: 7 } },
+  { name: "Black Crown Special Power", brand: "Black Crown", url: "https://www.padelreference.com/en/padel-rackets/p/black-crown-special-power", image: "https://www.padelreference.com/storage/4651/raquette-black-crown-special-power.webp", price: 80.90, shape: "Teardrop", weight: 355, balance: "Balanced", feel: "Stiff / Power", level: "Intermediate", ratings: { power: 8, control: 9, comfort: 7, maneuverability: 8, effect: 9, tolerance: 7 }, retired: true },
   { name: "Royal Padel 130 Factor", brand: "Royal Padel", url: "https://www.padelreference.com/en/padel-rackets/p/royal-padel-130-factor", image: "https://www.padelreference.com/storage/6237/raquette-royal-padel-130-factor.webp", price: 99.90, shape: "Round", weight: 360, balance: "Handle Heavy", feel: "Hybrid / Intermediate", level: "Intermediate", ratings: { power: 4, control: 6, comfort: 9, maneuverability: 8, effect: 5, tolerance: 9 } },
   { name: "Royal Padel M27 R Control 2024", brand: "Royal Padel", url: "https://www.padelreference.com/en/padel-rackets/p/royal-padel-m27-r-control-2024", image: "https://www.padelreference.com/storage/6182/raquette-royal-padel-r-control-2024.webp", price: 239.90, shape: "Round", weight: 362.5, balance: "Handle Heavy", feel: "Stiff / Power", level: "Intermediate", ratings: { power: 7, control: 9, comfort: 8, maneuverability: 8, effect: 9, tolerance: 8 } },
-  { name: "Lok Maxx Hype Gen 2 Mike Yanguas 2026", brand: "Lok", url: "https://www.padelreference.com/en/padel-rackets/p/lok-maxx-hype-gen-2-mike-yanguas-2026", image: "https://www.padelreference.com/storage/23438/4gvpLx8RSNlaytKNMjKoE2fJR9R4XV-metaUmFxdWV0dGUtZGUtcGFkZWwtTG9rLU1heHgtSHlwZS1HZW4tMi0yMDI2LUZhY2Uud2VicA%3D%3D-.webp", price: 194.90, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 9, control: 9, comfort: 8, maneuverability: 6, effect: 9, tolerance: 8 } },
+  { name: "Lok Maxx Hype Gen 2 Mike Yanguas 2026", brand: "Lok", url: "https://www.padelreference.com/en/padel-rackets/p/lok-maxx-hype-gen-2-mike-yanguas-2026", image: "https://www.padelreference.com/storage/23438/4gvpLx8RSNlaytKNMjKoE2fJR9R4XV-metaUmFxdWV0dGUtZGUtcGFkZWwtTG9rLU1heHgtSHlwZS1HZW4tMi0yMDI2LUZhY2Uud2VicA%3D%3D-.webp", price: 194.90, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 9, control: 9, comfort: 8, maneuverability: 6, effect: 9, tolerance: 8 }, retired: true },
   { name: "Lok CARB-ON Hype Gen 2 2026", brand: "Lok", url: "https://www.padelreference.com/en/padel-rackets/p/lok-carb-on-hype-gen-2-2026", image: "https://www.padelreference.com/storage/23445/eVn4hpSagifoS0rjoGKVv7ey5ml3Yd-metacmFxdWV0dGUtZGUtcGFkZWwtbG9rLWNhcmJvbi1oeXBlLWdlbi0yLTIwMjYtZmFjZS53ZWJw-.webp", price: 189.90, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 9, control: 8, comfort: 8, maneuverability: 8, effect: 7, tolerance: 9 } },
   { name: "Lok Easy Flow Gen 2 2026", brand: "Lok", url: "https://www.padelreference.com/en/padel-rackets/p/lok-easy-flow-gen-2-2026", image: "https://www.padelreference.com/storage/23428/j1olDhcaOLq9cm6a0XWogpMuukVeZm-metacmFxdWV0dGUtZGUtcGFkZWwtbG9rLWVhc3ktZmxvdy1nZW4tMi0yMDI2LWZhY2Uud2VicA%3D%3D-.webp", price: 119.90, shape: "Round", weight: 365, balance: "Handle Heavy", feel: "Hybrid / Intermediate", level: "Intermediate", ratings: { power: 7, control: 8, comfort: 8, maneuverability: 8, effect: 6, tolerance: 9 } },
-  { name: "Lok Jungle 2026", brand: "Lok", url: "https://www.padelreference.com/en/padel-rackets/p/lok-jungle-2026", image: "https://www.padelreference.com/storage/23405/qvH5D1GzD5cKJ9Ws5MAV6ZtWUq1444-metacmFxdWV0dGUtZGUtcGFkZWwtTG9rLUp1bmdsZS1GYWNlLndlYnA%3D-.webp", price: 209.90, shape: "Diamond", weight: 370, balance: "Head Heavy", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 9, control: 8, comfort: 8, maneuverability: 7, effect: 8, tolerance: 9 } },
+  { name: "Lok Jungle 2026", brand: "Lok", url: "https://www.padelreference.com/en/padel-rackets/p/lok-jungle-2026", image: "https://www.padelreference.com/storage/23405/qvH5D1GzD5cKJ9Ws5MAV6ZtWUq1444-metacmFxdWV0dGUtZGUtcGFkZWwtTG9rLUp1bmdsZS1GYWNlLndlYnA%3D-.webp", price: 209.90, shape: "Diamond", weight: 370, balance: "Head Heavy", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 9, control: 8, comfort: 8, maneuverability: 7, effect: 8, tolerance: 9 }, retired: true },
   { name: "Lok BE Hype Gen 2 2026", brand: "Lok", url: "https://www.padelreference.com/en/padel-rackets/p/lok-be-hype-gen-2-2026", image: "https://www.padelreference.com/storage/23410/8PprhqjQbSRN4BQh3fDhUYpxvIrfYt-metacmFxdWV0dGUtZGUtcGFkZWwtTG9rLUJlLUh5cGUtR2VuLTItZmFjZS53ZWJw-.webp", price: 89.90, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Hybrid / Intermediate", level: "Beginner", ratings: { power: 8, control: 7, comfort: 8, maneuverability: 8, effect: 8, tolerance: 9 } },
-  { name: "Wilson Bela LS V3 2025", brand: "Wilson", url: "https://www.padelreference.com/en/padel-rackets/p/wilson-bela-ls-v3-2025", image: "https://www.padelreference.com/storage/16661/pTSQx23hhoS30CEzX3jwOYFjUf0q8J-metaRkFDRS53ZWJw-.webp", price: 149.90, shape: "Diamond", weight: 355, balance: "Head Heavy", feel: "Flexible / Comfort", level: "Intermediate", ratings: { power: 8, control: 7, comfort: 8, maneuverability: 10, effect: 7, tolerance: 7 } },
-  { name: "Wilson Defy LS V1 2025", brand: "Wilson", url: "https://www.padelreference.com/en/padel-rackets/p/wilson-defy-ls-v1-2025", image: "https://www.padelreference.com/storage/14954/2Ob4jl2k6J6FvAjD59AVN3XnntQa4C-metaMS53ZWJw-.webp", price: 131.90, shape: "Diamond", weight: 355, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 8, control: 6, comfort: 8, maneuverability: 6, effect: 9, tolerance: 10 } },
-  { name: "Wilson Endure V1", brand: "Wilson", url: "https://www.padelreference.com/en/padel-rackets/p/wilson-endure-v1", image: "https://www.padelreference.com/storage/23583/yiTtZg0CwQ2wCeLkF4OVZFNauVjD6N-metaMS5wbmc%3D-.webp", price: 189.90, shape: "Round", weight: 365, balance: "Handle Heavy", feel: "Flexible / Comfort", level: "Intermediate", ratings: { power: 6, control: 10, comfort: 8, maneuverability: 9, effect: 7, tolerance: 8 } },
-  { name: "Wilson Optix V2 Power Red", brand: "Wilson", url: "https://www.padelreference.com/en/padel-rackets/p/wilson-optix-v2-power-red", image: "https://www.padelreference.com/storage/23485/9Jz9HkZyY8g4VrMaQFF3NcR5s82SW9-metacmFxdWV0dGUtcGFkZWwtd2lsc29uLW9wdGl4LXYyLXBvd2VyLXJvdWdlLWZhY2Uud2VicA%3D%3D-.webp", price: 88.90, shape: "Teardrop", weight: 360, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Intermediate", ratings: { power: 6, control: 8, comfort: 7, maneuverability: 8, effect: 6, tolerance: 6 } }
+  { name: "Wilson Bela LS V3 2025", brand: "Wilson", url: "https://www.padelreference.com/en/padel-rackets/p/wilson-bela-ls-v3-2025", image: "https://www.padelreference.com/storage/16661/pTSQx23hhoS30CEzX3jwOYFjUf0q8J-metaRkFDRS53ZWJw-.webp", price: 159.9, shape: "Diamond", weight: 355, balance: "Head Heavy", feel: "Flexible / Comfort", level: "Intermediate", ratings: { power: 8, control: 7, comfort: 8, maneuverability: 10, effect: 7, tolerance: 7 } },
+  { name: "Wilson Defy LS V1 2025", brand: "Wilson", url: "https://www.padelreference.com/en/padel-rackets/p/wilson-defy-ls-v1-2025", image: "https://www.padelreference.com/storage/14954/2Ob4jl2k6J6FvAjD59AVN3XnntQa4C-metaMS53ZWJw-.webp", price: 119.9, shape: "Diamond", weight: 355, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 8, control: 6, comfort: 8, maneuverability: 6, effect: 9, tolerance: 10 } },
+  { name: "Wilson Endure V1", brand: "Wilson", url: "https://www.padelreference.com/en/padel-rackets/p/wilson-endure-v1", image: "https://www.padelreference.com/storage/23583/yiTtZg0CwQ2wCeLkF4OVZFNauVjD6N-metaMS5wbmc%3D-.webp", price: 179.9, shape: "Round", weight: 365, balance: "Handle Heavy", feel: "Flexible / Comfort", level: "Intermediate", ratings: { power: 6, control: 10, comfort: 8, maneuverability: 9, effect: 7, tolerance: 8 } },
+  { name: "Wilson Optix V2 Power Red", brand: "Wilson", url: "https://www.padelreference.com/en/padel-rackets/p/wilson-optix-v2-power-red", image: "https://www.padelreference.com/storage/23485/9Jz9HkZyY8g4VrMaQFF3NcR5s82SW9-metacmFxdWV0dGUtcGFkZWwtd2lsc29uLW9wdGl4LXYyLXBvd2VyLXJvdWdlLWZhY2Uud2VicA%3D%3D-.webp", price: 88.90, shape: "Teardrop", weight: 360, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Intermediate", ratings: { power: 6, control: 8, comfort: 7, maneuverability: 8, effect: 6, tolerance: 6 } },
+  // Added December 2026: 2027 season and missing 2026 models
+  { name: "Babolat Veron Juan Lebron 3.1", brand: "Babolat", url: "https://www.padelreference.com/en/padel-rackets/p/babolat-veron-juan-lebron-31", image: "https://www.padelreference.com/storage/26567/Babolat-Veron-Juan-Lebron-3.1.webp", price: 239.9, shape: "Diamond", weight: 367.5, balance: "Head Heavy", feel: "Hybrid / Intermediate", level: "Intermediate", ratings: { power: 8, control: 7, comfort: 8, maneuverability: 7, effect: 8, tolerance: 7 } },
+  { name: "Babolat Viper Juan Lebron 3.1", brand: "Babolat", url: "https://www.padelreference.com/en/padel-rackets/p/babolat-viper-juan-lebron-31", image: "https://www.padelreference.com/storage/26554/Babolat-Viper-Juan-Lebron-3.1.webp", price: 389.9, shape: "Diamond", weight: 367.5, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 10, control: 8, comfort: 6, maneuverability: 6, effect: 9, tolerance: 6 } },
+  { name: "Babolat Viper Soft Juan Lebron 3.1", brand: "Babolat", url: "https://www.padelreference.com/en/padel-rackets/p/babolat-viper-soft-juan-lebron-31", image: "https://www.padelreference.com/storage/26562/Babolat-Viper-Soft-Juan-Lebron-3.1.webp", price: 299.9, shape: "Diamond", weight: 366.5, balance: "Head Heavy", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 8, control: 8, comfort: 7, maneuverability: 6, effect: 9, tolerance: 7 } },
+  { name: "Bullpadel Hack 05 Comfort 2027", brand: "Bullpadel", url: "https://www.padelreference.com/en/padel-rackets/p/bullpadel-hack-05-comfort-2027", image: "https://www.padelreference.com/storage/26777/te%CC%81le%CC%81chargement-%2811%29.webp", price: 259.9, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 9, control: 8, comfort: 9, maneuverability: 8, effect: 9, tolerance: 8 } },
+  { name: "Bullpadel Icon 2027", brand: "Bullpadel", url: "https://www.padelreference.com/en/raquettes-de-padel/p/bullpadel-icon-2027", image: "https://www.padelreference.com/storage/26267/raquette-de-padel-Bullpadel-Icon-2027-face.webp", price: 274.9, shape: "Diamond", weight: 360, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 9, control: 8, comfort: 7, maneuverability: 7, effect: 8, tolerance: 7 } },
+  { name: "Bullpadel Neuron 02 2027", brand: "Bullpadel", url: "https://www.padelreference.com/en/padel-rackets/p/bullpadel-neuron-02-2027", image: "https://www.padelreference.com/storage/26207/raquette-de-padel-Bullpadel-neuron-02-2027-Face2.webp", price: 339.9, shape: "Teardrop", weight: 365, balance: "Balanced", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 8, control: 10, comfort: 7, maneuverability: 9, effect: 9, tolerance: 8 } },
+  { name: "Bullpadel Neuron 02 Edge Comfort 2027", brand: "Bullpadel", url: "https://www.padelreference.com/en/raquettes-de-padel/p/bullpadel-neuron-02-edge-comfort-2027", image: "https://www.padelreference.com/storage/26215/raquette-de-padel-Bullpadel-neuron-edge-comfort-02-2027-face_da4a7407-b91c-4779-84b2-8a0462c833df.webp", price: 259.9, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 9, control: 8, comfort: 9, maneuverability: 8, effect: 9, tolerance: 8 } },
+  { name: "Bullpadel Pearl 2027", brand: "Bullpadel", url: "https://www.padelreference.com/en/padel-rackets/p/bullpadel-pearl-2027", image: "https://www.padelreference.com/storage/26101/Design-sans-titre-%2818%29.webp", price: 294.9, shape: "Diamond", weight: 360, balance: "Head Heavy", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 8, control: 7, comfort: 6, maneuverability: 6, effect: 5, tolerance: 7 } },
+  { name: "Bullpadel Vertex 05 Geo 2027", brand: "Bullpadel", url: "https://www.padelreference.com/en/padel-rackets/p/bullpadel-vertex-05-geo-2027", image: "https://www.padelreference.com/storage/26187/raquette-de-padel-Bullpadel-vertex-geo-05-2027-face.webp", price: 349.9, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 10, control: 8, comfort: 7, maneuverability: 7, effect: 9, tolerance: 7 } },
+  { name: "Bullpadel Vertex 05 Hybrid 2027", brand: "Bullpadel", url: "https://www.padelreference.com/en/padel-rackets/p/bullpadel-vertex-05-hybrid-2027", image: "https://www.padelreference.com/storage/26181/raquette-de-padel-Bullpadel-vertex-hybrid-05-2027-face.webp", price: 349.9, shape: "Teardrop", weight: 365, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 8, control: 10, comfort: 8, maneuverability: 9, effect: 9, tolerance: 9 } },
+  { name: "Bullpadel Vertex 05 Woman 2027", brand: "Bullpadel", url: "https://www.padelreference.com/en/padel-rackets/p/bullpadel-vertex-05-w-2027", image: "https://www.padelreference.com/storage/26193/raquette-de-padel-Bullpadel-vertex-woman-05-2027-face.webp", price: 294.9, shape: "Diamond", weight: 355, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 8, control: 9, comfort: 9, maneuverability: 9, effect: 9, tolerance: 8 } },
+  { name: "Bullpadel Xplo 02 Comfort 2027", brand: "Bullpadel", url: "https://www.padelreference.com/en/padel-rackets/p/bullpadel-xplo-02-comfort-2027", image: "https://www.padelreference.com/storage/26258/raquette-de-padel-bullpadel-xplo-comfort-2027-face.webp", price: 249.9, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 9, control: 8, comfort: 8, maneuverability: 7, effect: 8, tolerance: 8 } },
+  { name: "NOX Equation Hard Advanced 2027", brand: "NOX", url: "https://www.padelreference.com/en/padel-rackets/p/nox-equation-hard-advanced-2027", image: "https://www.padelreference.com/storage/26870/equation-hard-advanced-2027-palas-paquhad27nox-6221168.webp", price: 124.9, shape: "Round", weight: 360, balance: "Balanced", feel: "Stiff / Power", level: "Intermediate", ratings: { power: 8, control: 9, comfort: 7, maneuverability: 8, effect: 7, tolerance: 6 } },
+  { name: "NOX Equation Soft Advanced 2027", brand: "NOX", url: "https://www.padelreference.com/en/padel-rackets/p/nox-equation-soft-advanced-2027", image: "https://www.padelreference.com/storage/26875/equation-soft-advanced-2027-palas-paqusad27nox-1360409.webp", price: 124.9, shape: "Round", weight: 360, balance: "Balanced", feel: "Flexible / Comfort", level: "Intermediate", ratings: { power: 7, control: 9, comfort: 8, maneuverability: 8, effect: 7, tolerance: 7 } },
+  { name: "NOX Genius 12K Alum Xtrem 2027", brand: "NOX", url: "https://www.padelreference.com/en/padel-rackets/p/nox-genius-12k-alum-xtrem-agustin-tapia-2027", image: "https://www.padelreference.com/storage/26731/genius-12k-alum-xtrem-by-agustin-tapia-2027-palas-pagenius1227nox-8511530.webp", price: 389.9, shape: "Teardrop", weight: 367.5, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 9, control: 10, comfort: 7, maneuverability: 8, effect: 9, tolerance: 8 } },
+  { name: "NOX Genius 12K Alum Xtrem Lite 2027", brand: "NOX", url: "https://www.padelreference.com/en/raquettes-de-padel/p/nox-genius-12k-alum-xtrem-lite-by-agustin-tapia-2027", image: "https://www.padelreference.com/storage/26812/genius-12k-alum-xtrem-lite-by-agustin-tapia-2027-palas-pagenius12li27nox-9502961.webp", price: 389.9, shape: "Teardrop", weight: 355, balance: "Balanced", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 8, control: 9, comfort: 7, maneuverability: 7, effect: 8, tolerance: 8 } },
+  { name: "NOX Genius 18K Alum 2027", brand: "NOX", url: "https://www.padelreference.com/en/padel-rackets/p/nox-genius-18k-alum-agustin-tapia-2027", image: "https://www.padelreference.com/storage/26716/genius-18k-alum-by-agustin-tapia-2027-palas-pagenius1827nox-8207354.webp", price: 389.9, shape: "Teardrop", weight: 367.5, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 9, control: 10, comfort: 7, maneuverability: 8, effect: 9, tolerance: 8 } },
+  { name: "NOX Genius Attack 12K Alum Xtrem 2027", brand: "NOX", url: "https://www.padelreference.com/en/padel-rackets/p/nox-genius-attack-12k-alum-xtrem-agustin-tapia-2027", image: "https://www.padelreference.com/storage/26736/genius-attack-12k-alum-xtrem-by-agustin-tapia-2027-palas-pageniusat1227nox-3659832.webp", price: 389.9, shape: "Diamond", weight: 367.5, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 10, control: 8, comfort: 7, maneuverability: 8, effect: 8, tolerance: 9 } },
+  { name: "NOX Genius Attack 18K Alum 2027", brand: "NOX", url: "https://www.padelreference.com/en/padel-rackets/p/nox-genius-attack-18k-alum-agustin-tapia-2027", image: "https://www.padelreference.com/storage/26725/genius-attack-18k-alum-by-agustin-tapia-2027-palas-pageniusat1827nox-8801520.webp", price: 389.9, shape: "Diamond", weight: 367.5, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 10, control: 8, comfort: 8, maneuverability: 8, effect: 8, tolerance: 9 } },
+  { name: "NOX ML10 Pro Cup Coorp 2027", brand: "NOX", url: "https://www.padelreference.com/en/padel-rackets/p/nox-ml10-pro-cup-coorp-by-miguel-lamperti-2027", image: "https://www.padelreference.com/storage/26855/ml10-pro-cup-coorp-by-miguel-lamperti-2027-palas-papcupcop27nox-3987422.webp", price: 149.9, shape: "Round", weight: 367.5, balance: "Balanced", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 8, control: 9, comfort: 8, maneuverability: 7, effect: 8, tolerance: 6 } },
+  { name: "NOX ML10 Pro Cup Rough 2027", brand: "NOX", url: "https://www.padelreference.com/en/padel-rackets/p/nox-ml10-pro-cup-rough-by-miguel-lamperti-2027", image: "https://www.padelreference.com/storage/26860/ml10-pro-cup-rough-by-miguel-lamperti-2027-palas-papcupro27nox-6477951.webp", price: 149.9, shape: "Round", weight: 367.5, balance: "Balanced", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 8, control: 9, comfort: 9, maneuverability: 7, effect: 8, tolerance: 7 } },
+  { name: "NOX ML10 Pro Cup Silver 2027", brand: "NOX", url: "https://www.padelreference.com/en/padelracketar/p/nox-ml10-pro-cup-silver-by-miguel-lamperti-2027", image: "https://www.padelreference.com/storage/26865/ml10-pro-cup-silver-by-miguel-lamperti-2027-palas-papcupli27nox-9103705.webp", price: 149.9, shape: "Round", weight: 357.5, balance: "Balanced", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 7, control: 9, comfort: 8, maneuverability: 9, effect: 8, tolerance: 6 } },
+  { name: "NOX Pro Cup Hard 2027", brand: "NOX", url: "https://www.padelreference.com/en/padel-rackets/p/nox-pro-cup-hard-by-agustin-tapia-2027", image: "https://www.padelreference.com/storage/26845/pro-cup-hard-by-agustin-tapia-2027-palas-papchard27nox-9581970.webp", price: 199.9, shape: "Teardrop", weight: 367.5, balance: "Balanced", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 9, control: 8, comfort: 6, maneuverability: 7, effect: 8, tolerance: 7 } },
+  { name: "NOX Pro Cup Soft 2027", brand: "NOX", url: "https://www.padelreference.com/en/padel-rackets/p/nox-pro-cup-soft-by-agustin-tapia-2027", image: "https://www.padelreference.com/storage/26850/pro-cup-soft-by-agustin-tapia-2027-palas-papcsoft27nox-3357078.webp", price: 199.9, shape: "Teardrop", weight: 367.5, balance: "Balanced", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 8, control: 9, comfort: 8, maneuverability: 7, effect: 8, tolerance: 6 } },
+  { name: "NOX Ventus Attack 12K Xtrem 2027", brand: "NOX", url: "https://www.padelreference.com/en/padel-rackets/p/nox-ventus-attack-12k-xtrem-by-aimar-goni-2027", image: "https://www.padelreference.com/storage/26825/ventus-attack-12k-xtrem-by-aimar-goni-2027-palas-paventusa1227nox-6084305.webp", price: 349.9, shape: "Diamond", weight: 367.5, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 9, control: 7, comfort: 7, maneuverability: 8, effect: 7, tolerance: 8 } },
+  { name: "NOX Ventus Control 12K 2027", brand: "NOX", url: "https://www.padelreference.com/en/padel-rackets/p/nox-ventus-control-12k-by-aranzazu-osoro-2027", image: "https://www.padelreference.com/storage/26840/ventus-control-12k-by-aranzazu-osoro-2027-palas-paventus1227nox-5172734.webp", price: 299.9, shape: "Round", weight: 367.5, balance: "Balanced", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 7, control: 9, comfort: 8, maneuverability: 7, effect: 8, tolerance: 7 } },
+  { name: "NOX Ventus Control 3K 2027", brand: "NOX", url: "https://www.padelreference.com/en/padel-rackets/p/nox-ventus-control-3k-by-miguel-lamperti-2027", image: "https://www.padelreference.com/storage/26830/ventus-control-3k-by-miguel-lamperti-2027-palas-paventus327nox-6216966.webp", price: 349.9, shape: "Round", weight: 367.5, balance: "Balanced", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 7, control: 10, comfort: 8, maneuverability: 7, effect: 8, tolerance: 7 } },
+  { name: "NOX Ventus Hybrid 12K Lite 2027", brand: "NOX", url: "https://www.padelreference.com/en/padel-rackets/p/nox-ventus-hybrid-12k-lite-2027", image: "https://www.padelreference.com/storage/26835/ventus-hybrid-12k-lite-2027-palas-pventus12hl27nox-8644376.webp", price: 299.9, shape: "Teardrop", weight: 355, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 8, control: 9, comfort: 7, maneuverability: 7, effect: 8, tolerance: 7 } },
+  { name: "NOX Ventus Hybrid 12K Xtrem 2027", brand: "NOX", url: "https://www.padelreference.com/en/padel-rackets/p/nox-ventus-hybrid-12k-xtrem-by-edu-alonso-2027", image: "https://www.padelreference.com/storage/26820/ventus-hybrid-12k-xtrem-by-edu-alonso-2027-palas-paventush1227nox-2077072.webp", price: 349.9, shape: "Teardrop", weight: 365, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 8, control: 9, comfort: 7, maneuverability: 7, effect: 8, tolerance: 8 } },
+  { name: "Oxdog Ultimate Pro Light 2027", brand: "Oxdog", url: "https://www.padelreference.com/en/raquettes-de-padel/p/oxdog-ultimate-pro-light-2027", image: "https://www.padelreference.com/storage/26915/raquette-de-padel-oxdog-ultimate-pro-light-2027.webp", price: 399.9, shape: "Diamond", weight: 355, balance: "Head Heavy", feel: "Hybrid / Intermediate", level: "Intermediate", ratings: { power: 8, control: 8, comfort: 8, maneuverability: 10, effect: 7, tolerance: 8 } },
+  { name: "Siux Diablo Elite 2027", brand: "Siux", url: "https://www.padelreference.com/en/padel-rackets/p/siux-diablo-elite-2027", image: "https://www.padelreference.com/storage/26937/1.webp", price: 269.9, shape: "Teardrop", weight: 365, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Intermediate", ratings: { power: 8, control: 10, comfort: 7, maneuverability: 6, effect: 5, tolerance: 8 } },
+  { name: "Siux Electra Elite 2027", brand: "Siux", url: "https://www.padelreference.com/en/palas-de-padel/p/siux-electra-elite-2027", image: "https://www.padelreference.com/storage/26938/1.webp", price: 269.9, shape: "Teardrop", weight: 365, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 8, control: 9, comfort: 7, maneuverability: 7, effect: 9, tolerance: 8 } },
+  { name: "Siux Electra Pro 2027", brand: "Siux", url: "https://www.padelreference.com/en/palas-de-padel/p/siux-electra-pro-2027-red", image: "https://www.padelreference.com/storage/26880/1.webp", price: 349.9, shape: "Teardrop", weight: 365, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 8, control: 9, comfort: 7, maneuverability: 7, effect: 9, tolerance: 7 } },
+  { name: "Siux Fenix Elite 2027", brand: "Siux", url: "https://www.padelreference.com/en/padel-rackets/p/siux-fenix-elite-2027", image: "https://www.padelreference.com/storage/26944/1.webp", price: 269.9, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 9, control: 7, comfort: 7, maneuverability: 7, effect: 7, tolerance: 7 } },
+  { name: "Siux Fenix Pro 2027", brand: "Siux", url: "https://www.padelreference.com/en/padel-rackets/p/siux-fenix-pro-2027-black", image: "https://www.padelreference.com/storage/26895/1.webp", price: 349.9, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 10, control: 7, comfort: 7, maneuverability: 7, effect: 7, tolerance: 7 } },
+  { name: "Siux Obsidian Elite 2027", brand: "Siux", url: "https://www.padelreference.com/en/palas-de-padel/p/siux-obsidian-elite-2027-green", image: "https://www.padelreference.com/storage/26898/1.webp", price: 269.9, shape: "Teardrop", weight: 365, balance: "Handle Heavy", feel: "Flexible / Comfort", level: "Intermediate", ratings: { power: 6, control: 7, comfort: 8, maneuverability: 8, effect: 6, tolerance: 8 } },
+  { name: "Siux Obsidian Pro 2027", brand: "Siux", url: "https://www.padelreference.com/en/padel-rackets/p/siux-obsidian-pro-2027-silver", image: "https://www.padelreference.com/storage/26751/1.webp", price: 349.9, shape: "Round", weight: 365, balance: "Handle Heavy", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 8, control: 8, comfort: 9, maneuverability: 8, effect: 7, tolerance: 8 } },
+  { name: "Siux Pegasus Elite 2027", brand: "Siux", url: "https://www.padelreference.com/en/raquettes-de-padel/p/siux-pegasus-elite-2027", image: "https://www.padelreference.com/storage/26941/1.webp", price: 269.9, shape: "Teardrop", weight: 365, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 9, control: 9, comfort: 7, maneuverability: 7, effect: 7, tolerance: 9 } },
+  { name: "Siux Pegasus Pro 2027", brand: "Siux", url: "https://www.padelreference.com/en/padel-rackets/p/siux-pegasus-pro-2027-black", image: "https://www.padelreference.com/storage/26886/1.webp", price: 349.9, shape: "Teardrop", weight: 365, balance: "Balanced", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 9, control: 7, comfort: 7, maneuverability: 6, effect: 5, tolerance: 7 } },
+  { name: "Siux Valkiria Elite 2027", brand: "Siux", url: "https://www.padelreference.com/en/padelrackets/p/siux-valkiria-elite-2027-white", image: "https://www.padelreference.com/storage/26901/1.webp", price: 269.9, shape: "Teardrop", weight: 350, balance: "Balanced", feel: "Flexible / Comfort", level: "Intermediate", ratings: { power: 7, control: 7, comfort: 8, maneuverability: 7, effect: 7, tolerance: 8 } },
+  { name: "Adidas Arrow Hit Carbon Ctrl 2026", brand: "Adidas", url: "https://www.padelreference.com/en/padel-rackets/p/adidas-arrow-hit-carbon-ctrl-2026", image: "https://www.padelreference.com/storage/22083/ua3FR1ZvUJR5f5wDsAeBydOfie28H4-metaUmFxdWV0dGUtZGUtcGFkZWwtQWRpZGFzLWFycm93LWhpdC1DYXJib24tQ29udHJvbC0yMDI2LWZhY2Uud2VicA%3D%3D-.webp", price: 157.9, shape: "Round", weight: 365, balance: "Handle Heavy", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 7, control: 8, comfort: 8, maneuverability: 8, effect: 7, tolerance: 8 } },
+  { name: "Adidas Arrow Hit Ctrl 2026", brand: "Adidas", url: "https://www.padelreference.com/en/padel-rackets/p/adidas-arrow-hit-ctrl-2026", image: "https://www.padelreference.com/storage/22088/iK9KbtQwMrXO0b1lVvGAiv6paAfqoX-metaUmFxdWV0dGUtZGUtcGFkZWwtQWRpZGFzLUFycm93LUhpdC1Db250cm9sLTIwMjYtRmFjZS53ZWJw-.webp", price: 239.9, shape: "Round", weight: 365, balance: "Handle Heavy", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 7, control: 9, comfort: 8, maneuverability: 8, effect: 7, tolerance: 8 } },
+  { name: "Adidas Arrow Hit Pro EDT 2026", brand: "Adidas", url: "https://www.padelreference.com/en/palas-de-padel/p/adidas-arrow-hit-pro-edt-2026-ari-sanchez", image: "https://www.padelreference.com/storage/25192/raquette-de-padel-adidas-arrow-hit-pro-edt-2026-ari-sanchez.webp", price: 349.9, shape: "Diamond", weight: 367, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 8, control: 9, comfort: 8, maneuverability: 8, effect: 8, tolerance: 8 } },
+  { name: "Adidas Cross It Carbon Ctrl 3.5 2026", brand: "Adidas", url: "https://www.padelreference.com/en/padel-rackets/p/adidas-cross-it-carbon-ctrl-35-2026", image: "https://www.padelreference.com/storage/20560/SpCFRxolupGVtHCt4e1RWjlcs6QhwB-metabmt1WDc0TXcucG5n-.webp", price: 189.9, shape: "Round", weight: 365, balance: "Handle Heavy", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 8, control: 9, comfort: 8, maneuverability: 8, effect: 8, tolerance: 9 } },
+  { name: "Adidas Cross It Ctrl 3.5 2026", brand: "Adidas", url: "https://www.padelreference.com/en/padel-rackets/p/adidas-cross-it-ctrl-35-2026", image: "https://www.padelreference.com/storage/20608/GTRAWtPxG1DOUAH4cyZLMrtPeUzyVK-metaSk1qVkcyTXcucG5n-.webp", price: 214.9, shape: "Round", weight: 367.5, balance: "Handle Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 8, control: 9, comfort: 8, maneuverability: 8, effect: 8, tolerance: 8 } },
+  { name: "Adidas Cross It Light Pro EDT 2026", brand: "Adidas", url: "https://www.padelreference.com/en/padel-rackets/p/adidas-cross-it-pro-edt-2026-marta-ortega", image: "https://www.padelreference.com/storage/25186/raquette-adidas-cross-it-pro-edt-2026-marta-ortega.webp", price: 249.9, shape: "Round", weight: 352, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 7, control: 9, comfort: 8, maneuverability: 8, effect: 7, tolerance: 8 } },
+  { name: "Adidas Cross It Team Light 3.5 2026", brand: "Adidas", url: "https://www.padelreference.com/en/padel-rackets/p/adidas-cross-it-team-light-35-2026", image: "https://www.padelreference.com/storage/21294/Ddcx3OitSWeeoRp6uJjNVavebnOtwT-metaUmFxdWV0dGUtZGUtcGFkZWwtQWRpZGFzLWNyb3NzLWl0LXRlYW0tbGlnaHQtMy01LTIwMjYtZmFjZS5wbmcud2VicA%3D%3D-.webp", price: 96.9, shape: "Round", weight: 355, balance: "Handle Heavy", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 7, control: 8, comfort: 9, maneuverability: 9, effect: 7, tolerance: 8 } },
+  { name: "Adidas Drive 3.5 2026", brand: "Adidas", url: "https://www.padelreference.com/en/padel-rackets/p/adidas-drive-black-35-2026", image: "https://www.padelreference.com/storage/21345/c0GdK1EfdLew1gJX3S87XV35IS3k7X-metaUmFxdWV0dGUtZGUtcGFkZWwtQWRpZGFzLURyaXZlLTMtNS1ub2lyLTIwMjYtZmFjZS5wbmcud2VicA%3D%3D-.webp", price: 67.9, shape: "Round", weight: 365, balance: "Handle Heavy", feel: "Flexible / Comfort", level: "Beginner", ratings: { power: 6, control: 7, comfort: 6, maneuverability: 7, effect: 5, tolerance: 6 } },
+  { name: "Adidas Metalbone Carbon Ctrl 3.5 2026", brand: "Adidas", url: "https://www.padelreference.com/en/padel-rackets/p/adidas-metalbone-carbon-ctrl-35-2026", image: "https://www.padelreference.com/storage/20385/z4lby54jz20oWXBQtW1ly8rfq66oSV-metaUV9RQWcxYmcucG5n-.webp", price: 179.9, shape: "Round", weight: 365, balance: "Handle Heavy", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 8, control: 9, comfort: 8, maneuverability: 8, effect: 8, tolerance: 8 } },
+  { name: "Adidas Metalbone Pro EDT 2026", brand: "Adidas", url: "https://www.padelreference.com/en/padel-rackets/p/adidas-metalbone-pro-edt-2026-ale-galan", image: "https://www.padelreference.com/storage/25177/raquette-de-padel-adidas-metalbone-pro-edt-2026-ale-galan.webp", price: 328.9, shape: "Diamond", weight: 352, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 9, control: 8, comfort: 8, maneuverability: 7, effect: 9, tolerance: 8 } },
+  { name: "Adidas Metalbone Reserve EDT 2026", brand: "Adidas", url: "https://www.padelreference.com/en/palas-de-padel/p/adidas-metalbone-reserve-edt-2026-ale-galan", image: "https://www.padelreference.com/storage/24234/HwvOlBGkE3Jw7TooHbvZpJUBsQz843-metaMS5wbmc%3D-.webp", price: 238.9, shape: "Diamond", weight: 360, balance: "Head Heavy", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 9, control: 8, comfort: 8, maneuverability: 7, effect: 9, tolerance: 8 } },
+  { name: "Adidas Metalbone Superlight 3.5 2026", brand: "Adidas", url: "https://www.padelreference.com/en/padel-rackets/p/adidas-metalbone-superlight-35-2026", image: "https://www.padelreference.com/storage/21308/kRiqMtTw7WFPb64y4YnZp1QVwceQ7A-metaUmFxdWV0dGUtZGUtcGFkZWwtQWRpZGFzLU1ldGFsYm9uZS1zdXBlcmxpZ2h0LTIwMjYtZmFjZS5wbmcud2VicA%3D%3D-.webp", price: 129.9, shape: "Diamond", weight: 320, balance: "Head Heavy", feel: "Hybrid / Intermediate", level: "Intermediate", ratings: { power: 8, control: 7, comfort: 8, maneuverability: 9, effect: 8, tolerance: 8 } },
+  { name: "Adidas Metalbone Team Light 3.5 2026", brand: "Adidas", url: "https://www.padelreference.com/en/palas-de-padel/p/adidas-metalbone-team-light-35-2026", image: "https://www.padelreference.com/storage/20409/oYgTZUaMO0LJ8gx8WIdEZ4qZdYWqu4-metadzdIajVpbGcucG5n-.webp", price: 139.9, shape: "Round", weight: 355, balance: "Handle Heavy", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 7, control: 8, comfort: 8, maneuverability: 9, effect: 8, tolerance: 8 } },
+  { name: "Babolat Counter Veron 2026", brand: "Babolat", url: "https://www.padelreference.com/en/padel-rackets/p/babolat-counter-veron-2026-padel-racket", image: "https://www.padelreference.com/storage/22663/IARz0bv8IHE1Q1fCeRE6W656kMHUkK-metaMS5wbmc%3D-.webp", price: 169.9, shape: "Round", weight: 365, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Intermediate", ratings: { power: 7, control: 9, comfort: 8, maneuverability: 8, effect: 8, tolerance: 8 } },
+  { name: "Babolat Viper Juan Lebron 3.0 FW 2026", brand: "Babolat", url: "https://www.padelreference.com/en/padel-rackets/p/babolat-viper-juan-lebron-3-fw-20262", image: "https://www.padelreference.com/storage/24854/viper-jl-30-fw.jpg.webp", price: 269.9, shape: "Diamond", weight: 372.5, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 10, control: 8, comfort: 6, maneuverability: 6, effect: 9, tolerance: 6 } },
+  { name: "Babolat Viper Soft Juan Lebron 3.0 2026", brand: "Babolat", url: "https://www.padelreference.com/en/padel-rackets/p/babolat-viper-soft-juan-lebron-3.0-2026", image: "https://www.padelreference.com/storage/21140/GYde6hEJ3wsy4UWcnQ9252JH6wrqjo-metaMS5wbmc%3D-.webp", price: 249.9, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 8, control: 8, comfort: 7, maneuverability: 6, effect: 9, tolerance: 7 } },
+  { name: "Bullpadel Elite Woman 2026", brand: "Bullpadel", url: "https://www.padelreference.com/en/padel-rackets/p/bullpadel-elite-w-26", image: "https://www.padelreference.com/storage/18853/NK8GEfXinXnZuOLcVN2bnzo6ZJnUcI-metacmFxdWV0dGUtYnVsbHBhZGVsLWVsaXRlLXctMjYuanBn-.webp", price: 199.9, shape: "Teardrop", weight: 355, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 7, control: 8, comfort: 7, maneuverability: 9, effect: 5, tolerance: 7 } },
+  { name: "Bullpadel Flow Legend 2026", brand: "Bullpadel", url: "https://www.padelreference.com/en/padel-rackets/p/bullpadel-flow-legend-2026", image: "https://www.padelreference.com/storage/18838/eQVnN9Y41Dzlge299rQgj1IAC6JvPH-metacmFxdWV0dGUtYnVsbHBhZGVsLWZsb3ctbGVnZW5kLmpwZw%3D%3D-.webp", price: 172.9, shape: "Diamond", weight: 355, balance: "Head Heavy", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 9, control: 7, comfort: 7, maneuverability: 8, effect: 7, tolerance: 9 } },
+  { name: "Bullpadel Hack 04 Comfort 2026", brand: "Bullpadel", url: "https://www.padelreference.com/en/padelschlager/p/bullpadel-hack-04-comfort-2026", image: "https://www.padelreference.com/storage/18700/1lj0zPnNwJzrGk1JKhWVpu3OKbYyhh-metacmFxdWV0dGUtYnVsbHBhZGVsLWhhY2stMDQtY21mLTI2LmpwZw%3D%3D-.webp", price: 139.9, shape: "Diamond", weight: 367.5, balance: "Head Heavy", feel: "Flexible / Comfort", level: "Intermediate", ratings: { power: 7, control: 8, comfort: 9, maneuverability: 7, effect: 7, tolerance: 7 } },
+  { name: "Bullpadel Hack 04 Hybrid Cloud 2026", brand: "Bullpadel", url: "https://www.padelreference.com/en/padel-rackets/p/bullpadel-hack-04-hybrid-cloud-2026", image: "https://www.padelreference.com/storage/22363/CcAx7YutaZiTeuqUBOe4lZzwmTxRKk-metaaGFjazA0aHlicmlkY2xvdWQud2VicA%3D%3D-.webp", price: 188.9, shape: "Teardrop", weight: 370, balance: "Balanced", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 8, control: 8, comfort: 9, maneuverability: 8, effect: 9, tolerance: 7 } },
+  { name: "Bullpadel Icon 2026", brand: "Bullpadel", url: "https://www.padelreference.com/en/padel-rackets/p/bullpadel-icon-26", image: "https://www.padelreference.com/storage/18834/v194Q7SviqxUy3nEyfz985tKXVvT3z-metaUmFxdWV0dGUtZGUtcGFkZWwtQnVsbHBhZGVsLUljb24yMDI2LUZhY2UucG5nLndlYnA%3D-.webp", price: 179.9, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 10, control: 9, comfort: 7, maneuverability: 7, effect: 6, tolerance: 7 } },
+  { name: "Bullpadel Indiga Control 2026", brand: "Bullpadel", url: "https://www.padelreference.com/en/padel-rackets/p/bullpadel-indiga-ctr-26", image: "https://www.padelreference.com/storage/20320/48WrYSzZ79xIerUtyK2fMvRLwgTjwV-metacmFxdWV0dGUtcGFkZWwtYnVsbHBhZGVsLWluZGlnYS1jdHItMjAyNi5qcGc%3D-.webp", price: 71.9, shape: "Round", weight: 362.5, balance: "Handle Heavy", feel: "Hybrid / Intermediate", level: "Beginner", ratings: { power: 7, control: 5, comfort: 9, maneuverability: 6, effect: 5, tolerance: 7 } },
+  { name: "Bullpadel Indiga Power 2026", brand: "Bullpadel", url: "https://www.padelreference.com/en/raquettes-de-padel-bullpadel/p/bullpadel-indiga-pwr-26", image: "https://www.padelreference.com/storage/20304/1kmwvay0oMyjavbWAouMoHAreCfTwX-metacmFxdWV0dGUtcGFkZWwtYnVsbHBhZGVsLWluZGlnYS1wd3ItMjAyNi5qcGc%3D-.webp", price: 68.9, shape: "Diamond", weight: 365, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Beginner", ratings: { power: 7, control: 5, comfort: 9, maneuverability: 6, effect: 5, tolerance: 7 } },
+  { name: "Bullpadel Indiga Woman 2026", brand: "Bullpadel", url: "https://www.padelreference.com/en/bullpadel-padel-rackets/p/bullpadel-indiga-w-26", image: "https://www.padelreference.com/storage/20285/IMVHWkWyYZLR23jxBvQc8O0M9THrkE-metaYnVsbHBhZGVsLWluZGlnYS13LTI2LWZlbW1lLmpwZw%3D%3D-.webp", price: 71.9, shape: "Round", weight: 362.5, balance: "Handle Heavy", feel: "Hybrid / Intermediate", level: "Beginner", ratings: { power: 3, control: 5, comfort: 9, maneuverability: 9, effect: 5, tolerance: 8 } },
+  { name: "Bullpadel Ionic Control 2026", brand: "Bullpadel", url: "https://www.padelreference.com/en/padel-rackets/p/bullpadel-ionic-control-26", image: "https://www.padelreference.com/storage/20535/eBrF52pyGRuZdqQWVD7cQpb14vk1Vi-metadW5uYW1lZC5qcGc%3D-.webp", price: 143.9, shape: "Round", weight: 352.5, balance: "Handle Heavy", feel: "Hybrid / Intermediate", level: "Intermediate", ratings: { power: 6, control: 7, comfort: 9, maneuverability: 9, effect: 7, tolerance: 9 } },
+  { name: "Bullpadel Ionic Light 2026", brand: "Bullpadel", url: "https://www.padelreference.com/en/raquettes-de-padel/p/bullpadel-ionic-light-26", image: "https://www.padelreference.com/storage/20527/6qJsOVGUG5AqH93HQV5NaBLdPkoT5Z-metadW5uYW1lZCAoMykuanBn-.webp", price: 119.9, shape: "Teardrop", weight: 355, balance: "Balanced", feel: "Stiff / Power", level: "Intermediate", ratings: { power: 6, control: 7, comfort: 8, maneuverability: 8, effect: 7, tolerance: 7 } },
+  { name: "Bullpadel Neuron 02 Cloud 2026", brand: "Bullpadel", url: "https://www.padelreference.com/en/raquettes-de-padel/p/bullpadel-neuron-02-cloud-2026", image: "https://www.padelreference.com/storage/22370/3BzWy3GC7wRnWBKNy1mkAD6tfnW9UJ-metaYnVsbHBhZGVsLW5ldXJvbi0wMi1jbG91ZC0yMDI2LmpwZw%3D%3D-.webp", price: 199.9, shape: "Teardrop", weight: 365, balance: "Balanced", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 8, control: 8, comfort: 9, maneuverability: 8, effect: 8, tolerance: 7 } },
+  { name: "Bullpadel Neuron 02 Edge 2026", brand: "Bullpadel", url: "https://www.padelreference.com/en/padel-rackets/p/bullpadel-neuron-02-edge-2026", image: "https://www.padelreference.com/storage/18824/15mDyEeD84UpZGjtf9Qh5CC5UyuTxT-metabmV1cm9uMDJlZGdlLmpwZy53ZWJw-.webp", price: 198.9, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 9, control: 9, comfort: 8, maneuverability: 8, effect: 7, tolerance: 7 } },
+  { name: "Bullpadel Pearl 2026", brand: "Bullpadel", url: "https://www.padelreference.com/en/bullpadel-padel-rackets/p/bullpadel-pearl-26", image: "https://www.padelreference.com/storage/18097/nuHpmT4PqRjn2q7a0dipYl2Q5LqGvZ-metaUGFsYV9CdWxscGFkZWxfUGVhcmxfMjAyNl9CZWFfR29uemFsZXpfUGFkZWxfUmFja2V0X05ld19OdWV2YV8xNzI4eC53Z.webp", price: 223.9, shape: "Diamond", weight: 360, balance: "Head Heavy", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 8, control: 7, comfort: 6, maneuverability: 6, effect: 5, tolerance: 7 } },
+  { name: "Bullpadel Vertex 05 2026", brand: "Bullpadel", url: "https://www.padelreference.com/en/padelrackets/p/bullpadel-vertex-05-2026", image: "https://www.padelreference.com/storage/18630/2ftAokr88m53p3eoYMrOmOVBR8LA55-metaUmFxdWV0dGUtZGUtcGFkZWwtQnVscGFkZWwtVmVydGV4LTA0LTIwMjYtZmFjZS5qcGc%3D-.webp", price: 219.9, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 10, control: 8, comfort: 7, maneuverability: 8, effect: 8, tolerance: 8 } },
+  { name: "Bullpadel Vertex 05 Woman 2026", brand: "Bullpadel", url: "https://www.padelreference.com/en/padelrackets/p/bullpadel-vertex-05-woman-2026", image: "https://www.padelreference.com/storage/18645/l9BcDS4ynOykqTwe8snjLfRpgc2c7m-metaUmFxdWV0dGUtZGUtcGFkZWwtQnVsbHBhZGVsLVZlcnRleC0wNS1Xb21hbi0yMDI2LUZhY2VfYzIyNjMyMjYtMGQ2OC00Z.webp", price: 156.9, shape: "Diamond", weight: 355, balance: "Head Heavy", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 9, control: 7, comfort: 8, maneuverability: 8, effect: 9, tolerance: 8 } },
+  { name: "Bullpadel Wonder 2026", brand: "Bullpadel", url: "https://www.padelreference.com/en/raquettes-de-padel/p/bullpadel-wonder-26", image: "https://www.padelreference.com/storage/18859/8FUnbYf4UkZ8Gh2hr5Y89s3ZhDv2z2-metacmFxdWV0dGUtYnVsbHBhZGVsLXdvbmRlci5qcGc%3D-.webp", price: 199.9, shape: "Teardrop", weight: 355, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 8, control: 8, comfort: 8, maneuverability: 7, effect: 7, tolerance: 9 } },
+  { name: "Bullpadel Xplo 2026", brand: "Bullpadel", url: "https://www.padelreference.com/en/bullpadel-padel-rackets/p/bullpadel-xplo-26", image: "https://www.padelreference.com/storage/18680/30Lm6Ecn7QK1FbiM34UGgUBjYjX5f5-metaQlVMTFBBREVMWFBMTzIwMjZNQVJUSU5ESU5FTk5PX1BhbGFfMV85NjB4OTYwX2Nyb3BfY2VudGVyLmpwZy53ZWJw-.webp", price: 214.9, shape: "Diamond", weight: 370, balance: "Head Heavy", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 10, control: 8, comfort: 7, maneuverability: 7, effect: 7, tolerance: 6 } },
+  { name: "Bullpadel Xplo Comfort 2026", brand: "Bullpadel", url: "https://www.padelreference.com/en/raquettes-de-padel/p/bullpadel-xplo-comfort-26", image: "https://www.padelreference.com/storage/18692/zLJkmLJuuw5QqOukWEoaK2ZwwNsIJe-metaQlVMTFBBREVMWFBMT0NNRjIwMjZNQVJUSU5ESU5FTk5PX1BhbGFfMV85NjB4OTYwX2Nyb3BfY2VudGVyLmpwZy53ZWJw-.webp", price: 161.9, shape: "Diamond", weight: 370, balance: "Head Heavy", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 9, control: 8, comfort: 9, maneuverability: 7, effect: 7, tolerance: 8 } },
+  { name: "HEAD Bolt 2026", brand: "HEAD", url: "https://www.padelreference.com/en/padel-rackets/p/head-bolt-2026-rd-bk", image: "https://www.padelreference.com/storage/22558/UDMibuM4rpF5Sn4jvPL8HS6kzaSt9L-metaaGVhZC1yYXF1ZXR0ZS1kZS1wYWRlbC1ib2x0LTIwMjYud2VicA%3D%3D-.webp", price: 76.9, shape: "Teardrop", weight: 360, balance: "Balanced", feel: "Stiff / Power", level: "Intermediate", ratings: { power: 6, control: 6, comfort: 9, maneuverability: 8, effect: 5, tolerance: 8 } },
+  { name: "HEAD Radical Team Light 2026", brand: "HEAD", url: "https://www.padelreference.com/en/padel-rackets/p/head-radical-team-light-2026", image: "https://www.padelreference.com/storage/21794/iWirLoenac5CWjyBaQAT3gL9vC56Aa-metaMjIyMDY2IFJhZGljYWwgVGVhbSBMaWdodCAyMDI2XzIgS29waWUucG5n-.webp", price: 101.9, shape: "Round", weight: 365, balance: "Balanced", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 6, control: 9, comfort: 9, maneuverability: 9, effect: 6, tolerance: 9 } },
+  { name: "HEAD Vibe 2026", brand: "HEAD", url: "https://www.padelreference.com/en/padel-rackets/p/head-vibe-2026-bl-yl", image: "https://www.padelreference.com/storage/22857/u2aOZwep3dT9ESsRuWqtgeJBhtZULY-metaMzI0NTM3LmpwZw%3D%3D-.webp", price: 72.9, shape: "Teardrop", weight: 350, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Beginner", ratings: { power: 7, control: 8, comfort: 8, maneuverability: 9, effect: 5, tolerance: 8 } },
+  { name: "Lacoste L MAX", brand: "Lacoste", url: "https://www.padelreference.com/en/padel-rackets/p/lacoste-l-max", image: "https://www.padelreference.com/storage/26494/413467_1.webp", price: 349.9, shape: "Teardrop", weight: 360, balance: "Balanced", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 9, control: 7, comfort: 7, maneuverability: 7, effect: 7, tolerance: 8 } },
+  { name: "Lacoste L SOFT", brand: "Lacoste", url: "https://www.padelreference.com/en/padel-rackets/p/lacoste-l-soft", image: "https://www.padelreference.com/storage/26488/2_9f06e0d6-3157-4a07-9726-eb523bbdad0f_900x.webp", price: 249.9, shape: "Teardrop", weight: 345, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Intermediate", ratings: { power: 7, control: 9, comfort: 9, maneuverability: 8, effect: 7, tolerance: 8 } },
+  { name: "Lok Be Flow Gen 2 Yellow 2026", brand: "Lok", url: "https://www.padelreference.com/en/raquettes-de-padel/p/lok-be-flow-gen-2-yellow-2026", image: "https://www.padelreference.com/storage/23433/qozPFF1bhZbxYg6BLbdvGazVrvfUVa-metacmFxdWV0dGUtZGUtcGFkZWwtbG9rLWJlLWZsb3ctZ2VuLTItamF1bmUtMjAyNi1mYWNlMS53ZWJw-.webp", price: 89.9, shape: "Round", weight: 365, balance: "Handle Heavy", feel: "Hybrid / Intermediate", level: "Beginner", ratings: { power: 7, control: 8, comfort: 9, maneuverability: 8, effect: 7, tolerance: 9 } },
+  { name: "Lok CARB-ON Flow Gen 2 2026", brand: "Lok", url: "https://www.padelreference.com/en/padel-rackets/p/lok-carb-on-flow-gen-2-2026", image: "https://www.padelreference.com/storage/25164/raquette-de-padel-lok-carbon-flow-gen-2-2026-face.png.webp", price: 224.9, shape: "Round", weight: 360, balance: "Handle Heavy", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 8, control: 9, comfort: 8, maneuverability: 8, effect: 8, tolerance: 8 } },
+  { name: "Lok CARB-ON Hype Gen 2 Franco Dal Bianco 2026", brand: "Lok", url: "https://www.padelreference.com/en/padel-rackets/p/lok-carb-on-hype-2-franco-dal-bianco-2026", image: "https://www.padelreference.com/storage/23387/7AB44caiYfe251t0lpUHESiXGUrAv7-metacmFxdWV0dGUtZGUtcGFkZWwtbG9rLWNhcmJvbi1mcmFuY28tZGFsLWJpYW5jby1nZW4tMi0yMDI2LWZhY2Uud2VicA%3D%3D-.webp", price: 199.9, shape: "Diamond", weight: 370, balance: "Head Heavy", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 9, control: 8, comfort: 7, maneuverability: 6, effect: 7, tolerance: 7 } },
+  { name: "Lok Easy Hype Gen 2 2026", brand: "Lok", url: "https://www.padelreference.com/en/padel-rackets/p/lok-easy-hype-gen-2-2026", image: "https://www.padelreference.com/storage/23400/m5cgoS8wJeIVMzdxWvAPW05tENbEpt-metacmFxdWV0dGUtZGUtcGFkZWwtbG9rLWVhc3ktaHlwZS1nZW4tMi0yMDI2LWZhY2Uud2VicA%3D%3D-.webp", price: 129.9, shape: "Diamond", weight: 370, balance: "Head Heavy", feel: "Hybrid / Intermediate", level: "Intermediate", ratings: { power: 8, control: 8, comfort: 8, maneuverability: 7, effect: 8, tolerance: 8 } },
+  { name: "Lok Jungle Lite 2026", brand: "Lok", url: "https://www.padelreference.com/en/raquettes-de-padel/p/lok-jungle-lite-2026", image: "https://www.padelreference.com/storage/23416/rd7HDjER5U0qNbt9o0ONSXeRJCXdo9-metacmFxdWV0dGUtZGUtcGFkZWwtTG9rLUp1bmdsZS1saXRlLWZhY2Uud2VicA%3D%3D-.webp", price: 119.9, shape: "Diamond", weight: 360, balance: "Head Heavy", feel: "Hybrid / Intermediate", level: "Beginner", ratings: { power: 9, control: 8, comfort: 8, maneuverability: 8, effect: 8, tolerance: 8 } },
+  { name: "Lok Maxx Flow Gen 2 2026", brand: "Lok", url: "https://www.padelreference.com/en/padel-rackets/p/lok-maxx-flow-gen-2-2026", image: "https://www.padelreference.com/storage/23421/l3P6lXTu6hy04SC0EoL0Q3bAVdCBwl-metacmFxdWV0dGUtZGUtcGFkZWwtTG9rLU1heHgtZmxvdy1HZW4tMi1mYWNlMi53ZWJw-.webp", price: 194.9, shape: "Round", weight: 360, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 8, control: 9, comfort: 8, maneuverability: 8, effect: 8, tolerance: 8 } },
+  { name: "NOX AT10 Genius 12K Alum Xtrem Lite 2026", brand: "NOX", url: "https://www.padelreference.com/en/padel-rackets/p/nox-AT10-genius-12K-alum-xtrem-lite-2026", image: "https://www.padelreference.com/storage/19671/g1ubf7eeNA4FQDEXAQOnWWx5Qr9tgN-metaYXQxMC1sdXh1cnktZ2VuaXVzLTEyay1hbHVtLXh0cmVtLWxpdGUtMjAyNi1ieS1hZ3VzdGluLXRhcGlhLXBhdDEwZ2Vua.webp", price: 259.9, shape: "Teardrop", weight: 365, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 8, control: 9, comfort: 7, maneuverability: 7, effect: 8, tolerance: 8 } },
+  { name: "NOX FR Prestige 2 2026", brand: "NOX", url: "https://www.padelreference.com/en/raquettes-de-padel/p/nox-fr-prestige-2-exclusive-2026", image: "https://www.padelreference.com/storage/18715/cLkH0tGsL5tKO99VaQyJSEei8AW8xg-metaMS5wbmc%3D-.webp", price: 169.9, shape: "Teardrop", weight: 365, balance: "Balanced", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 9, control: 9, comfort: 8, maneuverability: 8, effect: 9, tolerance: 7 } },
+  { name: "NOX Ventus Hybrid 12K Lite 2026", brand: "NOX", url: "https://www.padelreference.com/en/padel-rackets/p/nox-ventus-hybrid-12k-lite-2026", image: "https://www.padelreference.com/storage/19723/LvK0iHSTjNTFI77QnQUdOhxWK1TTDB-metadmVudHVzLWh5YnJpZC0xMmstbGl0ZS1wdmVudHVzMTJobC04NDM1Nzc4OTAyNzEzLTIzNTUyNjYuanBn-.webp", price: 179.9, shape: "Teardrop", weight: 365, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 8, control: 9, comfort: 7, maneuverability: 7, effect: 8, tolerance: 7 } },
+  { name: "NOX X-Hero 2026", brand: "NOX", url: "https://www.padelreference.com/en/padel-rackets/p/nox-x-hero-red-2026", image: "https://www.padelreference.com/storage/19654/xdDR3I7p5yAd744k3wVWEci7bbmvDW-metaMSAtIENvcGllLmpwZw%3D%3D-.webp", price: 64.9, shape: "Round", weight: 355, balance: "Handle Heavy", feel: "Flexible / Comfort", level: "Beginner", ratings: { power: 5, control: 8, comfort: 8, maneuverability: 8, effect: 5, tolerance: 8 } },
+  { name: "NOX X-One 2026", brand: "NOX", url: "https://www.padelreference.com/en/padel-rackets/p/nox-x-one-2026", image: "https://www.padelreference.com/storage/25311/x-one-palas-pxone26nox-3552916.webp", price: 79.9, shape: "Round", weight: 355, balance: "Balanced", feel: "Flexible / Comfort", level: "Beginner", ratings: { power: 7, control: 9, comfort: 8, maneuverability: 9, effect: 7, tolerance: 9 } },
+  { name: "Oxdog Hyper Pro+ 2.0 2026", brand: "Oxdog", url: "https://www.padelreference.com/en/raquettes-de-padel/p/oxdog-hyper-pro-plus-2-2026", image: "https://www.padelreference.com/storage/21489/L1UWu7KG6B9V4BKdR20GymboKnACFx-metaMS5wbmc%3D-.webp", price: 319.9, shape: "Teardrop", weight: 370, balance: "Balanced", feel: "Stiff / Power", level: "Intermediate", ratings: { power: 9, control: 8, comfort: 7, maneuverability: 8, effect: 9, tolerance: 9 } },
+  { name: "Oxdog Pure Court 2026", brand: "Oxdog", url: "https://www.padelreference.com/en/palas-de-padel/p/oxdog-pure-court-2026", image: "https://www.padelreference.com/storage/21625/lCzT1ca4jVkLvRaCZdVmgDlNBqIwMG-metaMS5wbmc%3D-.webp", price: 149.9, shape: "Teardrop", weight: 365, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Intermediate", ratings: { power: 7, control: 8, comfort: 8, maneuverability: 7, effect: 8, tolerance: 8 } },
+  { name: "Oxdog Pure Tour X 2026", brand: "Oxdog", url: "https://www.padelreference.com/en/padel-rackets/p/oxdog-pure-tour-x-2026", image: "https://www.padelreference.com/storage/21605/whloVBY9ZAtJ5crw4NpT0Fovo5X4MN-metaMS5wbmc%3D-.webp", price: 249.9, shape: "Round", weight: 365, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Intermediate", ratings: { power: 6, control: 7, comfort: 8, maneuverability: 7, effect: 6, tolerance: 7 } },
+  { name: "Oxdog Ultimate NXT-GEN 2026", brand: "Oxdog", url: "https://www.padelreference.com/en/padel-rackets/p/oxdog-ultimate-nxt-gen-2026", image: "https://www.padelreference.com/storage/21436/RJzZxn0cLhcQFnSNlydfjv3kcWC09n-metaMS5wbmc%3D-.webp", price: 179.9, shape: "Diamond", weight: 345, balance: "Balanced", feel: "Flexible / Comfort", level: "Intermediate", ratings: { power: 9, control: 9, comfort: 7, maneuverability: 8, effect: 8, tolerance: 7 } },
+  { name: "Oxdog Ultimate Pro + 2026", brand: "Oxdog", url: "https://www.padelreference.com/en/padel-rackets/p/oxdog-ultimate-pro-plus-2026%20", image: "https://www.padelreference.com/storage/21239/iqkMgO1S8rlCU7uaBgSDQ6cWoPw9T7-metaMS5wbmc%3D-.webp", price: 339.9, shape: "Diamond", weight: 369, balance: "Head Heavy", feel: "Stiff / Power", level: "Intermediate", ratings: { power: 9, control: 7, comfort: 7, maneuverability: 7, effect: 9, tolerance: 6 } },
+  { name: "Oxdog Ultimate Pro Smash 2026", brand: "Oxdog", url: "https://www.padelreference.com/en/padel-rackets/p/ultimate-pro-smash-2026", image: "https://www.padelreference.com/storage/21402/x5pB6N68DRgEg6kqcxzlb1j42G6bbK-metaMS5wbmc%3D-.webp", price: 329.9, shape: "Diamond", weight: 370, balance: "Head Heavy", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 10, control: 8, comfort: 8, maneuverability: 7, effect: 9, tolerance: 7 } },
+  { name: "Oxdog Ultimate Tour X 2026", brand: "Oxdog", url: "https://www.padelreference.com/en/padel-rackets/p/oxdog-ultimate-tour-x-2026", image: "https://www.padelreference.com/storage/21418/aLcbDsv9RDjkL1KKTZAIBP7zHLPGWH-metaMS5wbmc%3D-.webp", price: 259.9, shape: "Diamond", weight: 355, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Intermediate", ratings: { power: 9, control: 8, comfort: 8, maneuverability: 7, effect: 8, tolerance: 7 } },
+  { name: "Pallap Evoforce Brightstar 2026", brand: "Pallap", url: "https://www.padelreference.com/en/palas-de-padel/p/pallap-evoforce-brightstar-2026", image: "https://www.padelreference.com/storage/25203/raquette-de-padel-pallap-evoforce-brightstar-2026-face.webp", price: 219.9, shape: "Teardrop", weight: 355, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 8, control: 9, comfort: 8, maneuverability: 7, effect: 8, tolerance: 7 } },
+  { name: "Pallap Evoforce Dark Star 2026", brand: "Pallap", url: "https://www.padelreference.com/en/palas-de-padel/p/pallap-evoforce-dark-star-2026", image: "https://www.padelreference.com/storage/25005/EVOFORCE_DARK_STAR_A.webp", price: 219.9, shape: "Teardrop", weight: 365, balance: "Balanced", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 8, control: 9, comfort: 8, maneuverability: 7, effect: 8, tolerance: 7 } },
+  { name: "Pallap Evoforce Elite 2026", brand: "Pallap", url: "https://www.padelreference.com/en/padel-rackets/p/pallap-evoforce-elite-2026", image: "https://www.padelreference.com/storage/25199/raquette-de-padel-pallap-evoforce-elite-2026-face.png.webp", price: 238.9, shape: "Teardrop", weight: 360, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 8, control: 8, comfort: 8, maneuverability: 7, effect: 8, tolerance: 7 } },
+  { name: "Pallap Evoforce Team Blue 2026", brand: "Pallap", url: "https://www.padelreference.com/en/padel-rackets/p/pallap-evoforce-team-blue-2026", image: "https://www.padelreference.com/storage/25013/EVOFORCE_TEAM_A.webp", price: 179.9, shape: "Teardrop", weight: 350, balance: "Handle Heavy", feel: "Hybrid / Intermediate", level: "Intermediate", ratings: { power: 7, control: 9, comfort: 8, maneuverability: 7, effect: 8, tolerance: 7 } },
+  { name: "Siux Astra Go Hybrid 2026", brand: "Siux", url: "https://www.padelreference.com/en/siux-padel-rackets/p/siux-astra-go-hydrid-2026", image: "https://www.padelreference.com/storage/21854/pjxKWanpEnZuUr3GD44KXmDL3XrMkG-metaMS5qcGc%3D-.webp", price: 84.9, shape: "Teardrop", weight: 360, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Intermediate", ratings: { power: 8, control: 8, comfort: 8, maneuverability: 8, effect: 6, tolerance: 6 } },
+  { name: "Siux Astra Go Hybrid Air 2026", brand: "Siux", url: "https://www.padelreference.com/en/padelschlager-siux/p/siux-astra-go-hybrid-air-2026", image: "https://www.padelreference.com/storage/21845/HZOrBLrUubVclXTdEK21g9Ev65KNPs-metaMS5qcGc%3D-.webp", price: 84.9, shape: "Teardrop", weight: 360, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Intermediate", ratings: { power: 7, control: 7, comfort: 8, maneuverability: 8, effect: 6, tolerance: 6 } },
+  { name: "Siux Beat Play Hybrid Air 2026", brand: "Siux", url: "https://www.padelreference.com/en/all-padel-rackets-for-women/p/siux-beat-play-hybrid-air-2026", image: "https://www.padelreference.com/storage/20777/sME9OQq48rYaXEoh4nDAuSfcLWTFp4-metaMS5wbmc%3D-.webp", price: 54.9, shape: "Teardrop", weight: 350, balance: "Balanced", feel: "Flexible / Comfort", level: "Beginner", ratings: { power: 5, control: 7, comfort: 7, maneuverability: 7, effect: 5, tolerance: 8 } },
+  { name: "Siux Diablo Pro 2026", brand: "Siux", url: "https://www.padelreference.com/en/raquettes-de-padel/p/siux-diablo-pro-2026-night-blue", image: "https://www.padelreference.com/storage/19039/o3ia85BKMjU5NcC6f4YzR6dBo7rTVW-metaMS5wbmc%3D-.webp", price: 199.9, shape: "Teardrop", weight: 367.5, balance: "Balanced", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 8, control: 9, comfort: 7, maneuverability: 6, effect: 5, tolerance: 7 } },
+  { name: "Siux Electra Stupa Pro 2026", brand: "Siux", url: "https://www.padelreference.com/en/padel-rackets/p/siux-electra-stupa-pro-2026-fire-red", image: "https://www.padelreference.com/storage/19048/dVM8oX8Cpz07Mk23T1YzQelTvODK37-metaMS5wbmc%3D-.webp", price: 189.9, shape: "Teardrop", weight: 362.5, balance: "Balanced", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 8, control: 9, comfort: 7, maneuverability: 7, effect: 9, tolerance: 7 } },
+  { name: "Siux Fenix Pro 2026", brand: "Siux", url: "https://www.padelreference.com/en/padelschlager/p/siux-fenix-pro-2026-glow-purple", image: "https://www.padelreference.com/storage/19064/J43uxosr4Po1CcIvdbjiWAaELxhmRs-metaMS5wbmc%3D-.webp", price: 199.9, shape: "Diamond", weight: 367.5, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 10, control: 7, comfort: 7, maneuverability: 7, effect: 7, tolerance: 7 } },
+  { name: "Siux Pegasus Pro 2026", brand: "Siux", url: "https://www.padelreference.com/en/padel-rackets/p/siux-pegasus-pro-2026-orange-lava", image: "https://www.padelreference.com/storage/19165/HW1tglRnEdtCepmGgFy9VtPRyhwsu1-metaMS5wbmc%3D-.webp", price: 199.9, shape: "Teardrop", weight: 362.5, balance: "Head Heavy", feel: "Hybrid / Intermediate", level: "Intermediate", ratings: { power: 9, control: 7, comfort: 7, maneuverability: 6, effect: 5, tolerance: 7 } },
+  { name: "Siux Trilogy Pro 2026", brand: "Siux", url: "https://www.padelreference.com/en/raquettes-de-padel/p/siux-trilogy-pro-ash-green-2026", image: "https://www.padelreference.com/storage/18955/USE1nv6TJdxR06XaXlN4fy81t3sq6x-metaMS5wbmc%3D-.webp", price: 174.9, shape: "Round", weight: 362.5, balance: "Handle Heavy", feel: "Hybrid / Intermediate", level: "Advanced to Expert", ratings: { power: 7, control: 10, comfort: 8, maneuverability: 8, effect: 7, tolerance: 8 } },
+  { name: "Siux Valkiria Pro 2026", brand: "Siux", url: "https://www.padelreference.com/en/padel-rackets/p/siux-valkiria-pro-2026", image: "https://www.padelreference.com/storage/20743/0lLqmHrRxFvoLBAZdHTipcV8gWwMvT-metaUmFxdWV0dGUtZGUtcGFkZWwtU2l1eC12YWxraXJpYS1wcm8tMjAyNi1mYWNlLnBuZy53ZWJw-.webp", price: 239.9, shape: "Teardrop", weight: 350, balance: "Balanced", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 7, control: 8, comfort: 7, maneuverability: 9, effect: 5, tolerance: 7 } },
+  { name: "Tecnifibre Curva Soft Jules Marie 2026", brand: "Tecnifibre", url: "https://www.padelreference.com/en/palas-de-padel/p/Jules-Marie-Tecnifibre-Curva-Soft-2026", image: "https://www.padelreference.com/storage/20308/jl8qRxXFXXKPauQoKbL8gsPuNqoXWv-metaQ2FwdHVyZSBk4oCZZcyBY3JhbiAyMDI1LTEwLTMwIGHMgCAxMS40MC40OC5wbmc%3D-.webp", price: 119, shape: "Teardrop", weight: 360, balance: "Balanced", feel: "Flexible / Comfort", level: "Intermediate", ratings: { power: 7, control: 8, comfort: 9, maneuverability: 9, effect: 7, tolerance: 8 } },
+  { name: "Wilson Blade LS V4 2026", brand: "Wilson", url: "https://www.padelreference.com/en/padel-rackets/p/wilson-blade-ls-v4-2026-green", image: "https://www.padelreference.com/storage/25469/Raquette-de-padel-wilson-blade-ls-vert-2026-Face.png.webp", price: 119.9, shape: "Teardrop", weight: 360, balance: "Balanced", feel: "Flexible / Comfort", level: "Advanced to Expert", ratings: { power: 7, control: 8, comfort: 8, maneuverability: 8, effect: 8, tolerance: 9 } },
+  { name: "Wilson Defy LS V1 SE 2026", brand: "Wilson", url: "https://www.padelreference.com/en/padel-rackets/p/wilson-defy-ls-v1-special-edition-20261", image: "https://www.padelreference.com/storage/25159/wilson-defy-ls-v1-se-2026.webp", price: 179.9, shape: "Diamond", weight: 355, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 9, control: 7, comfort: 7, maneuverability: 7, effect: 9, tolerance: 8 } },
+  { name: "Wilson Defy Pro V1 SE 2026", brand: "Wilson", url: "https://www.padelreference.com/en/padel-rackets/p/wilson-defy-pro-v1-se-2026", image: "https://www.padelreference.com/storage/25156/wilson-defy-pro-v1-se-2026.webp", price: 239.9, shape: "Diamond", weight: 368, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 10, control: 8, comfort: 8, maneuverability: 9, effect: 9, tolerance: 8 } },
+  { name: "Wilson Defy V1 SE 2026", brand: "Wilson", url: "https://www.padelreference.com/en/padel-rackets/p/wilson-defy-v1-se-2026", image: "https://www.padelreference.com/storage/25153/wilson-defy-v1-se-2026.webp", price: 199.9, shape: "Diamond", weight: 365, balance: "Head Heavy", feel: "Stiff / Power", level: "Advanced to Expert", ratings: { power: 9, control: 8, comfort: 7, maneuverability: 8, effect: 9, tolerance: 7 } }
 ];
 
 const BALANCE_MAP = { "Handle Heavy": "Low", "Balanced": "Medium", "Head Heavy": "High" };
@@ -206,6 +323,8 @@ function normalizeRacket(raw) {
     feel: raw.feel,
     hardness: FEEL_HARDNESS[raw.feel],
     level,
+    season: +(raw.name.match(/\b20\d\d\b/) || [0])[0],
+    retired: !!raw.retired,
     power: r.power,
     control: r.control,
     comfort: r.comfort,
@@ -219,11 +338,41 @@ function normalizeRacket(raw) {
   };
 }
 
-const RACKETS = PADELREFERENCE_DATA.map(normalizeRacket);
+const ALL_RACKETS = PADELREFERENCE_DATA.map(normalizeRacket);
+const RACKETS = ALL_RACKETS.filter(r => !r.retired);
+const NEWEST_SEASON = Math.max(...RACKETS.map(r => r.season));
+
+// Month the prices, links and ratings were last checked against the shop
+const DATA_DATE = { de: "Dezember 2026", en: "December 2026" };
+
+// The shop's ratings sit close together (mostly 7 to 9) and some models are rated high on everything.
+// Scoring on the raw numbers therefore recommended the same few rackets to almost everybody.
+// `fit` holds the share of the catalogue a rating beats (0 to 1), minus part of the racket's overall
+// level, so it describes what a racket is good at rather than how high its total is.
+// The raw ratings stay untouched and are what the pages show.
+const FIT_STATS = ["power", "control", "comfort", "maneuver", "effect", "forgiveness"];
+const FIT_LEVEL_DISCOUNT = 0.5;
+
+function addFitValues(rackets) {
+  const shareOf = stat => {
+    const values = rackets.map(r => r[stat]);
+    return value => (values.filter(v => v < value).length + values.filter(v => v === value).length / 2) / values.length;
+  };
+  FIT_STATS.forEach(stat => {
+    const share = shareOf(stat);
+    rackets.forEach(racket => { (racket.fit = racket.fit || {})[stat] = share(racket[stat]); });
+  });
+  rackets.forEach(({ fit }) => {
+    const overall = FIT_STATS.reduce((sum, stat) => sum + fit[stat], 0) / FIT_STATS.length;
+    FIT_STATS.forEach(stat => { fit[stat] -= FIT_LEVEL_DISCOUNT * (overall - 0.5); });
+  });
+}
+
+addFitValues(RACKETS);
 
 function findRacketByName(name) {
   const needle = String(name || "").trim().toLowerCase();
-  return needle ? RACKETS.find(r => r.name.toLowerCase() === needle) : undefined;
+  return needle ? ALL_RACKETS.find(r => r.name.toLowerCase() === needle) : undefined;
 }
 
 // Accepts an exact name, or a partial query that matches exactly one racket
@@ -231,10 +380,18 @@ function findRacketByName(name) {
 function matchRacketQuery(query) {
   const exact = findRacketByName(query);
   if (exact) return exact;
-  const needle = String(query || "").trim().toLowerCase();
-  if (needle.length < 3) return undefined;
-  const partial = RACKETS.filter(r => r.name.toLowerCase().includes(needle));
+  if (String(query || "").trim().length < 3) return undefined;
+  const partial = searchRackets(ALL_RACKETS, query);
   return partial.length === 1 ? partial[0] : undefined;
+}
+
+// Every word of the query has to appear, in any order: "vertex 2027" finds "Bullpadel Vertex 05 2027"
+function searchRackets(rackets, query) {
+  const words = String(query || "").toLowerCase().split(/\s+/).filter(Boolean);
+  return rackets.filter(r => {
+    const text = `${r.name} ${r.brand}`.toLowerCase();
+    return words.every(word => text.includes(word));
+  });
 }
 
 const BALANCE_ORDER = { Low: 0, Medium: 1, High: 2 };
@@ -286,13 +443,13 @@ const UI = {
     "results.quickLabel": "Quick-Analyse",
     "results.proLabel": "Pro-Analyse",
     "results.title": "Dein Match",
-    "results.desc": n => `Auf Basis deiner Antworten haben wir dein Profil gegen ${n} Modelle im Finder bewertet.`,
+    "results.desc": n => `Dein Profil im Vergleich mit allen ${n} Schlägern im Finder.`,
     "results.control": "Kontrolle",
     "results.power": "Power",
     "results.forgiveness": "Fehlertoleranz",
     "results.comfort": "Komfort",
-    "analysis.title": "Deine Profil-Analyse",
-    "analysis.desc": "Dein Spielprofil (hell) im Vergleich zu den Eigenschaften deines Top-Matches (gestrichelt).",
+    "analysis.title": "Dein Profil und dein Match",
+    "analysis.desc": "Hell: was du dir wünschst. Gestrichelt: was dein Top-Match kann.",
     "analysis.legendUser": "Dein Profil",
     "radar.control": "Kontrolle",
     "radar.power": "Power",
@@ -309,13 +466,12 @@ const UI = {
     "stat.weight": "Gewicht",
     "card.rank": n => n === 1 ? "Top-Match" : `Platz ${n}`,
     "card.priceLabel": "Preis",
-    "card.priceText": price => `Shop-Preis <b>${price} €</b> (Stand: September 2026). Preise können sich ändern — bitte vor dem Kauf im Shop prüfen.`,
-    "card.overBudget": " <b>Liegt über deinem Budget</b> — im Finder gibt es nicht genug passende Modelle in deiner Preisklasse.",
+    "card.priceText": `Stand: ${DATA_DATE.de}. Preise können sich ändern.`,
+    "card.overBudget": "Liegt über deinem Budget: In deiner Preisklasse gibt es nicht genug passende Modelle.",
     "card.buy": "Im Shop ansehen ↗",
     "card.moreShops": "Preise vergleichen:",
     "card.source": "Testwerte &amp; Daten: padelreference.com",
-    "card.noImage": "Kein Bild verfügbar",
-    "notice": n => `<b>Hinweis:</b> Alle ${n} Schläger, ihre Specs, Testwerte (Power, Kontrolle, Komfort, Handling, Effet, Fehlertoleranz), Preise und Links stammen von padelreference.com (Stand: September 2026). Die Werte für Netzspiel und Defensive leiten wir daraus ab. Preise und Verfügbarkeit können sich ändern. Die zusätzlichen Links zu idealo.de, Padel-Point.de und Tennis-Point.de sind automatische Shop-Suchen nach dem Modellnamen, keine geprüften Produktseiten — bitte das gefundene Angebot vor dem Kauf mit dem Modell abgleichen.`,
+    "notice": n => `<b>Hinweis:</b> Alle ${n} Schläger, ihre Specs, Testwerte (Power, Kontrolle, Komfort, Handling, Effet, Fehlertoleranz), Preise und Links stammen von padelreference.com (Stand: ${DATA_DATE.de}). Die Werte für Netzspiel und Defensive leiten wir daraus ab. Preise und Verfügbarkeit können sich ändern. Die zusätzlichen Links zu idealo.de, Padel-Point.de und Tennis-Point.de sind automatische Shop-Suchen nach dem Modellnamen, keine geprüften Produktseiten — bitte das gefundene Angebot vor dem Kauf mit dem Modell abgleichen.`,
     "restart": "Test erneut starten",
     "and": "und",
     "reasonFallback": "Dieser Schläger erzielt über alle deine Antworten hinweg die beste Gesamtbewertung.",
@@ -373,7 +529,7 @@ const UI = {
     "confidence.clearNoNum": "Klarer Favorit — Platz 1 passt spürbar besser als Platz 2.",
 
     "share.title": "Ergebnis teilen",
-    "share.desc": "Der Link öffnet dein Ergebnis exakt so, wie du es siehst — inklusive aller drei Schläger.",
+    "share.desc": "Der Link öffnet dein Ergebnis mit allen drei Schlägern. Nach einem Update der Schläger-Daten kann es sich leicht ändern.",
     "share.button": "Teilen",
     "share.copyLink": "Link kopieren",
     "share.copiedLink": "Link kopiert",
@@ -384,14 +540,12 @@ const UI = {
     "share.native": "Mein Padel Racket Fit",
 
     "history.title": "Dein Fortschritt",
-    "history.desc": "Frühere Testergebnisse auf diesem Gerät.",
     "history.vsLast": date => `Im Vergleich zu deinem Test vom ${date}:`,
     "history.sameTop": "Gleiches Top-Match wie letztes Mal.",
     "history.newTop": (from, to) => `Neues Top-Match: ${from} → ${to}.`,
     "history.statChange": (label, from, to) => `${label} ${from} → ${to}`,
     "history.noChange": "Keine Veränderung zu deinem letzten Test.",
     "history.clear": "Verlauf löschen",
-    "history.entry": (date, mode, name, score) => `${date} · ${mode} · ${name} (${score}/100)`,
 
     "partner.badge": "Doppel-Check",
     "partner.title": "Wie passt ihr als Team zusammen?",
@@ -417,7 +571,7 @@ const UI = {
     "browse.link": "Schläger vergleichen",
     "browse.badge": "Schläger-Datenbank",
     "browse.title": n => `Alle ${n} Schläger`,
-    "browse.desc": "Filtere, sortiere und vergleiche bis zu 3 Schläger direkt nebeneinander — ganz ohne Quiz.",
+    "browse.desc": "Suchen, filtern, Details ansehen und bis zu 3 Schläger direkt nebeneinander vergleichen.",
     "browse.searchPlaceholder": "Modell oder Marke suchen…",
     "browse.filterShape": "Kopfform",
     "browse.filterBrand": "Marke",
@@ -434,7 +588,6 @@ const UI = {
     "browse.compareRemove": "− Entfernen",
     "browse.compareFull": "Max. 3 ausgewählt",
     "browse.compareBarText": n => `${n} von 3 zum Vergleich ausgewählt`,
-    "browse.compareButton": "Vergleichen",
     "browse.compareTitle": "Vergleich",
     "browse.compareClear": "Auswahl leeren",
     "browse.noResults": "Keine Schläger gefunden — Filter anpassen.",
@@ -460,10 +613,10 @@ const UI = {
     "current.badge": "Upgrade-Check",
     "current.title": "Welchen Schläger spielst du gerade?",
     "current.desc": "Wähle dein aktuelles Modell aus der Liste — wir zeigen dir, was sich mit deinem Top-Match konkret verbessern würde.",
-    "current.placeholder": "Aktuellen Schläger eingeben…",
+    "current.placeholder": "Modell eingeben, z. B. Vertex oder AT10",
     "current.vsTop": name => `Dein aktueller Schläger → ${name}`,
     "current.priceDiff": diff => `Preisunterschied zum Top-Match: ${diff}.`,
-    "current.notFound": "Modell nicht in der Datenbank — bitte einen Namen aus der Vorschlagsliste wählen.",
+    "current.notFound": "Modell nicht gefunden. Bitte aus den Vorschlägen wählen oder überspringen.",
     "browse.yourScore": "Für dein Profil",
     "browse.yourScoreHint": "Persönlicher Score auf Basis deines Tests",
 
@@ -472,12 +625,13 @@ const UI = {
     "hero.statRackets": "Schläger",
     "hero.statBrands": "Marken",
     "hero.statMatches": "mögliche Ergebnis-Profile",
-    "bd.title": "Warum dieser Score?",
-    "bd.desc": n => `Wo dein Top-Match gegenüber dem Durchschnitt aller ${n} Modelle Punkte holt oder verliert.`,
+    "bd.title": "So kommt der Score zustande",
+    "bd.desc": n => `50 Punkte hätte ein durchschnittlicher Schläger für dein Profil (Mittel aus ${n} Modellen). Dazu kommen:`,
     "bd.style": "Spielstil & Position",
     "bd.wishes": "Deine Wünsche",
     "bd.level": "Niveau & Entwicklung",
     "bd.health": "Gelenkschonung",
+    "bd.build": "Gewicht & Balance",
     "bd.budget": "Budget",
     "bd.nogo": "No-Gos",
     "bd.nogoOk": "Keine No-Gos verletzt",
@@ -486,6 +640,43 @@ const UI = {
     "card.noGoWarning": (list, count) => `<b>Achtung:</b> verletzt ${count > 1 ? "deine No-Gos" : "dein No-Go"} „${list}“ — es gibt aber kaum Alternativen, die sonst passen.`,
     "results.browseCta": "Schläger vergleichen (mit deinem Score)",
     "results.backToResults": "← Zurück zu deinem Ergebnis",
+    "results.compareTop": "Top 3 vergleichen",
+    "results.share": "Teilen",
+    "results.altTitle": "Zwei starke Alternativen",
+    "results.tipsTitle": "Auch interessant",
+    "tip.cheaper": "Preis-Tipp",
+    "tip.cheaperText": (score, diff) => `${score}/100 und rund ${diff} € günstiger als dein Top-Match.`,
+    "tip.stretch": "Knapp über deinem Budget",
+    "tip.stretchText": (score, diff) => `Würde mit ${score}/100 noch besser passen, liegt aber ${diff} € über deinem Limit.`,
+    "tip.older": "Vorjahresmodell",
+    "tip.olderText": (season, diff) => `Das Modell ${season} hat fast gleiche Testwerte und kostet rund ${diff} € weniger.`,
+    "card.details": "Details",
+    "detail.close": "Schließen",
+    "detail.season": season => `Neu: Saison ${season}`,
+    "detail.shape": "Kopfform",
+    "detail.weight": "Gewicht",
+    "detail.balance": "Balance",
+    "detail.core": "Kern",
+    "detail.level": "Niveau",
+    "detail.similar": "Ähnliche Schläger",
+    "detail.compareAdded": n => `Zum Vergleich hinzugefügt (${n} von 3)`,
+    "detail.compareRemoved": "Aus dem Vergleich entfernt",
+    "home.newTitle": season => `Neu für die Saison ${season}`,
+    "home.newAll": n => `Alle ${n} Neuheiten ansehen`,
+    "home.resumeQuiz": (step, total) => `Test fortsetzen (Frage ${step} von ${total})`,
+    "home.lastResult": name => `Letztes Ergebnis ansehen: ${name}`,
+    "browse.filterSeason": "Saison",
+    "browse.allSeasons": "Alle Saisons",
+    "browse.season": year => `Saison ${year}`,
+    "browse.olderSeasons": "Älter / ohne Jahr",
+    "browse.filterPrice": "Preis",
+    "browse.allPrices": "Jeder Preis",
+    "browse.maxPrice": price => `Bis ${price}`,
+    "browse.sortNewest": "Neueste zuerst",
+    "browse.sortComfort": "Komfort",
+    "browse.sortForgiveness": "Fehlertoleranz",
+    "browse.reset": "Filter zurücksetzen",
+    "browse.more": n => `Mehr anzeigen (noch ${n})`,
     "browse.compareJump": "Vergleich ansehen ↓",
     "radar.aria": "Netzdiagramm: Kontrolle, Power, Sweet Spot, Komfort, Netzspiel, Defensive",
     "refine.aria": label => `Gewichtung ${label}`,
@@ -539,13 +730,13 @@ const UI = {
     "results.quickLabel": "Quick analysis",
     "results.proLabel": "Pro analysis",
     "results.title": "Your match",
-    "results.desc": n => `Based on your answers, we scored your profile against ${n} models in the finder.`,
+    "results.desc": n => `Your profile compared with all ${n} rackets in the finder.`,
     "results.control": "Control",
     "results.power": "Power",
     "results.forgiveness": "Forgiveness",
     "results.comfort": "Comfort",
-    "analysis.title": "Your Profile Analysis",
-    "analysis.desc": "Your playing profile (bright) compared to your top match's stats (dashed).",
+    "analysis.title": "Your profile and your match",
+    "analysis.desc": "Solid: what you asked for. Dashed: what your top match delivers.",
     "analysis.legendUser": "Your profile",
     "radar.control": "Control",
     "radar.power": "Power",
@@ -562,13 +753,12 @@ const UI = {
     "stat.weight": "Weight",
     "card.rank": n => n === 1 ? "Top match" : `Rank ${n}`,
     "card.priceLabel": "Price",
-    "card.priceText": price => `Shop price <b>€${price}</b> (as of September 2026). Prices can change — please check the shop before buying.`,
-    "card.overBudget": " <b>Above your budget</b> — the finder doesn't have enough matching models in your price range.",
+    "card.priceText": `As of ${DATA_DATE.en}. Prices can change.`,
+    "card.overBudget": "Above your budget: there aren't enough matching models in your price range.",
     "card.buy": "View in shop ↗",
     "card.moreShops": "Compare prices:",
     "card.source": "Test scores &amp; data: padelreference.com",
-    "card.noImage": "No image available",
-    "notice": n => `<b>Note:</b> All ${n} rackets, their specs, test scores (power, control, comfort, handling, spin, forgiveness), prices and links come from padelreference.com (as of September 2026). Net play and defense values are derived from those scores. Prices and availability can change. The extra links to idealo.de, Padel-Point.de and Tennis-Point.de are automatic shop searches by model name, not verified product pages — please check the listing matches the model before buying.`,
+    "notice": n => `<b>Note:</b> All ${n} rackets, their specs, test scores (power, control, comfort, handling, spin, forgiveness), prices and links come from padelreference.com (as of ${DATA_DATE.en}). Net play and defense values are derived from those scores. Prices and availability can change. The extra links to idealo.de, Padel-Point.de and Tennis-Point.de are automatic shop searches by model name, not verified product pages — please check the listing matches the model before buying.`,
     "restart": "Restart test",
     "and": "and",
     "reasonFallback": "This racket scores best overall across all your answers.",
@@ -626,7 +816,7 @@ const UI = {
     "confidence.clearNoNum": "Clear favorite — #1 fits noticeably better than #2.",
 
     "share.title": "Share result",
-    "share.desc": "The link opens your result exactly as you see it — including all three rackets.",
+    "share.desc": "The link opens your result with all three rackets. It can shift slightly after a racket data update.",
     "share.button": "Share",
     "share.copyLink": "Copy link",
     "share.copiedLink": "Link copied",
@@ -637,14 +827,12 @@ const UI = {
     "share.native": "My Padel Racket Fit",
 
     "history.title": "Your progress",
-    "history.desc": "Previous test results on this device.",
     "history.vsLast": date => `Compared to your test on ${date}:`,
     "history.sameTop": "Same top match as last time.",
     "history.newTop": (from, to) => `New top match: ${from} → ${to}.`,
     "history.statChange": (label, from, to) => `${label} ${from} → ${to}`,
     "history.noChange": "No change since your last test.",
     "history.clear": "Clear history",
-    "history.entry": (date, mode, name, score) => `${date} · ${mode} · ${name} (${score}/100)`,
 
     "partner.badge": "Doubles check",
     "partner.title": "How well do you match as a team?",
@@ -670,7 +858,7 @@ const UI = {
     "browse.link": "Compare rackets",
     "browse.badge": "Racket database",
     "browse.title": n => `All ${n} rackets`,
-    "browse.desc": "Filter, sort and compare up to 3 rackets side by side — no quiz required.",
+    "browse.desc": "Search, filter, open the details and compare up to 3 rackets side by side.",
     "browse.searchPlaceholder": "Search model or brand…",
     "browse.filterShape": "Shape",
     "browse.filterBrand": "Brand",
@@ -687,7 +875,6 @@ const UI = {
     "browse.compareRemove": "− Remove",
     "browse.compareFull": "Max. 3 selected",
     "browse.compareBarText": n => `${n} of 3 selected to compare`,
-    "browse.compareButton": "Compare",
     "browse.compareTitle": "Comparison",
     "browse.compareClear": "Clear selection",
     "browse.noResults": "No rackets found — adjust your filters.",
@@ -713,10 +900,10 @@ const UI = {
     "current.badge": "Upgrade check",
     "current.title": "Which racket do you play right now?",
     "current.desc": "Pick your current model from the list — we'll show you exactly what would improve with your top match.",
-    "current.placeholder": "Enter your current racket…",
+    "current.placeholder": "Type a model, e.g. Vertex or AT10",
     "current.vsTop": name => `Your current racket → ${name}`,
     "current.priceDiff": diff => `Price difference to your top match: ${diff}.`,
-    "current.notFound": "Model not in the database — please pick a name from the suggestion list.",
+    "current.notFound": "Model not found. Please pick one from the suggestions or skip.",
     "browse.yourScore": "For your profile",
     "browse.yourScoreHint": "Personal score based on your test",
 
@@ -725,12 +912,13 @@ const UI = {
     "hero.statRackets": "rackets",
     "hero.statBrands": "brands",
     "hero.statMatches": "possible result profiles",
-    "bd.title": "Why this score?",
-    "bd.desc": n => `Where your top match gains or loses points compared to the average of all ${n} models.`,
+    "bd.title": "How the score adds up",
+    "bd.desc": n => `An average racket would score 50 for your profile (mean of ${n} models). On top of that:`,
     "bd.style": "Style & position",
     "bd.wishes": "Your wishes",
     "bd.level": "Level & development",
     "bd.health": "Joint friendliness",
+    "bd.build": "Weight & balance",
     "bd.budget": "Budget",
     "bd.nogo": "No-gos",
     "bd.nogoOk": "No-gos respected",
@@ -739,6 +927,43 @@ const UI = {
     "card.noGoWarning": (list, count) => `<b>Heads-up:</b> breaks your ${count > 1 ? "no-gos" : "no-go"} "${list}" — but hardly any alternatives fit otherwise.`,
     "results.browseCta": "Compare rackets (with your score)",
     "results.backToResults": "← Back to your result",
+    "results.compareTop": "Compare top 3",
+    "results.share": "Share",
+    "results.altTitle": "Two strong alternatives",
+    "results.tipsTitle": "Also worth a look",
+    "tip.cheaper": "Value pick",
+    "tip.cheaperText": (score, diff) => `${score}/100 and about €${diff} cheaper than your top match.`,
+    "tip.stretch": "Just above your budget",
+    "tip.stretchText": (score, diff) => `Would fit even better at ${score}/100, but costs €${diff} more than your limit.`,
+    "tip.older": "Previous season",
+    "tip.olderText": (season, diff) => `The ${season} model has almost the same ratings and costs about €${diff} less.`,
+    "card.details": "Details",
+    "detail.close": "Close",
+    "detail.season": season => `New: ${season} season`,
+    "detail.shape": "Shape",
+    "detail.weight": "Weight",
+    "detail.balance": "Balance",
+    "detail.core": "Core",
+    "detail.level": "Level",
+    "detail.similar": "Similar rackets",
+    "detail.compareAdded": n => `Added to comparison (${n} of 3)`,
+    "detail.compareRemoved": "Removed from comparison",
+    "home.newTitle": season => `New for the ${season} season`,
+    "home.newAll": n => `See all ${n} new models`,
+    "home.resumeQuiz": (step, total) => `Continue test (question ${step} of ${total})`,
+    "home.lastResult": name => `View last result: ${name}`,
+    "browse.filterSeason": "Season",
+    "browse.allSeasons": "All seasons",
+    "browse.season": year => `${year} season`,
+    "browse.olderSeasons": "Older / no year",
+    "browse.filterPrice": "Price",
+    "browse.allPrices": "Any price",
+    "browse.maxPrice": price => `Up to ${price}`,
+    "browse.sortNewest": "Newest first",
+    "browse.sortComfort": "Comfort",
+    "browse.sortForgiveness": "Forgiveness",
+    "browse.reset": "Reset filters",
+    "browse.more": n => `Show more (${n} left)`,
     "browse.compareJump": "View comparison ↓",
     "radar.aria": "Radar chart: control, power, sweet spot, comfort, net play, defense",
     "refine.aria": label => `Weighting ${label}`,
@@ -879,8 +1104,6 @@ function questionText(id) {
   return QUESTION_TEXT[LANG][id];
 }
 
-const SCORE_DIVISORS = { quick: 3.6, pro: 4.0 };
-
 const RACKET_ICON = `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="racket-icon" aria-hidden="true">
   <ellipse cx="12" cy="9" rx="7" ry="8" stroke="currentColor" stroke-width="1.6"/>
   <line x1="12" y1="17" x2="12" y2="23" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
@@ -929,6 +1152,8 @@ function setLang(lang) {
   getElement("langToggle").textContent = lang === "de" ? "EN" : "DE";
   renderHeroStats(false);
   renderHeroFeature();
+  renderHomeNew();
+  renderResume();
   applyStaticTranslations();
   if (!getElement("quiz").classList.contains("hidden")) {
     const range = getElement("range");
@@ -998,6 +1223,8 @@ let resultsNeedRerender = false;
 
 function showScreen(screen) {
   document.querySelector(".hero").classList.toggle("hidden", screen !== "hero");
+  getElement("homeNew").classList.toggle("hidden", screen !== "hero");
+  if (screen === "hero") renderResume();
   Object.keys(SCREEN_IDS).forEach(name => getElement(SCREEN_IDS[name]).classList.toggle("hidden", name !== screen));
 }
 
@@ -1006,6 +1233,11 @@ function pushScreen(screen) {
 }
 
 window.addEventListener("popstate", event => {
+  const dialog = getElement("racketDialog");
+  if (dialog.open) {
+    dialog.close();
+    return;
+  }
   const screen = (event.state && event.state.screen) || "hero";
   const browseOpen = !getElement("browseSection").classList.contains("hidden");
   if (screen === "browse") {
@@ -1029,11 +1261,63 @@ window.addEventListener("popstate", event => {
   }
 });
 
-function startTest(mode) {
+const questionsFor = mode => (mode === "pro" ? QUICK_QUESTION_DEFS.concat(PRO_EXTRA_QUESTION_DEFS) : QUICK_QUESTION_DEFS);
+
+// --- Saved state: an unfinished quiz and the last result survive a reload or a closed tab ---
+
+const DRAFT_KEY = "padelFinderDraft";
+const LAST_KEY = "padelFinderLast";
+const DRAFT_MAX_AGE = 14 * 24 * 60 * 60 * 1000;
+
+// Storage is untrusted, so everything passes the same checks as a share link
+function loadSaved(key) {
+  try {
+    const raw = JSON.parse(safeGet(key) || "null");
+    if (!raw || typeof raw !== "object") return null;
+    const clean = { m: raw.m === "pro" ? "pro" : "quick", a: sanitizeAnswers(raw.a), r: sanitizeRefine(raw.r), q: Math.max(0, Math.floor(+raw.q) || 0), top: String(raw.top || "") };
+    if (!Object.keys(clean.a).length) return null;
+    if (key === DRAFT_KEY && !(Date.now() - raw.t < DRAFT_MAX_AGE)) return null;
+    return clean;
+  } catch (e) {
+    return null;
+  }
+}
+
+function saveDraft() {
+  if (Object.keys(answers).length) safeSet(DRAFT_KEY, JSON.stringify({ m: testMode, a: answers, q: currentQuestion, t: Date.now() }));
+}
+
+function saveLastResult() {
+  if (isSharedView || !lastResults) return;
+  ownProfile = { m: testMode, a: { ...answers }, r: { ...refineWeights }, top: lastResults.topThree[0].name };
+  safeSet(LAST_KEY, JSON.stringify(ownProfile));
+}
+
+function resumeQuiz() {
+  const draft = loadSaved(DRAFT_KEY);
+  if (!draft) return;
+  startTest(draft.m, draft);
+}
+
+function openLastResult() {
+  if (!ownProfile) return;
+  answers = { ...ownProfile.a };
+  testMode = ownProfile.m;
+  activeQuestions = questionsFor(testMode);
+  refineWeights = { ...ownProfile.r };
+  isSharedView = false;
+  resultsRecorded = true;
+  partnerStage = "idle";
+  showScreen("results");
+  pushScreen("results");
+  showResults();
+}
+
+function startTest(mode, draft) {
   testMode = mode;
-  activeQuestions = mode === "pro" ? QUICK_QUESTION_DEFS.concat(PRO_EXTRA_QUESTION_DEFS) : QUICK_QUESTION_DEFS;
-  currentQuestion = 0;
-  answers = {};
+  activeQuestions = questionsFor(mode);
+  answers = draft ? draft.a : {};
+  currentQuestion = draft ? Math.min(draft.q, getVisibleQuestions().length - 1) : 0;
   resultsRecorded = false;
   isSharedView = false;
   partnerStage = "idle";
@@ -1058,6 +1342,7 @@ function playCardAnimation() {
 let answerLockUntil = 0; // swallows an accidental double tap that would also answer the next question
 
 function renderQuestion(options = {}) {
+  saveDraft();
   const animate = options.animate !== false;
   const questions = getVisibleQuestions();
   const def = questions[currentQuestion];
@@ -1081,8 +1366,8 @@ function renderQuestion(options = {}) {
     html += `<div class="actions">${backButton}<button class="primary" onclick="submitRange()">${t("q.next")}</button></div>`;
   } else if (def.racketSearch) {
     const current = findRacketByName(answers[def.id]);
-    html += `<input type="text" id="racketSearchInput" class="text-input" list="quizRacketList" value="${current ? current.name : ""}" placeholder="${t("current.placeholder")}" aria-label="${t("current.placeholder")}" autocomplete="off">`;
-    html += `<datalist id="quizRacketList">${RACKETS.map(r => `<option value="${r.name}">`).join("")}</datalist>`;
+    html += `<input type="text" id="racketSearchInput" class="text-input" value="${current ? current.name : ""}" placeholder="${t("current.placeholder")}" aria-label="${t("current.placeholder")}" autocomplete="off">`;
+    html += `<div id="racketSuggestions" class="suggestions"></div>`;
     html += `<p class="hint racket-search-status" id="racketSearchStatus"></p>`;
     html += `<div class="actions">${backButton}<button class="secondary" onclick="skipRacketSearch()">${t("q.skip")}</button><button class="primary" id="racketSearchNext" onclick="submitRacketSearch()">${t("q.next")}</button></div>`;
   } else if (def.multi) {
@@ -1122,7 +1407,8 @@ function renderQuestion(options = {}) {
     const update = () => {
       const query = input.value.trim().toLowerCase();
       const match = matchRacketQuery(query);
-      const anyPartial = !query || RACKETS.some(r => r.name.toLowerCase().includes(query));
+      const anyPartial = !query || searchRackets(ALL_RACKETS, query).length > 0;
+      renderSuggestions(input, getElement("racketSuggestions"), update);
       getElement("racketSearchNext").disabled = !match;
       const status = getElement("racketSearchStatus");
       if (match && match.name.toLowerCase() !== query) status.textContent = t("current.matched")(match.name);
@@ -1139,6 +1425,32 @@ function renderQuestion(options = {}) {
     };
   }
 }
+
+// Tappable suggestions with photo, because native datalists are missing or clumsy on phones
+function renderSuggestions(input, container, onPick) {
+  const query = input.value.trim();
+  const matches = query.length >= 2 && !findRacketByName(query) ? searchRackets(ALL_RACKETS, query)
+    .sort((a, b) => a.name.length - b.name.length || b.season - a.season) // closest name first
+    .slice(0, 6) : [];
+  container.innerHTML = matches.map((r, i) => `<button type="button" class="suggestion" data-index="${i}">
+    ${racketImageBlock(r)}<span><b>${r.name}</b><small>${t("shape." + r.form)} · ${formatNumber(r.weight)} g</small></span>
+  </button>`).join("");
+  container.querySelectorAll(".suggestion").forEach(button => {
+    button.onclick = () => {
+      input.value = matches[+button.dataset.index].name;
+      onPick();
+      input.focus({ preventScroll: true });
+    };
+  });
+}
+
+// Answer with the letter shown on the option
+document.addEventListener("keydown", event => {
+  if (event.ctrlKey || event.metaKey || event.altKey || event.repeat || /^(INPUT|SELECT|TEXTAREA)$/.test(event.target.tagName)) return;
+  if (getElement("quiz").classList.contains("hidden")) return;
+  const option = getElement("questionCard").querySelector(`.option[data-key="${event.key.toUpperCase().replace(/[^A-Z]/g, "")}"]`);
+  if (option) option.click();
+});
 
 function chooseAnswer(choice) {
   if (Date.now() < answerLockUntil) return;
@@ -1221,11 +1533,13 @@ function withAnswers(ansObj, fn) {
 }
 
 function rankRackets(ansObj) {
-  return withAnswers(ansObj, () =>
-    RACKETS
-      .map(racket => ({ ...racket, rawScore: calculateRawScore(racket) }))
-      .sort((a, b) => b.rawScore - a.rawScore)
-  );
+  return withAnswers(ansObj, () => {
+    const context = scoringContext();
+    return RACKETS
+      .map(racket => ({ ...racket, rawScore: calculateRawScore(racket, context) }))
+      .map(racket => ({ ...racket, score: calculateScore(racket.rawScore) }))
+      .sort((a, b) => b.rawScore - a.rawScore);
+  });
 }
 
 function getMaxBudget() {
@@ -1260,128 +1574,203 @@ function violatedNoGos(racket) {
   return getList("noGos").filter(key => NO_GO_CHECKS[key] && NO_GO_CHECKS[key](racket));
 }
 
-// Every point is booked into a category so the result page can explain where a score comes from.
-function scoreBreakdown(racket) {
-  const parts = { style: 0, wishes: 0, level: 0, health: 0, budget: 0, nogo: 0, current: 0 };
+const BUDGET_BONUS = 8;
+
+// How well the shop's level label suits the player's experience
+const LEVEL_FIT = {
+  A: { Beginner: 8, Intermediate: 2, Advanced: -8 },
+  B: { Beginner: 4, Intermediate: 4, Advanced: -3 },
+  C: { Beginner: -6, Intermediate: 3, Advanced: 1 },
+  D: { Beginner: -14, Intermediate: 0, Advanced: 4 }
+};
+
+// How much each racket trait matters to this player, booked per category so the result page can
+// explain where a score comes from. Reads the answers via getAnswer, so it works inside withAnswers.
+function playerNeeds() {
+  const needs = { style: {}, wishes: {}, level: {}, health: {} };
+  const add = (category, weights, factor = 1) => Object.keys(weights).forEach(stat => {
+    needs[category][stat] = (needs[category][stat] || 0) + weights[stat] * factor;
+  });
   const style = getAnswer("style");
   const position = getAnswer("position");
-  const weaknesses = getList("weakness").filter(w => w !== "H");
   const technique = getAnswer("technique");
+  const level = getAnswer("level");
   const joints = getAnswer("joints");
-  const frequency = getAnswer("frequency");
-  const shapePref = getAnswer("shapePreference");
-  const sports = getList("sports");
+  const weaknesses = getList("weakness").filter(w => w !== "H");
 
   // Style & position
-  if (style === "A") parts.style += racket.defense * 2;
-  else if (style === "C") parts.style += racket.power * 2;
-  else parts.style += ((racket.control + racket.power) / 2) * 2;
+  if (style === "A") add("style", { control: 1, forgiveness: 1 });
+  else if (style === "C") add("style", { power: 2, effect: 0.8 });
+  else add("style", { control: 1, power: 1 });
 
-  if (position === "C" || position === "D") parts.style += racket.net * 1.5;
-  else if (position === "A") parts.style += racket.defense * 1.5;
-  else parts.style += ((racket.net + racket.defense) / 2) * 1.5;
+  if (position === "C") add("style", { maneuver: 1.1, control: 0.5 });
+  else if (position === "D") add("style", { maneuver: 0.8, power: 0.7, effect: 0.5 });
+  else if (position === "A") add("style", { control: 0.7, forgiveness: 0.9 });
+  else add("style", { maneuver: 0.5, control: 0.6, forgiveness: 0.4 });
 
-  // Weakness compensation, damped so selecting many weaknesses doesn't inflate every score
+  // Weakness compensation, damped so selecting many weaknesses doesn't drown everything else
   const weaknessFactor = 1 / Math.sqrt(Math.max(1, weaknesses.length));
-  if (weaknesses.includes("A")) parts.style += racket.power * 2 * weaknessFactor;
-  if (["B", "C", "D"].some(w => weaknesses.includes(w))) parts.style += racket.control * 1.4 * weaknessFactor;
-  if (weaknesses.includes("E")) parts.style += racket.net * 1.5 * weaknessFactor;
-  if (weaknesses.includes("F")) parts.style += racket.defense * 1.7 * weaknessFactor;
-  if (weaknesses.includes("G")) parts.style += racket.forgiveness * 1.6 * weaknessFactor;
+  const weaknessNeeds = {
+    A: { power: 1.8 },
+    B: { control: 1.6 },
+    C: { maneuver: 0.9, control: 0.7 },
+    D: { effect: 0.8, control: 0.8 },
+    E: { maneuver: 1.2, control: 0.4 },
+    F: { forgiveness: 0.9, control: 0.8 },
+    G: { forgiveness: 1.6 }
+  };
+  weaknesses.forEach(w => { if (weaknessNeeds[w]) add("style", weaknessNeeds[w], weaknessFactor); });
 
   const court = getAnswer("court");
-  if (court === "A") parts.style += racket.control * 0.4;
-  if (court === "B") parts.style += racket.power * 0.3;
+  if (court === "A") add("style", { control: 0.4 });
+  if (court === "B") add("style", { power: 0.3 });
 
-  const playstyle = getAnswer("playstyleIcon");
-  if (playstyle === "A") parts.style += racket.control * 0.3;
-  if (playstyle === "B") parts.style += racket.power * 0.4;
-  if (playstyle === "C") parts.style += racket.defense * 0.4;
-  if (playstyle === "D") parts.style += racket.net * 0.4;
+  const inspiration = { A: { control: 0.4 }, B: { power: 0.5 }, C: { forgiveness: 0.3, control: 0.2 }, D: { maneuver: 0.5 } };
+  if (inspiration[getAnswer("playstyleIcon")]) add("style", inspiration[getAnswer("playstyleIcon")]);
 
   // Sliders are normalized to the default total (7+6+7+7), so "everything 10" means
-  // "everything equally important" instead of inflating every racket to 100.
+  // "everything equally important" instead of inflating every wish.
   const sliders = {
     control: +getAnswer("control") || 7,
     power: +getAnswer("power") || 6,
-    forgive: +getAnswer("forgive") || 7,
+    forgiveness: +getAnswer("forgive") || 7,
     comfort: +getAnswer("comfort") || 7
   };
-  const sliderNorm = 27 / (sliders.control + sliders.power + sliders.forgive + sliders.comfort);
-  parts.wishes += racket.control * sliders.control * sliderNorm * 1.2;
-  parts.wishes += racket.power * sliders.power * sliderNorm * 1.1;
-  parts.wishes += racket.forgiveness * sliders.forgive * sliderNorm * 1.1;
-  parts.wishes += racket.comfort * sliders.comfort * sliderNorm * 0.7;
-
-  const shapeMap = { A: "Round", B: "Teardrop", C: "Diamond" };
-  if (shapeMap[shapePref] && racket.form === shapeMap[shapePref]) parts.wishes += 10;
-
-  const weightPref = getAnswer("weightPref");
-  if (weightPref === "A" && racket.weight < 358) parts.wishes += 8;
-  if (weightPref === "C" && racket.weight >= 365) parts.wishes += 8;
-  if (weightPref === "B" && racket.weight >= 358 && racket.weight < 365) parts.wishes += 6;
-
-  const balanceFeel = getAnswer("balanceFeel");
-  if (balanceFeel === "A" && racket.balance === "Low") parts.wishes += 10;
-  if (balanceFeel === "C" && racket.balance === "High") parts.wishes += 10;
-  if (balanceFeel === "B" && racket.balance === "Medium") parts.wishes += 8;
-
-  if (matchesBrandPref(racket)) parts.wishes += 6;
+  const sliderNorm = 27 / (sliders.control + sliders.power + sliders.forgiveness + sliders.comfort);
+  Object.keys(sliders).forEach(stat => add("wishes", { [stat]: ((sliders[stat] * sliderNorm) / 6.75) ** 1.6 * 1.7 }));
 
   // Level, technique & development
-  if (technique === "A") parts.level += racket.forgiveness * 2.2;
-  if (technique === "B") parts.level += racket.forgiveness * 1.2;
-  if (["A", "B"].includes(technique)) {
-    if (racket.hardness >= 7) parts.level -= 8;
-    if (racket.balance === "High" || racket.form === "Diamond") parts.level -= 7;
-  }
+  if (technique === "A") add("level", { forgiveness: 1.8 });
+  if (technique === "B") add("level", { forgiveness: 0.9 });
+  if (technique === "C") add("level", { effect: 0.5 });
+  if (technique === "D") add("level", { effect: 0.9 });
+  if (level === "A" || level === "B") add("level", { forgiveness: 0.9, comfort: 0.3 });
+  if (level === "D") add("level", { power: 0.6, effect: 0.4 });
+  if (getAnswer("level2") === "D") add("level", { power: 0.9, effect: 0.3 });
 
+  // Any racket-sport background transfers ball feel, so control can be used rather than forgiveness
+  if (getList("sports").some(s => s !== "A")) add("level", { control: 0.4 });
+
+  if (joints === "B") add("health", { comfort: 1.4 });
+  if (joints === "C") add("health", { comfort: 2.8 });
+  if ((joints === "B" || joints === "C") && getList("injuryDetail").includes("A")) add("health", { comfort: 0.6 });
+  return needs;
+}
+
+const sumNeeds = needs => {
+  const total = {};
+  FIT_STATS.forEach(stat => { total[stat] = Object.keys(needs).reduce((sum, key) => sum + (needs[key][stat] || 0), 0); });
+  return total;
+};
+
+// The needs of a middle-of-the-road player. Comparing against them shows what is special about this player.
+const NEUTRAL_ANSWERS = { level: "C", style: "B", position: "B", weakness: ["H"], technique: "C", joints: "A", sports: ["A"], power: 6, control: 7, forgive: 7, comfort: 6 };
+let neutralNeeds = null;
+
+// Which rating (as catalogue share) the ideal racket has for each trait: a player who needs a trait
+// more than average gets a high target, one who needs it less a low one.
+function idealRacket(total) {
+  if (!neutralNeeds) neutralNeeds = sumNeeds(withAnswers(NEUTRAL_ANSWERS, playerNeeds));
+  const ideal = {};
+  FIT_STATS.forEach(stat => {
+    const base = Math.max(0.8, neutralNeeds[stat]);
+    const ratio = Math.max(0.2, Math.max(0.25, total[stat]) / base);
+    ideal[stat] = Math.max(0.2, Math.min(0.95, 0.58 + 0.42 * Math.log2(ratio)));
+  });
+  return ideal;
+}
+
+// 1 = exactly the wanted level. Too little of a trait costs more than too much of it.
+function traitMatch(value, ideal) {
+  const gap = value - ideal;
+  return 1 - (gap < 0 ? -gap : gap * 0.6);
+}
+
+function scoringContext() {
+  const needs = playerNeeds();
+  return { needs, ideal: idealRacket(sumNeeds(needs)) };
+}
+
+// Every point is booked into a category so the result page can explain where a score comes from.
+function scoreBreakdown(racket, context = scoringContext()) {
+  const parts = { style: 0, wishes: 0, level: 0, health: 0, build: 0, budget: 0, nogo: 0, current: 0 };
+  const { needs, ideal } = context;
+  Object.keys(needs).forEach(key => {
+    Object.keys(needs[key]).forEach(stat => {
+      parts[key] += needs[key][stat] * traitMatch(racket.fit[stat], ideal[stat]) * 10;
+    });
+  });
+
+  const style = getAnswer("style");
+  const position = getAnswer("position");
+  const technique = getAnswer("technique");
   const level = getAnswer("level");
+  const joints = getAnswer("joints");
+  const frequency = getAnswer("frequency");
+  const isHard = racket.hardness >= 7;
+  const isDemanding = racket.balance === "High" || racket.form === "Diamond";
+
+  const shapeMap = { A: "Round", B: "Teardrop", C: "Diamond" };
+  const shapePref = shapeMap[getAnswer("shapePreference")];
+  if (shapePref && racket.form === shapePref) parts.wishes += 10;
+  if (matchesBrandPref(racket)) parts.wishes += 6;
+
+  // Weight & balance: an ideal weight from the answers, unless the player states a preference
+  const weightPref = getAnswer("weightPref");
+  if (weightPref === "A") parts.build += racket.weight < 358 ? 8 : -Math.min(6, (racket.weight - 358) * 0.4);
+  else if (weightPref === "C") parts.build += racket.weight >= 365 ? 8 : -Math.min(6, (365 - racket.weight) * 0.4);
+  else if (weightPref === "B") parts.build += racket.weight >= 358 && racket.weight < 365 ? 6 : 0;
+  else {
+    let idealWeight = 363;
+    if (level === "A") idealWeight -= 3;
+    if (position === "C") idealWeight -= 2;
+    if (joints === "B") idealWeight -= 2;
+    if (joints === "C") idealWeight -= 5;
+    if (style === "C") idealWeight += 3;
+    if (level === "D") idealWeight += 2;
+    parts.build -= Math.min(6, Math.abs(racket.weight - idealWeight) * 0.35);
+  }
+
+  const balanceFeel = getAnswer("balanceFeel");
+  if (balanceFeel === "A") parts.build += { Low: 9, Medium: 1, High: -5 }[racket.balance];
+  else if (balanceFeel === "C") parts.build += { Low: -5, Medium: 1, High: 9 }[racket.balance];
+  else if (balanceFeel === "B") parts.build += { Low: 0, Medium: 7, High: 0 }[racket.balance];
+  else if (style === "C") parts.build += { Low: -2, Medium: 1, High: 3 }[racket.balance];
+  else if (style === "A" || position === "A") parts.build += { Low: 3, Medium: 2, High: -2 }[racket.balance];
+
+  // Level, technique & development
+  if (technique === "A" || technique === "B") {
+    if (isHard) parts.level -= technique === "A" ? 8 : 4;
+    if (isDemanding) parts.level -= technique === "A" ? 8 : 4;
+  }
   if (level === "A" || level === "B") {
-    parts.level += racket.forgiveness * 1.5;
-    if (racket.form === "Diamond") parts.level -= 12;
-    if (racket.hardness >= 7) parts.level -= 6;
-    if (racket.level === "Beginner") parts.level += 6;
+    if (racket.form === "Diamond") parts.level -= level === "A" ? 18 : 13;
+    if (isHard) parts.level -= 5;
   }
-  if (level === "A" && racket.level === "Advanced") parts.level -= 6;
-  if (level === "D") {
-    parts.level += racket.power * 0.8 + racket.growth * 0.8;
-    if (racket.level === "Beginner") parts.level -= 8;
-  }
+  if (LEVEL_FIT[level]) parts.level += LEVEL_FIT[level][racket.level];
 
-  // Any racket-sport background transfers ball feel into control
-  if (sports.some(s => s !== "A")) parts.level += racket.control * 0.3;
-
-  if (getAnswer("growth") === "C") parts.level += racket.growth * 2;
-  if (getAnswer("growth") === "D") parts.level += racket.growth * 2.5;
-  if (frequency === "C") parts.level += racket.growth * 1;
-  if (frequency === "D") parts.level += racket.growth * 1.8;
-
-  const level2 = getAnswer("level2");
-  if (level2 === "C") parts.level += racket.growth * 1.2;
-  if (level2 === "D") parts.level += racket.power * 1.5 + racket.growth * 1.5;
+  const growthNeed = ({ B: 0.6, C: 1.4, D: 2 }[getAnswer("growth")] || 0)
+    + ({ C: 0.6, D: 1.4 }[frequency] || 0)
+    + ({ C: 1, D: 1.5 }[getAnswer("level2")] || 0);
+  parts.level += racket.growth * growthNeed;
 
   // Joint health
-  if (joints === "B") {
-    parts.health += racket.comfort * 1.5;
-    if (racket.hardness >= 6) parts.health -= 6;
-  }
+  if (joints === "B" && isHard) parts.health -= 8;
   if (joints === "C") {
-    parts.health += racket.comfort * 3;
-    if (racket.hardness >= 6) parts.health -= 14;
-    if (racket.balance === "High" || racket.form === "Diamond") parts.health -= 10;
+    if (racket.hardness >= 5) parts.health -= isHard ? 18 : 6;
+    if (isDemanding) parts.health -= 10;
   }
-  const injuryRegions = getList("injuryDetail");
   if (joints === "B" || joints === "C") {
-    if (injuryRegions.includes("A") && racket.hardness >= 6) parts.health -= 5;
-    if (injuryRegions.includes("A")) parts.health += racket.comfort * 0.6;
-    if (injuryRegions.includes("B") && racket.hardness >= 6) parts.health -= 6;
-    if (injuryRegions.includes("C") && (racket.balance === "High" || racket.form === "Diamond")) parts.health -= 6;
+    const regions = getList("injuryDetail");
+    if (regions.includes("A") && isHard) parts.health -= 5;
+    if (regions.includes("B") && isHard) parts.health -= 6;
+    if (regions.includes("B") && racket.weight > 365) parts.health -= 3;
+    if (regions.includes("C") && isDemanding) parts.health -= 6;
   }
 
   // Budget
   const maxBudget = getMaxBudget();
-  if (racket.price <= maxBudget) parts.budget += 8;
+  if (racket.price <= maxBudget) parts.budget += BUDGET_BONUS;
   else parts.budget -= Math.min(18, (racket.price - maxBudget) * 0.18);
 
   // No-gos are soft exclusions: a violating racket can only surface if nothing else fits
@@ -1413,13 +1802,37 @@ function scoreBreakdown(racket) {
   return parts;
 }
 
-function calculateRawScore(racket) {
-  const parts = scoreBreakdown(racket);
+function calculateRawScore(racket, context) {
+  const parts = scoreBreakdown(racket, context);
   return Object.keys(parts).reduce((sum, key) => sum + parts[key], 0);
 }
 
-function calculateScore(rawScore, mode = testMode) {
-  return Math.round(Math.max(0, Math.min(100, rawScore / SCORE_DIVISORS[mode])));
+// The 0-100 scale for the current answers: 50 is the average racket in the catalogue, 100 would be
+// a racket that is the best one in every single category. No score is ever capped, so two rackets
+// only tie when they really fit equally well.
+let scaleCache = { key: "", scale: null };
+
+function scoreScale() {
+  const key = JSON.stringify([scoringSource || answers, scoringSource ? null : refineWeights]);
+  if (scaleCache.key === key) return scaleCache.scale;
+  const context = scoringContext();
+  const all = RACKETS.map(racket => ({ ...scoreBreakdown(racket, context), refine: scoringSource ? 0 : refineBonus(racket) }));
+  const average = {};
+  let best = 0;
+  Object.keys(all[0]).forEach(part => {
+    const values = all.map(parts => parts[part]);
+    average[part] = values.reduce((sum, value) => sum + value, 0) / values.length;
+    best += Math.max(...values);
+  });
+  const mean = Object.values(average).reduce((sum, value) => sum + value, 0);
+  const scale = { average, mean, perPoint: 50 / Math.max(1, best - mean) };
+  scaleCache = { key, scale };
+  return scale;
+}
+
+function calculateScore(rawScore) {
+  const { mean, perPoint } = scoreScale();
+  return Math.round(Math.max(0, Math.min(100, 50 + (rawScore - mean) * perPoint)));
 }
 
 function getUserProfile() {
@@ -1709,16 +2122,25 @@ function recordHistoryEntry(profile, topThree) {
     profile: { control: profile.control, power: profile.power, forgive: profile.forgive, comfort: profile.comfort }
   });
   resultsRecorded = true;
-  hasOwnProfile = true;
 }
 
-// True once the user has completed their own quiz (not a shared link) — gates
-// the "for your profile" personal score shown in browse/compare mode.
-let hasOwnProfile = false;
+// The user's own last finished test ({ m, a, r, top }), never a shared link or a quiz in progress.
+// Gates and feeds the "for your profile" score in browse mode, comparison and racket details.
+let ownProfile = null;
 
-function personalScoreFor(racket) {
-  return calculateScore(calculateRawScore(racket) + refineBonus(racket));
+function withOwnProfile(fn) {
+  const previous = [answers, refineWeights];
+  answers = ownProfile.a;
+  refineWeights = ownProfile.r;
+  try {
+    return fn();
+  } finally {
+    [answers, refineWeights] = previous;
+  }
 }
+
+const currentScoreFor = racket => calculateScore(calculateRawScore(racket) + refineBonus(racket));
+const personalScoreFor = racket => withOwnProfile(() => currentScoreFor(racket));
 
 // --- Refine: live re-weighting on top of the quiz result, no retake needed ---
 
@@ -1743,14 +2165,59 @@ function orderByBudget(ranked) {
   return inBudget.concat(overBudget);
 }
 
-function computeTopThree() {
+function rankForPlayer() {
   const currentName = (findRacketByName(getAnswer("currentRacket")) || {}).name;
+  const context = scoringContext();
   const ranked = RACKETS
     .filter(racket => racket.name !== currentName)
-    .map(racket => ({ ...racket, rawScore: calculateRawScore(racket) + refineBonus(racket) }))
+    .map(racket => ({ ...racket, rawScore: calculateRawScore(racket, context) + refineBonus(racket) }))
     .sort((a, b) => b.rawScore - a.rawScore)
     .map(racket => ({ ...racket, score: calculateScore(racket.rawScore) }));
-  return orderByBudget(ranked).slice(0, 3);
+  return orderByBudget(ranked);
+}
+
+// Same brand, same shape and nearly the same ratings: a second color or edition of the same racket.
+function isNearDuplicate(a, b) {
+  return a.brand === b.brand && a.form === b.form
+    && FIT_STATS.reduce((sum, stat) => sum + Math.abs(a[stat] - b[stat]), 0) <= 3;
+}
+
+const MAX_DIVERSITY_LOSS = 6; // points a place may give up so that the three picks are real alternatives
+
+function computeTopThree() {
+  const ranked = rankForPlayer();
+  const picks = [ranked[0]];
+  const brandLimit = getBrandPrefs().length ? 3 : 2;
+  while (picks.length < 3) {
+    const rest = ranked.filter(r => !picks.includes(r));
+    const next = rest[0];
+    const adds = r => !picks.some(p => isNearDuplicate(p, r)) && picks.filter(p => p.brand === r.brand).length < brandLimit;
+    const varied = rest.find(adds);
+    const maxBudget = getMaxBudget();
+    const worthIt = varied && next.score - varied.score <= MAX_DIVERSITY_LOSS && (varied.price <= maxBudget || next.price > maxBudget);
+    picks.push(worthIt ? varied : next);
+  }
+  return picks;
+}
+
+// Two extra hints next to the top three: a clearly cheaper racket that fits almost as well, and a
+// better fit just above the budget. Both only appear when the numbers back them up.
+function computeTips(topThree) {
+  const ranked = rankForPlayer().filter(r => !topThree.some(p => p.name === r.name) && !violatedNoGos(r).length);
+  const top = topThree[0];
+  const maxBudget = getMaxBudget();
+  const cheaper = ranked
+    .filter(r => r.price <= maxBudget && r.price <= top.price * 0.75 && r.price < Math.min(...topThree.map(p => p.price)) && top.score - r.score <= 10)
+    .sort((a, b) => b.score - a.score || a.price - b.price)[0];
+  // Judge the over-budget racket as if it were affordable, otherwise the budget penalty hides it
+  const context = scoringContext();
+  const withoutBudget = r => calculateScore(r.rawScore - scoreBreakdown(r, context).budget + BUDGET_BONUS);
+  const stretch = maxBudget >= 900 || top.price > maxBudget ? undefined : ranked
+    .filter(r => r.price > maxBudget && r.price <= maxBudget + 40)
+    .map(r => ({ ...r, score: withoutBudget(r) }))
+    .filter(r => r.score >= top.score + 4)
+    .sort((a, b) => b.score - a.score || a.price - b.price)[0];
+  return { cheaper, stretch };
 }
 
 const REFINE_KEYS = ["control", "power", "comfort", "price"];
@@ -1790,6 +2257,7 @@ function applyRefine() {
     price: getElement("refinePrice").value
   });
   renderResultsBody(lastResults.profile, computeTopThree(), true);
+  saveLastResult();
 }
 
 function resetRefine() {
@@ -1802,60 +2270,99 @@ function buildConfidenceBadge(topThree) {
   if (topThree.length < 2) return "";
   // Raw scores decide closeness (two rackets can both display 100 yet differ clearly);
   // a number is only shown when the displayed scores actually back it up.
-  const rawGap = Math.round((topThree[0].rawScore - topThree[1].rawScore) / SCORE_DIVISORS[testMode]);
+  const rawGap = Math.round((topThree[0].rawScore - topThree[1].rawScore) * scoreScale().perPoint);
   const shownGap = topThree[0].score - topThree[1].score;
   const isClose = rawGap < 6;
   const text = isClose ? t("confidence.close") : shownGap >= 6 ? t("confidence.clear")(shownGap) : t("confidence.clearNoNum");
   return `<div class="confidence-badge ${isClose ? "close" : "clear"} anim-in">${text}</div>`;
 }
 
-const BREAKDOWN_KEYS = ["style", "wishes", "level", "health", "budget", "nogo", "current"];
+const BREAKDOWN_KEYS = ["style", "wishes", "level", "health", "build", "budget", "nogo", "current"];
 
-function buildScoreBreakdown(racket) {
-  const divisor = SCORE_DIVISORS[testMode];
-  const all = RACKETS.map(scoreBreakdown);
-  const mine = scoreBreakdown(racket);
-  const rows = BREAKDOWN_KEYS.map(key => {
-    const average = all.reduce((sum, parts) => sum + parts[key], 0) / all.length;
-    return [key, (mine[key] - average) / divisor];
-  });
-  const bonus = refineBonus(racket) / divisor;
-  if (Math.abs(bonus) >= 0.5) rows.push(["refine", bonus]);
-  const visible = rows.filter(([, value]) => Math.abs(value) >= 0.5).sort((a, b) => b[1] - a[1]);
+function buildScoreBreakdown(racket, options = {}) {
+  const { average, perPoint } = scoreScale();
+  const mine = { ...scoreBreakdown(racket), refine: refineBonus(racket) };
+  const rows = BREAKDOWN_KEYS.concat("refine")
+    .map(key => ({ key, value: (mine[key] - average[key]) * perPoint }))
+    .map(row => ({ ...row, points: Math.round(row.value) }));
+  // Rounding leftovers go to the biggest row, so 50 plus all rows is exactly the shown score
+  const biggest = rows.reduce((a, b) => (Math.abs(b.value) > Math.abs(a.value) ? b : a));
+  biggest.points += racket.score - 50 - rows.reduce((sum, row) => sum + row.points, 0);
+  const visible = rows.filter(row => row.points !== 0).sort((a, b) => b.points - a.points);
   if (!visible.length) return "";
-  const maxAbs = Math.max(...visible.map(([, value]) => Math.abs(value)));
-  const rowsHtml = visible.map(([key, value]) => {
-    const rounded = Math.round(value);
-    const cls = value >= 0 ? "pos" : "neg";
-    const label = rounded > 0 ? `+${rounded}` : rounded < 0 ? `−${-rounded}` : "±0";
+  const maxAbs = Math.max(...visible.map(row => Math.abs(row.points)));
+  const rowsHtml = visible.map(({ key, points }) => {
+    const cls = points >= 0 ? "pos" : "neg";
+    const label = points > 0 ? `+${points}` : `−${-points}`;
     return `<div class="bd-row ${cls}">
-      <span class="bd-label">${t(key === "nogo" && value > 0 ? "bd.nogoOk" : "bd." + key)}</span>
-      <div class="bd-track"><div class="bd-fill" data-target="${Math.round(Math.abs(value) / maxAbs * 100)}" style="width:0%"></div></div>
+      <span class="bd-label">${t(key === "nogo" && points > 0 ? "bd.nogoOk" : "bd." + key)}</span>
+      <div class="bd-track"><div class="bd-fill" data-target="${Math.round(Math.abs(points) / maxAbs * 100)}" style="width:0%"></div></div>
       <span class="bd-value">${label}</span>
     </div>`;
   }).join("");
-  return `<details class="breakdown" open>
+  return `<details class="breakdown"${options.open ? " open" : ""}>
     <summary>${t("bd.title")}</summary>
     <p class="hint">${t("bd.desc")(RACKETS.length)}</p>
     ${rowsHtml}
   </details>`;
 }
 
+function buildTipCard(racket, label, text) {
+  return `<button type="button" class="tip-card" data-racket="${escapeAttr(racket.name)}" onclick="openRacket(this.dataset.racket)">
+    ${racketImageBlock(racket)}
+    <span class="tip-text"><small>${label}</small><b>${racket.name}</b><span>${text}</span></span>
+    <span class="tip-price">${formatEuro(racket.price)}</span>
+  </button>`;
+}
+
+function buildTips(topThree) {
+  const { cheaper, stretch } = computeTips(topThree);
+  const top = topThree[0];
+  const older = previousSeasonDeal(top);
+  const cards = [];
+  if (older && !topThree.some(r => r.name === older.name)) {
+    cards.push(buildTipCard(older, t("tip.older"), t("tip.olderText")(older.season, Math.round(top.price - older.price))));
+  }
+  if (cheaper && !(older && older.name === cheaper.name)) {
+    cards.push(buildTipCard(cheaper, t("tip.cheaper"), t("tip.cheaperText")(cheaper.score, Math.round(top.price - cheaper.price))));
+  }
+  if (stretch) {
+    cards.push(buildTipCard(stretch, t("tip.stretch"), t("tip.stretchText")(stretch.score, Math.max(1, Math.round(stretch.price - getMaxBudget())))));
+  }
+  if (!cards.length) return "";
+  return `<section class="tips anim-in"><h2 class="section-title">${t("results.tipsTitle")}</h2><div class="tip-list-cards">${cards.join("")}</div></section>`;
+}
+
+function buildProfileSection(profile, top) {
+  const stats = [["results.control", profile.control], ["results.power", profile.power], ["results.forgiveness", profile.forgive], ["results.comfort", profile.comfort]];
+  return `<section class="analysis anim-in">
+    <h2 class="analysis-title">${t("analysis.title")}</h2>
+    <p class="hint">${t("analysis.desc")}</p>
+    <div class="profile-split">
+      <div class="profile">${stats.map(([key, value]) => `<div class="stat"><span>${t(key)}</span><b>${value}/10</b></div>`).join("")}</div>
+      <div>
+        <div class="radar-wrap">${buildRadarChart(profile, top)}</div>
+        <div class="radar-legend"><span><i class="legend-dot legend-user"></i>${t("analysis.legendUser")}</span><span><i class="legend-dot legend-racket"></i>${top.name}</span></div>
+      </div>
+    </div>
+  </section>`;
+}
+
 function renderResultsBody(profile, topThree, instant = false) {
   lastResults.topThree = topThree;
   const body = getElement("resultsBody");
   if (instant) body.style.minHeight = body.offsetHeight + "px";
-  let html = `<section class="analysis anim-in">`;
-  html += `<h2 class="analysis-title">${t("analysis.title")}</h2>`;
-  html += `<p class="hint">${t("analysis.desc")}</p>`;
-  html += `<div class="radar-wrap">${buildRadarChart(profile, topThree[0])}</div>`;
-  html += `<div class="radar-legend"><span><i class="legend-dot legend-user"></i>${t("analysis.legendUser")}</span><span><i class="legend-dot legend-racket"></i>${topThree[0].name}</span></div>`;
-  html += `</section>`;
-  html += buildConfidenceBadge(topThree);
-  html += topThree.map((r, n) => createRacketCard(r, n, topThree[0], n === 0)).join("");
-  body.innerHTML = html;
-  body.classList.toggle("static", instant);
-  animateFillsAndScores(body, instant);
+  body.innerHTML = createTopCard(topThree[0])
+    + buildConfidenceBadge(topThree)
+    + `<h2 class="section-title anim-in">${t("results.altTitle")}</h2>`
+    + `<div class="alt-grid">${topThree.slice(1).map((r, i) => createAltCard(r, i + 1, topThree[0])).join("")}</div>`
+    + buildTips(topThree);
+  const profileBox = getElement("resultsProfile");
+  profileBox.innerHTML = buildProfileSection(profile, topThree[0]);
+  [body, profileBox].forEach(box => {
+    box.classList.toggle("static", instant);
+    animateFillsAndScores(box, instant);
+  });
   if (instant) requestAnimationFrame(() => { body.style.minHeight = ""; });
   if (getElement("currentRacketInput")) applyCurrentRacket();
 }
@@ -1865,15 +2372,13 @@ function renderResultsBody(profile, topThree, instant = false) {
 const PR_IMG = "https://www.padelreference.com/storage/";
 const PR_URL = "https://www.padelreference.com/en/";
 
-// Verified on padelreference.com (September 2026). Shoes are left out on purpose: every model is gendered.
+// Verified on padelreference.com (December 2026). Shoes are left out on purpose: every model is gendered.
 const ACCESSORIES = [
   { name: "Padel Reference Overgrip White x4", brand: "Padel Reference", category: "overgrip", price: 6.9, url: PR_URL + "padel-accessories/p/overgrip-padel-reference-white-x4", image: PR_IMG + "767/surgrip-padel-reference-blanc.webp", goodFor: ["beginner", "frequent_player"] },
-  { name: "Wilson Absorbx Black Overgrip", brand: "Wilson", category: "overgrip", price: 8.9, url: PR_URL + "accesorios-de-padel/p/wilson-absorbx-black-overgrip", image: PR_IMG + "22525/4skNaj7FE5Wg02SEU64R1Ft7iraVdQ-metaU3VyZ3JpcC13aWxzb24tYWJzb3JieC1ub2lyLndlYnA%3D-.webp", goodFor: ["sweaty_hands", "more_grip", "frequent_player"] },
   { name: "Dunlop Tour Pro Overgrips White x3", brand: "Dunlop", category: "overgrip", price: 6.9, url: PR_URL + "padel-accessories/p/dunlop-tour-pro-overgrips-white-x3", image: PR_IMG + "22053/2hfBDBTuqxLyk9Svs2myOpQpitVD0P-metaNjIzNzk4XzAxLmpwZw%3D%3D-.webp", goodFor: ["more_grip", "sweaty_hands", "comfort_joints", "frequent_player"] },
   { name: "Head Prime Tour White Overgrip x12", brand: "HEAD", category: "overgrip", price: 21.9, url: PR_URL + "padel-accessories/p/head-prime-tour-white-overgrip-x12", image: PR_IMG + "13281/W4i4UX1cGwdD1AEoskcG3zPL2hCp7H-metaMS5wbmc%3D-.webp", goodFor: ["sweaty_hands", "more_grip", "frequent_player"] },
   { name: "Oxdog Supertech Black Overgrips x2", brand: "Oxdog", category: "overgrip", price: 6.9, url: PR_URL + "padel-accessories/p/oxdog-supertech-black-overgrips-x2", image: PR_IMG + "19312/iWr7KgUuSiU8IWmfQ2UNE97owkTSsG-metac2hvcHBpbmcuanBlZw%3D%3D-.webp", goodFor: ["more_grip", "frequent_player"] },
-  { name: "Bullpadel Hesacore Gel Grip", brand: "Bullpadel", category: "overgrip", price: 16.9, url: PR_URL + "accessoires-de-padel/p/grip-bullpadel-hesacore-gel", image: PR_IMG + "799/grip-bullpadel-hesacore-carbon-.webp", goodFor: ["comfort_joints", "more_grip", "sweaty_hands"] },
-  { name: "Shockout Duo Grip Pro + Overgrip", brand: "Shockout", category: "overgrip", price: 8.5, url: PR_URL + "shockout-padel-accessories/p/shockout-duo-grip-pro-and-overgrip-black-yellow", image: PR_IMG + "723/shockout-duo-grip-pro-surgrip-de-padel-noirjaune.webp", goodFor: ["more_grip", "comfort_joints", "sweaty_hands"] },
+  { name: "Bullpadel Hesacore Gel Grip", brand: "Bullpadel", category: "overgrip", price: 16.9, url: PR_URL + "padel-accessories/p/grip-bullpadel-hesacore-gel", image: PR_IMG + "799/grip-bullpadel-hesacore-carbon-.webp", goodFor: ["comfort_joints", "more_grip", "sweaty_hands"] },
   { name: "Head Pro S+ x Padel Reference Balls", brand: "HEAD", category: "balls", price: 5.9, url: PR_URL + "padel-balls/p/head-pro-s-plus-x-padelreference-padel-balls", image: PR_IMG + "15989/A7XaodbQCUSBt3lcVHzXzlNVGntaLK-metaVmlzdWVscyByYXF1ZXR0ZXMucG5n-.webp", goodFor: ["frequent_player", "outdoor"] },
   { name: "Dunlop Fort Padel", brand: "Dunlop", category: "balls", price: 5.9, url: PR_URL + "padel-balls/p/dunlop-fort-padel", image: PR_IMG + "17231/0u6Lo4XN7Yya1OcF7QdjZCQYdjeVOQ-metaYm9pdGUtZGUtYmFsbGVzLWR1bmxvcC1mb3J0LXBhZGVsLmpwZw%3D%3D-.webp", goodFor: ["frequent_player"] },
   { name: "Bullpadel Premium Pro", brand: "Bullpadel", category: "balls", price: 4.9, url: PR_URL + "padel-balls/p/bullpadel-premium-pro", image: PR_IMG + "17542/PbYilHQaXrzpCPWouYSMqAZIvsN8Uc-metadHViZS1kZS1iYWxsZXMtYnVsbHBhZGVsLXByZW1pdW0tcHJvLndlYnA%3D-.webp", goodFor: ["frequent_player"] },
@@ -1882,11 +2387,10 @@ const ACCESSORIES = [
   { name: "Bullpadel Racket Protector Transparent", brand: "Bullpadel", category: "protector", price: 4.9, url: PR_URL + "padel-accessories/p/bullpadel-racket-protector-transparent", image: PR_IMG + "10349/B5XaFOOw04eV7cReyI4AXj3qFyF0h6-metaNTQucG5n-.webp", goodFor: ["frame_protection", "beginner"] },
   { name: "Padel Reference Racket Protector", brand: "Padel Reference", category: "protector", price: 5.5, url: PR_URL + "padel-accessories/p/padel-reference-racket-protector-transparent", image: PR_IMG + "11292/X4PqN2YrX3x0czeqV2hdqpfoykdVri-metaNjMucG5n-.webp", goodFor: ["frame_protection", "beginner"] },
   { name: "Head Antishock Skin", brand: "HEAD", category: "protector", price: 6.9, url: PR_URL + "padel-accessories/p/head-antishock-skin-overgrip", image: PR_IMG + "9716/yVVCT1N33iFwODcgFpkqVlg3vhWIpu-metaYW50aXNob2NrLXNraW4tcGFkZWwtMi5qcGc%3D-.webp", goodFor: ["frame_protection", "beginner"] },
-  { name: "Oxdog No.2 Transparent Racket Protector", brand: "Oxdog", category: "protector", price: 7.9, url: PR_URL + "padel-accessories/p/oxdog-no2-transparent-racket-protector", image: PR_IMG + "19321/6kVNXbj47SfGa5kSfboxLlER2em33m-metabm8yLWZyYW1lLXByb3RlY3Rvci5qcGVn-.webp", goodFor: ["frame_protection", "beginner"] },
   { name: "Babolat Court Lite Backpack", brand: "Babolat", category: "bag", price: 44.9, url: PR_URL + "padel-bag/p/babolat-court-lite-navy-blue-backpack", image: PR_IMG + "22504/3p8rLqz0O8g3TXJtQZE3Y5vgXFNbue-metaNzQwMTAwMDkwXzEud2VicA%3D%3D-.webp", goodFor: ["travel_storage"] },
   { name: "Dunlop Club Thermo Backpack", brand: "Dunlop", category: "bag", price: 44.9, url: PR_URL + "padel-bag/p/dunlop-club-thermo-backpack-blackgrey", image: PR_IMG + "26335/Sac-de-padel-Dunlop-noir-thermos.webp", goodFor: ["travel_storage", "frequent_player"] },
   { name: "Head Tour 25L Backpack", brand: "HEAD", category: "bag", price: 69.9, url: PR_URL + "padel-bag/p/head-tour-25l-black-backpack", image: PR_IMG + "22545/m96ejm1dS0wdoUYcJMrStd3gATPW2h-metaMzIzNzk3LmpwZw%3D%3D-.webp", goodFor: ["travel_storage"] },
-  { name: "Adidas Multigame 2026 Padel Bag", brand: "Adidas", category: "bag", price: 89.9, url: PR_URL + "padel-bag/p/adidas-multigame-2026-black-red-padel-bag", image: PR_IMG + "24366/120481-paletero-adidas-multigame-black-red-2026-ab1pa7u22-1500x1500-1.jpg.webp", goodFor: ["travel_storage", "frequent_player"] },
+  { name: "Adidas Multigame 2026 Padel Bag", brand: "Adidas", category: "bag", price: 64.9, url: PR_URL + "padel-bag/p/adidas-multigame-2026-black-red-padel-bag", image: PR_IMG + "24366/120481-paletero-adidas-multigame-black-red-2026-ab1pa7u22-1500x1500-1.jpg.webp", goodFor: ["travel_storage", "frequent_player"] },
   { name: "HEAD Padel Tour Bag L", brand: "HEAD", category: "bag", price: 89.9, url: PR_URL + "padel-bag/p/head-padel-tour-bag-l-green", image: PR_IMG + "22437/JFitzzQnZ01ucBd07NxlKdKYAuLuTf-metaMzI0MjgxLmpwZw%3D%3D-.webp", goodFor: ["travel_storage", "frequent_player", "outdoor"] },
   { name: "Bullpadel Ease Vibe Dampeners x4", brand: "Bullpadel", category: "other", price: 14.9, notForBrand: "Babolat", url: PR_URL + "padel-accessories/p/bullpadel-ease-vibe-white-dampeners-x4", image: PR_IMG + "20221/wNXQv9Ph1nAnnAhFvTOczkPKP9uKo1-metaMTIxNjA0LWJsaXN0ZXItNHVkcy00OTUxNDEtMTUwMHgxNTAwLXZpc3RhMS5qcGcud2VicA%3D%3D-.webp", goodFor: ["comfort_joints"] },
   { name: "4ON Total Grip Spray", brand: "4ON", category: "other", price: 22.9, url: PR_URL + "padel-accessories/p/4-on-total-grip-spray-", image: PR_IMG + "750/4-on-total-grip-spray-.webp", goodFor: ["sweaty_hands", "more_grip"] },
@@ -1951,8 +2455,8 @@ function buildCurrentRacketSection() {
     <div class="badge">${t("current.badge")}</div>
     <h2 class="analysis-title">${t("current.title")}</h2>
     <p class="hint">${t("current.desc")}</p>
-    <input type="text" id="currentRacketInput" class="text-input" list="racketNamesList" placeholder="${t("current.placeholder")}" aria-label="${t("current.placeholder")}" value="${(findRacketByName(getAnswer("currentRacket")) || {}).name || ""}" oninput="applyCurrentRacket()" autocomplete="off">
-    <datalist id="racketNamesList">${RACKETS.map(r => `<option value="${r.name}">`).join("")}</datalist>
+    <input type="text" id="currentRacketInput" class="text-input" placeholder="${t("current.placeholder")}" aria-label="${t("current.placeholder")}" value="${(findRacketByName(getAnswer("currentRacket")) || {}).name || ""}" oninput="applyCurrentRacket()" autocomplete="off">
+    <div id="currentRacketSuggestions" class="suggestions"></div>
     <div id="currentRacketResult"></div>
   </section>`;
 }
@@ -1962,9 +2466,13 @@ function applyCurrentRacket() {
   const container = getElement("currentRacketResult");
   if (!input || !container || !lastResults) return;
   const name = input.value.trim();
+  renderSuggestions(input, getElement("currentRacketSuggestions"), applyCurrentRacket);
   if (!name) { container.innerHTML = ""; return; }
-  const current = findRacketByName(name);
-  if (!current) { container.innerHTML = `<p class="hint">${t("current.notFound")}</p>`; return; }
+  const current = matchRacketQuery(name);
+  if (!current) {
+    container.innerHTML = searchRackets(ALL_RACKETS, name).length ? "" : `<p class="hint">${t("current.notFound")}</p>`;
+    return;
+  }
 
   const top = lastResults.topThree[0];
   const stats = [
@@ -2214,7 +2722,7 @@ function finishPartnerQuiz() {
   const mainProfile = invitedProfile || (lastResults ? lastResults.profile : getUserProfile());
   const partnerProfile = withAnswers(partnerAnswers, () => getUserProfile());
   partnerStage = "done";
-  const partnerRanked = rankRackets(partnerAnswers).map(r => ({ ...r, score: calculateScore(r.rawScore, "quick") }));
+  const partnerRanked = rankRackets(partnerAnswers);
   const partnerTop = withAnswers(partnerAnswers, () => orderByBudget(partnerRanked))[0];
 
   const radar = buildRadarSVG([
@@ -2222,7 +2730,7 @@ function finishPartnerQuiz() {
     { values: profileRadarValues(mainProfile), cssClass: "radar-user" }
   ]);
   const compatText = getCompatibilityText(partnerProfile);
-  const partnerCard = withAnswers(partnerAnswers, () => createRacketCard(partnerTop, 0, partnerTop));
+  const partnerCard = withAnswers(partnerAnswers, () => createAltCard(partnerTop, 0, partnerTop));
   // In invite mode, the person taking this quiz is the friend, not the inviter — swap the labels accordingly.
   const mainLabel = invitedProfile ? t("partner.partner") : t("partner.you");
   const takerLabel = invitedProfile ? t("partner.you") : t("partner.partner");
@@ -2249,6 +2757,8 @@ function showResults(options = {}) {
 
   lastResults = { profile, topThree, mode: testMode };
   recordHistoryEntry(profile, topThree);
+  saveLastResult();
+  if (!isSharedView) safeRemove(DRAFT_KEY);
 
   getElement("quiz").classList.add("hidden");
   getElement("results").classList.remove("hidden");
@@ -2257,26 +2767,24 @@ function showResults(options = {}) {
     history.replaceState({ screen: "results" }, "");
   }
 
-  let html = `<div class="results-head anim-in">`;
+  let html = `<div class="results-head anim-in"><div>`;
   html += `<div class="badge">${RACKET_ICON}${t("results.badge")} · ${modeLabel}</div>`;
   html += `<h1>${t("results.title")}</h1>`;
   html += `<p>${t("results.desc")(RACKETS.length)}</p>`;
-  html += `</div>`;
-  html += `<div class="profile anim-in" style="animation-delay:.05s">`;
-  html += `<div class="stat"><b>${profile.control}/10</b><span>${t("results.control")}</span></div>`;
-  html += `<div class="stat"><b>${profile.power}/10</b><span>${t("results.power")}</span></div>`;
-  html += `<div class="stat"><b>${profile.forgive}/10</b><span>${t("results.forgiveness")}</span></div>`;
-  html += `<div class="stat"><b>${profile.comfort}/10</b><span>${t("results.comfort")}</span></div>`;
-  html += `</div>`;
+  html += `</div><div class="results-actions">`;
+  html += `<button class="secondary" onclick="compareTopThree()">${t("results.compareTop")}</button>`;
+  html += `<button class="secondary" onclick="shareResults()">${t("results.share")}</button>`;
+  html += `</div></div>`;
 
   html += `<div id="resultsBody"></div>`;
+  html += buildRefinePanel();
+  html += `<div id="resultsProfile"></div>`;
   if (!isSharedView) {
     html += `<button class="secondary results-browse" onclick="openBrowse()">
       <svg width="17" height="17" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M8 3v18M16 3v18M4 8l4-5 4 5M20 16l-4 5-4-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
       ${t("results.browseCta")}
     </button>`;
   }
-  html += buildRefinePanel();
   // Upgrade check and doubles check are about the viewer's own game, not a friend's shared result.
   if (!isSharedView) html += buildCurrentRacketSection();
   html += buildAccessoriesSection();
@@ -2333,44 +2841,187 @@ function racketImageBlock(racket, lazy = false) {
   return `<div class="card-image card-image-placeholder">${RACKET_ICON}</div>`;
 }
 
-function createRacketCard(racket, index, top, withBreakdown = false) {
-  const reason = index === 0
-    ? generateTopReasonText(racket)
-    : generateAlternativeText(racket, top);
-  const overBudgetNote = racket.price > getMaxBudget() ? t("card.overBudget") : "";
-  const noGoLabels = violatedNoGos(racket).map(key => questionText("noGos").opts[key]);
+// Faint court lines behind large racket photos (signature, static)
+const COURT_LINES = `<svg class="court-lines" viewBox="0 0 200 250" preserveAspectRatio="none" aria-hidden="true"><rect x="14" y="14" width="172" height="222" rx="2"/><line x1="14" y1="125" x2="186" y2="125"/><line x1="14" y1="58" x2="186" y2="58"/><line x1="14" y1="192" x2="186" y2="192"/><line x1="100" y1="58" x2="100" y2="192"/></svg>`;
 
-  let html = `<article class="recommendation anim-in${index === 0 ? " top-pick" : ""}" style="animation-delay:${0.15 + index * 0.08}s">`;
-  html += `<div class="rank">${t("card.rank")(index + 1)}</div>`;
-  html += `<div class="rec-body">`;
-  html += racketImageBlock(racket);
-  html += `<div class="rec-main">`;
-  html += `<div class="rec-title">`;
-  html += `<div>`;
-  html += `<h2>${racket.name}</h2>`;
-  html += `<div>${racket.brand} · ${t("shape." + racket.form)} · ${formatNumber(racket.weight)} g · ${t("balance." + racket.balance)} · ${t("coreText")(t("feel." + racket.feel))} · ${t("level." + racket.level)}</div>`;
-  html += `</div>`;
-  html += `<div class="score-ring" data-target="${racket.score}"><div class="score" data-target="${racket.score}">0/100</div></div>`;
-  html += `</div>`;
-  html += createStatBars(racket);
-  html += `<p class="reason">${reason}</p>`;
-  if (noGoLabels.length) html += `<p class="nogo-warning">${t("card.noGoWarning")(joinList(noGoLabels), noGoLabels.length)}</p>`;
-  if (withBreakdown) html += buildScoreBreakdown(racket);
-  html += `<div class="why">`;
-  html += `<h3>${t("card.priceLabel")}</h3>`;
-  html += `<p>${t("card.priceText")(formatPrice(racket.price))}${overBudgetNote}</p>`;
-  html += `</div>`;
-  html += `<a class="buy" href="${racket.url}" target="_blank" rel="noopener">${t("card.buy")}</a>`;
-  html += buildShopLinksHtml(racket);
-  html += `<p class="source-note">${t("card.source")}</p>`;
-  html += `</div>`;
-  html += `</div>`;
-  html += `</article>`;
-
-  return html;
+function courtTile(racket) {
+  const fallback = racket.image ? ` data-original="${escapeAttr(racket.image)}"` : "";
+  return `<div class="court-tile card-image">${COURT_LINES}<img src="${escapeAttr(thumbnailUrl(racket.image, 720))}"${fallback} alt="" decoding="async" onerror="handleImageError(this)">${RACKET_ICON}</div>`;
 }
 
-// Search links, not direct product links: with 184 rackets across several shops, hardcoding
+const racketMeta = racket => [
+  racket.brand,
+  t("shape." + racket.form),
+  `${formatNumber(racket.weight)} g`,
+  t("balance." + racket.balance),
+  t("coreText")(t("feel." + racket.feel)),
+  t("level." + racket.level)
+].join(" · ");
+
+const scoreRing = score => `<div class="score-ring" data-target="${score}"><div class="score" data-target="${score}">0/100</div></div>`;
+
+function racketWarnings(racket) {
+  const noGoLabels = violatedNoGos(racket).map(key => questionText("noGos").opts[key]);
+  return (noGoLabels.length ? `<p class="nogo-warning">${t("card.noGoWarning")(joinList(noGoLabels), noGoLabels.length)}</p>` : "")
+    + (racket.price > getMaxBudget() ? `<p class="nogo-warning">${t("card.overBudget")}</p>` : "");
+}
+
+function createTopCard(racket) {
+  return `<article class="recommendation top-pick anim-in">
+    <div class="top-grid">
+      ${courtTile(racket)}
+      <div class="top-main">
+        <div class="rec-title">
+          <div>
+            <div class="rank">${t("card.rank")(1)}</div>
+            <h2>${racket.name}</h2>
+          </div>
+          ${scoreRing(racket.score)}
+        </div>
+        <p class="rec-meta">${racketMeta(racket)}</p>
+        <p class="reason">${generateTopReasonText(racket)}</p>
+        ${racketWarnings(racket)}
+        <div class="buy-row">
+          <span class="price">${formatEuro(racket.price)}</span>
+          <a class="buy" href="${racket.url}" target="_blank" rel="noopener">${t("card.buy")}</a>
+        </div>
+        ${buildShopLinksHtml(racket)}
+        <p class="source-note">${t("card.source")}. ${t("card.priceText")}</p>
+      </div>
+    </div>
+    <div class="top-details">
+      ${createStatBars(racket)}
+      ${buildScoreBreakdown(racket, { open: true })}
+    </div>
+  </article>`;
+}
+
+function createAltCard(racket, index, top) {
+  const name = escapeAttr(racket.name);
+  return `<article class="recommendation alt-card anim-in" style="animation-delay:${index * 0.08}s">
+    <button type="button" class="tile-button" data-racket="${name}" onclick="openRacket(this.dataset.racket)" aria-label="${name}: ${t("card.details")}">${racketImageBlock(racket)}</button>
+    <div class="rec-title">
+      <div>
+        <div class="rank">${t("card.rank")(index + 1)}</div>
+        <h2>${racket.name}</h2>
+      </div>
+      ${scoreRing(racket.score)}
+    </div>
+    <p class="rec-meta">${racketMeta(racket)}</p>
+    <p class="reason">${index === 0 ? generateTopReasonText(racket) : generateAlternativeText(racket, top)}</p>
+    ${racketWarnings(racket)}
+    <div class="buy-row">
+      <span class="price">${formatEuro(racket.price)}</span>
+      <button type="button" class="secondary" data-racket="${name}" onclick="openRacket(this.dataset.racket)">${t("card.details")}</button>
+      <a class="buy" href="${racket.url}" target="_blank" rel="noopener">${t("card.buy")}</a>
+    </div>
+  </article>`;
+}
+
+// Same model from an earlier season with nearly the same ratings, but clearly cheaper
+function previousSeasonDeal(racket) {
+  if (!racket.season) return undefined;
+  const model = r => r.name.toLowerCase().replace(/\b20\d\d\b/, "").replace(/\s+/g, " ").trim();
+  return RACKETS.find(r => r.season && r.season < racket.season && model(r) === model(racket)
+    && FIT_STATS.reduce((sum, stat) => sum + Math.abs(r[stat] - racket[stat]), 0) <= 4
+    && racket.price - r.price >= 20);
+}
+
+function similarRackets(racket, count = 3) {
+  const distance = r => FIT_STATS.reduce((sum, stat) => sum + (r[stat] - racket[stat]) ** 2, 0)
+    + (r.form === racket.form ? 0 : 4) + (r.balance === racket.balance ? 0 : 1)
+    + Math.abs(r.hardness - racket.hardness) / 2 + Math.abs(r.price - racket.price) / 60;
+  return RACKETS
+    .filter(r => r.name !== racket.name && !isNearDuplicate(r, racket))
+    .sort((a, b) => distance(a) - distance(b))
+    .slice(0, count);
+}
+
+// --- Racket details: one sheet for every place a racket shows up ---
+
+function openRacket(name) {
+  const racket = findRacketByName(name);
+  const dialog = getElement("racketDialog");
+  if (!racket || !dialog) return;
+  dialog.innerHTML = buildRacketDetails(racket);
+  if (!dialog.open) {
+    dialog.showModal();
+    // The browser's back button (and the back gesture on phones) closes the sheet
+    history.pushState({ ...(history.state || { screen: "hero" }), racket: racket.name }, "");
+  }
+  dialog.scrollTop = 0;
+  animateFillsAndScores(dialog);
+}
+
+function closeRacket() {
+  if (history.state && history.state.racket) history.back();
+  else getElement("racketDialog").close();
+}
+
+function compareFromDetails(name) {
+  const had = compareSelection.includes(name);
+  if (!had && compareSelection.length >= 3) { showToast(t("browse.compareFull")); return; }
+  toggleCompare(name);
+  showToast(had ? t("detail.compareRemoved") : t("detail.compareAdded")(compareSelection.length));
+  const button = getElement("detailCompare");
+  button.textContent = t(had ? "browse.compareAdd" : "browse.compareRemove");
+}
+
+function buildRacketDetails(racket) {
+  const name = escapeAttr(racket.name);
+  // On a shared result the score belongs to the person who shared it, like the rest of that page
+  const onSharedResult = isSharedView && !getElement("results").classList.contains("hidden");
+  const score = onSharedResult ? currentScoreFor(racket) : ownProfile ? personalScoreFor(racket) : null;
+  const deal = previousSeasonDeal(racket);
+  const specs = [
+    ["detail.shape", t("shape." + racket.form)],
+    ["detail.weight", `${formatNumber(racket.weight)} g`],
+    ["detail.balance", t("balance." + racket.balance)],
+    ["detail.core", t("feel." + racket.feel)],
+    ["detail.level", t("level." + racket.level)]
+  ];
+  return `<button type="button" class="dialog-close" onclick="closeRacket()" aria-label="${t("detail.close")}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <div class="top-grid">
+      ${courtTile(racket)}
+      <div class="top-main">
+        <div class="rec-title">
+          <div>
+            <div class="rank">${racket.season === NEWEST_SEASON ? t("detail.season")(racket.season) : racket.brand}</div>
+            <h2 id="racketDialogTitle">${racket.name}</h2>
+          </div>
+          ${score === null ? "" : scoreRing(score)}
+        </div>
+        <dl class="spec-list">${specs.map(([key, value]) => `<div><dt>${t(key)}</dt><dd>${value}</dd></div>`).join("")}</dl>
+        ${createStatBars(racket)}
+        <div class="buy-row">
+          <span class="price">${formatEuro(racket.price)}</span>
+          <a class="buy" href="${racket.url}" target="_blank" rel="noopener">${t("card.buy")}</a>
+          <button type="button" id="detailCompare" class="secondary" data-racket="${name}" onclick="compareFromDetails(this.dataset.racket)">${t(compareSelection.includes(racket.name) ? "browse.compareRemove" : "browse.compareAdd")}</button>
+        </div>
+        ${buildShopLinksHtml(racket)}
+        <p class="source-note">${t("card.source")}. ${t("card.priceText")}</p>
+      </div>
+    </div>
+    ${deal ? buildTipCard(deal, t("tip.older"), t("tip.olderText")(deal.season, Math.round(racket.price - deal.price))) : ""}
+    <h3 class="section-title">${t("detail.similar")}</h3>
+    <div class="mini-grid">${similarRackets(racket).map(miniCard).join("")}</div>`;
+}
+
+function miniCard(racket) {
+  return `<button type="button" class="mini-card" data-racket="${escapeAttr(racket.name)}" onclick="openRacket(this.dataset.racket)">
+    ${racketImageBlock(racket, true)}
+    <b>${racket.name}</b>
+    <small>${t("shape." + racket.form)} · ${formatEuro(racket.price)}</small>
+  </button>`;
+}
+
+function compareTopThree() {
+  if (!lastResults) return;
+  compareSelection = lastResults.topThree.map(r => r.name);
+  openBrowse({ showCompare: true });
+}
+
+// Search links, not direct product links: with hundreds of rackets across several shops, hardcoding
 // exact product URLs can't be kept accurate (pages move, models go out of stock). A search
 // query always resolves to something useful, and idealo covers many more German shops at once.
 const SHOP_SEARCH_LINKS = [
@@ -2382,7 +3033,7 @@ const SHOP_SEARCH_LINKS = [
 function buildShopLinksHtml(racket) {
   const q = encodeURIComponent(racket.name);
   const links = SHOP_SEARCH_LINKS.map(shop =>
-    `<a class="shop-link" href="${shop.url(q)}" target="_blank" rel="noopener sponsored">${shop.label}</a>`
+    `<a class="shop-link" href="${shop.url(q)}" target="_blank" rel="noopener">${shop.label}</a>`
   ).join("");
   return `<div class="shop-links"><span class="shop-links-label">${t("card.moreShops")}</span>${links}</div>`;
 }
@@ -2392,14 +3043,10 @@ function formatNumber(value) {
   return LANG === "de" ? str.replace(".", ",") : str;
 }
 
-function formatPrice(value) {
-  return formatNumber(value.toFixed(2));
-}
-
 function formatEuro(value, { signed = false, decimals = 2 } = {}) {
   const sign = value < 0 ? "−" : signed && value > 0 ? "+" : "";
   const amount = formatNumber(Math.abs(value).toFixed(decimals));
-  return LANG === "de" ? `${sign}${amount} €` : `${sign}€${amount}`;
+  return LANG === "de" ? `${sign}${amount}\u00a0€` : `${sign}€${amount}`;
 }
 
 function joinList(items) {
@@ -2754,7 +3401,7 @@ function tryRestoreSharedResult() {
   if (!Object.keys(cleanAnswers).length) return false;
   answers = cleanAnswers;
   testMode = decoded.m === "pro" ? "pro" : "quick";
-  activeQuestions = testMode === "pro" ? QUICK_QUESTION_DEFS.concat(PRO_EXTRA_QUESTION_DEFS) : QUICK_QUESTION_DEFS;
+  activeQuestions = questionsFor(testMode);
   refineWeights = sanitizeRefine(decoded.r);
   isSharedView = true;
   resultsRecorded = false;
@@ -2811,16 +3458,60 @@ function renderHeroFeature() {
   const r = heroFeatureRacket;
   if (!r) return;
   container.innerHTML = `
-    <div class="hero-feature-tile">
-      <svg viewBox="0 0 200 250" preserveAspectRatio="none"><rect x="14" y="14" width="172" height="222" rx="2"/><line x1="14" y1="125" x2="186" y2="125"/><line x1="14" y1="58" x2="186" y2="58"/><line x1="14" y1="192" x2="186" y2="192"/><line x1="100" y1="58" x2="100" y2="192"/></svg>
+    <button type="button" class="hero-feature-tile" data-racket="${escapeAttr(r.name)}" onclick="openRacket(this.dataset.racket)" aria-label="${escapeAttr(r.name)}: ${t("card.details")}">
+      ${COURT_LINES}
       <img src="${escapeAttr(thumbnailUrl(r.image, 720))}" alt="" onerror="this.remove()">
-    </div>
+    </button>
     <figcaption><b>${r.name}</b><span>${t("shape." + r.form)} · ${formatNumber(r.weight)} g · ${formatEuro(r.price)}</span></figcaption>`;
 }
 
+// New season on the home page: four models from different brands, a fresh mix per visit
+let homeNewPicks = null;
+function renderHomeNew() {
+  const fresh = RACKETS.filter(r => r.season === NEWEST_SEASON);
+  if (!homeNewPicks) {
+    const shuffled = fresh.map(r => [Math.random(), r]).sort((a, b) => a[0] - b[0]).map(pair => pair[1]);
+    const oneEach = shuffled.filter((r, i) => shuffled.findIndex(other => other.brand === r.brand) === i);
+    homeNewPicks = oneEach.concat(shuffled.filter(r => !oneEach.includes(r))).slice(0, 4);
+  }
+  getElement("homeNew").innerHTML = `<div class="section-head">
+      <h2 class="section-title">${t("home.newTitle")(NEWEST_SEASON)}</h2>
+      <button type="button" class="link-btn" onclick="openBrowse({ filters: { season: '${NEWEST_SEASON}' } })">${t("home.newAll")(fresh.length)}</button>
+    </div>
+    <div class="mini-grid">${homeNewPicks.map(miniCard).join("")}</div>`;
+}
+
+// Returning visitors: continue an unfinished quiz or reopen the last result
+function renderResume() {
+  const draft = loadSaved(DRAFT_KEY);
+  const last = ownProfile;
+  let html = "";
+  if (draft) {
+    const saved = answers, savedQuestions = activeQuestions;
+    answers = draft.a;
+    activeQuestions = questionsFor(draft.m);
+    const total = getVisibleQuestions().length;
+    answers = saved;
+    activeQuestions = savedQuestions;
+    html += `<button type="button" class="link-btn" onclick="resumeQuiz()">${t("home.resumeQuiz")(Math.min(draft.q + 1, total), total)}</button>`;
+  }
+  if (last && last.top && findRacketByName(last.top)) {
+    html += `<button type="button" class="link-btn" onclick="openLastResult()">${t("home.lastResult")(findRacketByName(last.top).name)}</button>`;
+  }
+  getElement("heroResume").innerHTML = html;
+}
+
+ownProfile = loadSaved(LAST_KEY);
 renderHeroStats();
 renderHeroFeature();
+renderHomeNew();
+renderResume();
 applyStaticTranslations();
+{
+  const dialog = getElement("racketDialog");
+  dialog.addEventListener("cancel", event => { event.preventDefault(); closeRacket(); });
+  dialog.addEventListener("click", event => { if (event.target === dialog) closeRacket(); });
+}
 getElement("langToggle").textContent = LANG === "de" ? "EN" : "DE";
 function restoreFromHash() {
   if (tryRestoreSharedResult() || tryRestoreInvite()) return;

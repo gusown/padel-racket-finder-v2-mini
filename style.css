@@ -542,46 +542,80 @@ select {
 
 /* Results */
 .results-head {
-  padding: 48px 0 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px 24px;
+  flex-wrap: wrap;
+  padding: 24px 0 20px;
+}
+
+.results-head .badge {
+  margin-bottom: 8px;
 }
 
 .results-head h1 {
-  font-size: clamp(38px, 7vw, 64px);
-  line-height: 1.04;
-  letter-spacing: -0.03em;
-  margin: 8px 0 12px;
+  font-size: clamp(32px, 5vw, 44px);
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  margin: 0 0 4px;
   color: var(--text);
 }
 
 .results-head p {
+  margin: 0;
   color: var(--text-muted);
 }
 
+.results-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.results-actions .secondary {
+  min-height: 40px;
+  padding: 8px 16px;
+  font-size: 14px;
+}
+
+.section-title {
+  font-size: 20px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  margin: 32px 0 12px;
+  color: var(--text);
+}
+
 /* Profile Stats */
-.profile {
+.profile-split {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 12px;
-  margin: 20px 0 32px;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  gap: 24px 48px;
+  align-items: center;
 }
 
 .stat {
-  background: var(--bg-card);
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.stat:last-child {
+  border-bottom: 0;
 }
 
 .stat b {
-  display: block;
-  font-size: 20px;
+  font-family: var(--mono);
+  font-size: 15px;
   font-weight: 500;
-  margin-bottom: 4px;
+  font-variant-numeric: tabular-nums;
   color: var(--text);
 }
 
 .stat span {
-  font-size: 13px;
+  font-size: 14px;
   color: var(--text-muted);
 }
 
@@ -708,7 +742,6 @@ select {
   font-size: 13px;
   font-weight: 500;
   color: var(--text-muted);
-  margin-bottom: 16px;
 }
 
 .top-pick .rank {
@@ -721,16 +754,6 @@ select {
   height: 8px;
   border-radius: 50%;
   background: var(--accent);
-}
-
-.rec-body {
-  display: flex;
-  gap: 20px;
-}
-
-.rec-main {
-  flex: 1;
-  min-width: 0;
 }
 
 /* Product photo tile: a light, court-white surface so every racket reads clearly */
@@ -782,7 +805,7 @@ select {
   justify-content: space-between;
   gap: 16px;
   align-items: flex-start;
-  margin-bottom: 16px;
+  margin-bottom: 8px;
 }
 
 .rec-title h2 {
@@ -793,10 +816,10 @@ select {
   color: var(--text);
 }
 
-.rec-title > div:first-child > div {
+.rec-meta {
   font-size: 14px;
   color: var(--text-muted);
-  margin-top: 4px;
+  margin: 0 0 12px;
 }
 
 .score {
@@ -1144,21 +1167,12 @@ select {
     grid-template-columns: 1fr;
   }
 
-  .profile {
-    grid-template-columns: repeat(2, 1fr);
+  .profile-split {
+    grid-template-columns: 1fr;
   }
 
   .card {
     padding: 24px 20px;
-  }
-
-  .rec-title {
-    display: block;
-  }
-
-  .score {
-    margin-top: 4px;
-    display: inline-block;
   }
 
   .mode-grid {
@@ -1176,10 +1190,6 @@ select {
 
   .analysis {
     padding: 20px 16px;
-  }
-
-  .rec-body {
-    flex-direction: column;
   }
 
   .card-image {
@@ -1427,7 +1437,7 @@ select {
 }
 
 .compare-table th:first-child,
-.compare-row-label {
+.compare-table .compare-row-label {
   text-align: left;
   color: var(--text-muted);
   font-weight: 400;
@@ -1486,6 +1496,10 @@ select {
 
 .hero-feature-tile {
   position: relative;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  cursor: pointer;
   aspect-ratio: 4 / 5;
   border-radius: 20px;
   background: radial-gradient(circle at 46% 38%, #f6f5f0, #d9d8cc 82%);
@@ -1497,7 +1511,7 @@ select {
 }
 
 /* faint court lines on the tile, static */
-.hero-feature-tile svg {
+.court-lines {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -1629,6 +1643,25 @@ select {
   gap: 16px;
 }
 
+/* Five products: three on top, two wider ones below, instead of one left alone */
+@media (min-width: 751px) {
+  .acc-grid:has(> :nth-child(5):last-child) {
+    grid-template-columns: repeat(6, 1fr);
+  }
+
+  .acc-grid:has(> :nth-child(5):last-child) > * {
+    grid-column: span 2;
+  }
+
+  .acc-grid:has(> :nth-child(5):last-child) > :nth-child(n + 4) {
+    grid-column: span 3;
+  }
+
+  .acc-grid:has(> :nth-child(6):last-child) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
 .acc-card {
   background: var(--bg-card-alt);
   border: 1px solid var(--border);
@@ -1733,9 +1766,18 @@ select {
 
 .browse-controls {
   display: grid;
-  grid-template-columns: 1.6fr repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 8px;
   margin-bottom: 20px;
+}
+
+.browse-controls .text-input {
+  grid-column: 1 / -1;
+}
+
+.browse-controls > * {
+  min-width: 0;
+  width: 100%;
 }
 
 .browse-select {
@@ -1835,21 +1877,9 @@ select {
   .browse-controls {
     grid-template-columns: 1fr 1fr;
   }
-
-  .browse-controls .text-input {
-    grid-column: 1 / -1;
-  }
 }
 
 @media (max-width: 650px) {
-  .browse-controls {
-    grid-template-columns: 1fr;
-  }
-
-  .browse-controls .text-input {
-    grid-column: auto;
-  }
-
   .compare-bar {
     flex-direction: column;
     align-items: flex-start;
@@ -2047,4 +2077,675 @@ select {
   .hero-stat b { font-size: 24px; }
   .bd-row { grid-template-columns: 1fr 40px; }
   .bd-track { grid-column: 1 / -1; grid-row: 2; }
+}
+
+/* Top match: large racket left, facts right, numbers below */
+.top-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: 32px;
+  align-items: center;
+}
+
+.court-tile.card-image {
+  position: relative;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  border-radius: 12px;
+}
+
+.court-tile img {
+  position: relative;
+  padding: 24px;
+}
+
+.top-main {
+  min-width: 0;
+}
+
+.top-pick .rec-title h2,
+.racket-dialog .rec-title h2 {
+  font-size: clamp(24px, 3.4vw, 32px);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+}
+
+.top-pick .reason {
+  font-size: 16px;
+  color: var(--text);
+}
+
+.top-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: start;
+  margin-top: 24px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border);
+}
+
+.top-details .breakdown {
+  border: 0;
+  padding: 0;
+  margin: 20px 0 0;
+  background: none;
+}
+
+.breakdown .hint {
+  margin: 4px 0 12px;
+}
+
+.buy-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.buy-row .buy {
+  margin-top: 0;
+}
+
+.price {
+  font-family: var(--mono);
+  font-size: 20px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  color: var(--text);
+  margin-right: 4px;
+}
+
+/* Places two and three */
+.alt-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.alt-card {
+  display: flex;
+  flex-direction: column;
+  margin: 0 0 16px;
+  padding: 16px;
+}
+
+.alt-grid .alt-card {
+  margin: 0;
+}
+
+.alt-card .rec-title {
+  margin-top: 16px;
+}
+
+.alt-card .rec-title h2 {
+  font-size: 19px;
+}
+
+.alt-card .score-ring {
+  width: 64px;
+  height: 64px;
+}
+
+.alt-card .score-ring .score {
+  font-size: 12px;
+}
+
+.alt-card .buy-row {
+  margin-top: auto;
+  padding-top: 8px;
+}
+
+.alt-card .price {
+  font-size: 17px;
+  flex-basis: 100%;
+}
+
+.alt-card .buy,
+.alt-card .secondary {
+  min-height: 44px;
+  padding: 8px 16px;
+  font-size: 15px;
+}
+
+/* A racket photo (and its name) that opens the detail sheet */
+.tile-button {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: 12px;
+  background: none;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.tile-button .card-image {
+  width: 100%;
+  height: 220px;
+}
+
+.card-image img {
+  transition: transform 0.3s var(--ease);
+}
+
+@media (hover: hover) {
+  .tile-button:hover .card-image img,
+  .mini-card:hover .card-image img,
+  .hero-feature-tile:hover img {
+    transform: scale(1.04);
+  }
+}
+
+/* Tips: one quiet row each */
+.tip-list-cards {
+  display: grid;
+  gap: 8px;
+}
+
+.tip-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--bg-card);
+  color: var(--text);
+  font-size: 14px;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.15s var(--ease);
+}
+
+.tip-card:hover {
+  border-color: var(--border-strong);
+}
+
+.tip-card .card-image {
+  width: 72px;
+  height: 72px;
+  border-radius: 8px;
+}
+
+.tip-card .card-image img {
+  padding: 4px;
+}
+
+.tip-text {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  color: var(--text-muted);
+}
+
+.tip-text small {
+  font-size: 12px;
+  color: var(--text-faint);
+}
+
+.tip-text b {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.tip-price {
+  font-family: var(--mono);
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* Small racket cards: new season on the home page, similar rackets in the sheet */
+.home-new {
+  padding: 8px 0 24px;
+}
+
+.section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.section-head .section-title,
+.section-head .link-btn,
+.hero-resume .link-btn {
+  margin: 0;
+}
+
+.mini-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.racket-dialog .mini-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.mini-card {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--text);
+  font-size: 14px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.mini-card .card-image {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  margin-bottom: 12px;
+}
+
+.mini-card b {
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.mini-card small {
+  margin-top: 4px;
+  font-size: 13px;
+  color: var(--text-faint);
+}
+
+.hero-resume {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  margin-top: 12px;
+}
+
+.hero-resume:empty {
+  display: none;
+}
+
+/* Racket detail sheet */
+.racket-dialog {
+  width: min(880px, calc(100vw - 32px));
+  max-height: min(860px, calc(100dvh - 32px));
+  padding: 24px;
+  border: 1px solid var(--border-strong);
+  border-radius: 20px;
+  background: var(--bg-card);
+  color: var(--text);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-strong) transparent;
+}
+
+.racket-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.72);
+}
+
+.racket-dialog[open] {
+  animation: sheetIn 0.25s var(--ease);
+}
+
+@keyframes sheetIn {
+  from { opacity: 0; transform: translateY(12px); }
+}
+
+body:has(.racket-dialog[open]) {
+  overflow: hidden;
+}
+
+.racket-dialog .top-grid {
+  align-items: start;
+}
+
+.racket-dialog .rec-title {
+  padding-right: 48px;
+}
+
+.racket-dialog .score-ring {
+  width: 72px;
+  height: 72px;
+}
+
+.racket-dialog .score-ring .score {
+  font-size: 13px;
+}
+
+.racket-dialog .buy {
+  background: var(--accent);
+}
+
+.racket-dialog .tip-card {
+  margin-top: 24px;
+  background: var(--bg-card-alt);
+}
+
+.dialog-close {
+  position: sticky;
+  top: 0;
+  float: right;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin: -8px -8px 0 0;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  background: var(--bg-card-alt);
+  color: var(--text);
+  cursor: pointer;
+}
+
+.dialog-close:hover {
+  background: var(--bg-hover);
+}
+
+.spec-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(112px, 1fr));
+  gap: 12px 16px;
+  margin: 12px 0 0;
+}
+
+.spec-list dt {
+  font-size: 12px;
+  color: var(--text-faint);
+}
+
+.spec-list dd {
+  margin: 0;
+  font-size: 14px;
+}
+
+/* Racket search suggestions */
+.suggestions {
+  display: grid;
+  gap: 4px;
+  margin-top: 8px;
+}
+
+.suggestions:empty {
+  display: none;
+}
+
+.suggestion {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 56px;
+  padding: 4px 12px 4px 4px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg-card-alt);
+  color: var(--text);
+  text-align: left;
+  cursor: pointer;
+}
+
+.suggestion:hover {
+  background: var(--bg-hover);
+}
+
+.suggestion .card-image {
+  width: 48px;
+  height: 48px;
+  border-radius: 6px;
+}
+
+.suggestion .card-image img {
+  padding: 4px;
+}
+
+.suggestion span {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.suggestion b {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.suggestion small {
+  font-size: 12px;
+  color: var(--text-faint);
+}
+
+/* Browse */
+.browse-card .tile-button .card-image {
+  height: 180px;
+}
+
+.browse-card h3,
+.compare-pick h3 {
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.3;
+  margin: 12px 4px 0;
+  color: var(--text);
+}
+
+.browse-card-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.browse-card-meta {
+  margin-bottom: 8px;
+}
+
+.browse-price {
+  font-family: var(--mono);
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 8px;
+}
+
+.browse-toggle {
+  margin-top: auto;
+}
+
+.browse-count {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 32px;
+  margin-bottom: 12px;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.browse-count .link-btn {
+  margin: 0;
+}
+
+.browse-more {
+  display: block;
+  margin: 20px auto 0;
+}
+
+/* Once the comparison is open, the bar no longer has to follow along */
+.compare-bar.resting {
+  position: static;
+}
+
+.compare-picks {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
+  gap: 12px;
+  margin: 16px 0 8px;
+}
+
+.compare-pick {
+  display: flex;
+  flex-direction: column;
+}
+
+.compare-pick .card-image {
+  height: 180px;
+}
+
+.compare-pick .buy {
+  justify-content: center;
+  margin-top: auto;
+  min-height: 40px;
+  padding: 8px 12px;
+  font-size: 14px;
+  background: var(--bg-card-alt);
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+.compare-pick h3 {
+  margin-bottom: 12px;
+}
+
+@media (max-width: 760px) {
+  .top-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .court-tile.card-image {
+    height: auto;
+    aspect-ratio: 1;
+  }
+
+  .top-details {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .recommendation {
+    padding: 16px;
+  }
+
+  .alt-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mini-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .racket-dialog {
+    width: 100vw;
+    max-width: 100vw;
+    max-height: 94dvh;
+    margin: auto 0 0;
+    padding: 16px;
+    border-radius: 20px 20px 0 0;
+  }
+
+  .racket-dialog .mini-grid {
+    gap: 12px;
+  }
+
+  .racket-dialog .court-tile.card-image {
+    aspect-ratio: 4 / 3;
+  }
+
+  .racket-dialog .rec-title {
+    padding-right: 0;
+  }
+
+  .dialog-close {
+    margin: 0;
+    margin-bottom: -44px;
+    transform: translate(-8px, 8px);
+  }
+}
+
+@media (max-width: 650px) {
+  .results-actions {
+    width: 100%;
+  }
+
+  .results-actions .secondary {
+    flex: 1;
+  }
+
+  .tip-card {
+    display: grid;
+    grid-template-columns: 72px minmax(0, 1fr);
+    gap: 4px 12px;
+  }
+
+  .tip-card .card-image {
+    grid-row: span 2;
+  }
+
+  .browse-cards {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .browse-card {
+    padding: 8px;
+  }
+
+  .browse-card .tile-button .card-image {
+    height: 150px;
+  }
+
+  .browse-toggle {
+    padding: 8px;
+    font-size: 13px;
+  }
+
+  .compare-picks {
+    gap: 8px;
+  }
+
+  .compare-table {
+    table-layout: fixed;
+    font-size: 12px;
+  }
+
+  .compare-table th,
+  .compare-table td {
+    padding: 10px 2px;
+    white-space: normal;
+    hyphens: manual;
+  }
+
+  .compare-table th:first-child,
+  .compare-table .compare-row-label {
+    width: 84px;
+    padding-left: 0;
+    font-size: 11px;
+  }
+
+  .compare-table th {
+    font-size: 11px;
+  }
+
+  .compare-pick .card-image {
+    height: 110px;
+  }
+
+  .compare-pick h3 {
+    font-size: 12px;
+    margin: 8px 0;
+  }
+
+  .compare-pick .buy {
+    padding: 8px 4px;
+    font-size: 12px;
+  }
 }

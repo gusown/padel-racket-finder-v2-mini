@@ -488,7 +488,7 @@ const UI = {
     "results.title": "Dein Match",
     "results.desc": n => `Dein Profil im Vergleich mit allen ${n} Schlägern im Finder.`,
     "analysis.title": "Dein Profil und dein Match",
-    "analysis.desc": "Hell: was du dir wünschst. Gestrichelt: was dein Top-Match kann.",
+    "analysis.desc": "Durchgezogen: was du dir wünschst. Gestrichelt: was dein Top-Match kann.",
     "analysis.legendUser": "Dein Profil",
     "radar.control": "Kontrolle",
     "radar.power": "Power",
@@ -553,7 +553,7 @@ const UI = {
     "feel.Stiff / Power": "hart",
     "level.Beginner": "Einsteiger",
     "level.Intermediate": "Mittelklasse",
-    "level.Advanced": "Fortgeschritten/Profi",
+    "level.Advanced": "Fortgeschritten/\u200bProfi",
     "coreText": feel => `Kern ${feel}`,
     "lang.toggle": "Sprache wechseln",
     "share.invalid": "Dieser Link ist leider ungültig oder unvollständig.",
@@ -646,7 +646,9 @@ const UI = {
     "current.badge": "Upgrade-Check",
     "current.title": "Welchen Schläger spielst du gerade?",
     "current.desc": "Wähle dein aktuelles Modell aus der Liste — wir zeigen dir, was sich mit deinem Top-Match konkret verbessern würde.",
-    "current.placeholder": "Modell eingeben, z. B. Vertex oder AT10",
+    "current.knownTitle": "Dein Schläger im direkten Vergleich",
+    "current.knownDesc": "Das ändert sich mit deinem Top-Match. Du kannst auch ein anderes Modell eingeben.",
+    "current.placeholder": "z. B. Vertex oder AT10",
     "current.vsTop": name => `Dein aktueller Schläger → ${name}`,
     "current.priceDiff": diff => `Preisunterschied zum Top-Match: ${diff}.`,
     "current.notFound": "Modell nicht gefunden. Bitte aus den Vorschlägen wählen.",
@@ -907,7 +909,7 @@ const UI = {
     "feel.Stiff / Power": "hard",
     "level.Beginner": "Beginner",
     "level.Intermediate": "Mid-range",
-    "level.Advanced": "Advanced/Pro",
+    "level.Advanced": "Advanced/\u200bPro",
     "coreText": feel => `${feel} core`,
     "lang.toggle": "Switch language",
     "share.invalid": "This link is invalid or incomplete.",
@@ -1000,7 +1002,9 @@ const UI = {
     "current.badge": "Upgrade check",
     "current.title": "Which racket do you play right now?",
     "current.desc": "Pick your current model from the list — we'll show you exactly what would improve with your top match.",
-    "current.placeholder": "Type a model, e.g. Vertex or AT10",
+    "current.knownTitle": "Your racket side by side",
+    "current.knownDesc": "This is what changes with your top match. You can also type another model.",
+    "current.placeholder": "e.g. Vertex or AT10",
     "current.vsTop": name => `Your current racket → ${name}`,
     "current.priceDiff": diff => `Price difference to your top match: ${diff}.`,
     "current.notFound": "Model not found. Please pick one from the suggestions.",
@@ -2938,11 +2942,12 @@ function buildAccessoriesSection() {
 // --- Upgrade check: compare your current racket against your top match ---
 
 function buildCurrentRacketSection() {
+  const known = findRacketByName(getAnswer("currentRacket"));
   return `<section class="analysis anim-in">
     <div class="badge">${t("current.badge")}</div>
-    <h2 class="analysis-title">${t("current.title")}</h2>
-    <p class="hint">${t("current.desc")}</p>
-    <input type="text" id="currentRacketInput" class="text-input" placeholder="${t("current.placeholder")}" aria-label="${t("current.placeholder")}" value="${(findRacketByName(getAnswer("currentRacket")) || {}).name || ""}" oninput="applyCurrentRacket()" autocomplete="off">
+    <h2 class="analysis-title">${t(known ? "current.knownTitle" : "current.title")}</h2>
+    <p class="hint">${t(known ? "current.knownDesc" : "current.desc")}</p>
+    <input type="text" id="currentRacketInput" class="text-input" placeholder="${t("current.placeholder")}" aria-label="${t("current.placeholder")}" value="${known ? known.name : ""}" oninput="applyCurrentRacket()" autocomplete="off">
     <div id="currentRacketSuggestions" class="suggestions"></div>
     <div id="currentRacketResult"></div>
   </section>`;
@@ -3356,7 +3361,7 @@ function createTopCard(racket) {
     </div>
     <div class="top-details">
       ${createStatBars(racket)}
-      ${buildScoreBreakdown(racket, { open: true })}
+      ${buildScoreBreakdown(racket, { open: !matchMedia("(max-width: 650px)").matches })}
     </div>
   </article>`;
 }

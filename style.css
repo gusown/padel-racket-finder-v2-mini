@@ -483,14 +483,6 @@ select {
   margin-top: 4px;
 }
 
-/* Range */
-.range {
-  width: 100%;
-  accent-color: var(--text-muted);
-  cursor: pointer;
-  height: 32px;
-}
-
 .text-input {
   width: 100%;
   padding: 12px 16px;
@@ -1118,7 +1110,7 @@ select {
     grid-template-columns: 1fr;
   }
 
-  .stage-labels span:not(.active) {
+  .stage-labels {
     display: none;
   }
 
@@ -1174,8 +1166,14 @@ select {
     font-size: 26px;
   }
 
+  /* "Back" stays small, so "next" is the easy target and long questions need less scrolling */
+  .actions .secondary {
+    flex: 0 0 auto;
+    padding-inline: 20px;
+  }
+
   .actions {
-    flex-direction: column;
+    flex-wrap: wrap;
   }
 }
 
@@ -1275,7 +1273,7 @@ select {
 
 .refine-slider {
   width: 100%;
-  accent-color: var(--accent);
+  accent-color: var(--text-muted);
   cursor: pointer;
   height: 28px;
 }
@@ -2073,7 +2071,8 @@ select {
 @media (max-width: 560px) {
   .hero-stats { gap: 20px; }
   .hero-stat b { font-size: 24px; }
-  .bd-row { grid-template-columns: 1fr 40px; }
+  .bd-row { grid-template-columns: 1fr 40px; gap: 8px 12px; margin: 0 0 20px; }
+  .bd-row:last-child { margin-bottom: 0; }
   .bd-track { grid-column: 1 / -1; grid-row: 2; }
 }
 
@@ -2193,7 +2192,7 @@ select {
 
 .alt-card .buy-row {
   margin-top: auto;
-  padding-top: 8px;
+  padding-top: 16px;
 }
 
 .alt-card .price {
@@ -3225,5 +3224,79 @@ body:has(.racket-dialog[open]) {
 @media (min-width: 651px) and (max-width: 1040px) {
   .progress-top {
     padding-right: 64px;
+  }
+}
+
+@media (max-width: 650px) {
+  .browse-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .browse-card-meta {
+    overflow-wrap: anywhere;
+  }
+
+  /* Text links need a finger-sized target too */
+  .link-btn,
+  .link-btn.partner-invite-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+    text-align: left;
+  }
+
+  .hero-resume {
+    gap: 0;
+  }
+}
+
+/* Small phones: the row label moves above its values, otherwise three columns overlap */
+@media (max-width: 400px) {
+  .compare-table thead tr,
+  .compare-table tbody tr {
+    display: flex;
+    flex-wrap: wrap;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .compare-table th,
+  .compare-table td {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 4px 2px 10px;
+    border: 0;
+    font-size: 13px;
+  }
+
+  .compare-table th {
+    align-self: flex-end;
+    font-size: 12px;
+  }
+
+  .compare-table th:first-child {
+    display: none;
+  }
+
+  .compare-table .compare-row-label {
+    flex: 0 0 100%;
+    padding: 10px 0 0;
+    font-size: 12px;
+    text-align: center;
+  }
+
+  .compare-table td.compare-best {
+    background: none;
+  }
+}
+
+@media (max-width: 360px) {
+  .actions {
+    gap: 8px;
+  }
+
+  .actions .primary,
+  .actions .secondary {
+    padding-inline: 12px;
+    font-size: 15px;
   }
 }

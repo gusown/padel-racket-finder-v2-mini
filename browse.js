@@ -29,6 +29,10 @@ function openBrowse(options = {}) {
   renderBrowseControls();
   renderBrowseGrid();
   renderCompareView();
+  // On a phone the filters fill the first screen, so go straight to the comparison that was asked for
+  if (options.showCompare && matchMedia("(max-width: 650px)").matches) {
+    window.scrollTo(0, getElement("browseCompareView").getBoundingClientRect().top + window.scrollY - 16);
+  }
 }
 
 function closeBrowse(options = {}) {
@@ -194,7 +198,7 @@ function buildCompareTable(rackets) {
     [t("detail.shape"), r => t("shape." + r.form)],
     [t("detail.balance"), r => t("balance." + r.balance)],
     [t("detail.core"), r => t("feel." + r.feel)],
-    [t("detail.level"), r => t("level." + r.level).replace("Fortgeschritten/", "Fortge\u00adschritten/\u200b").replace("/P", "/\u200bP")] // break points for phones
+    [t("detail.level"), r => t("level." + r.level).replace("Fortgeschritten", "Fortge\u00adschritten")] // break point for phones
   ];
   textRows.forEach(([label, getter]) => {
     html += `<tr><td class="compare-row-label">${label}</td>${rackets.map(r => `<td>${getter(r)}</td>`).join("")}</tr>`;

@@ -486,19 +486,9 @@ select {
 /* Range */
 .range {
   width: 100%;
-  accent-color: var(--accent);
+  accent-color: var(--text-muted);
   cursor: pointer;
   height: 32px;
-}
-
-.range-value {
-  text-align: center;
-  font-family: var(--mono);
-  font-size: 32px;
-  font-weight: 500;
-  font-variant-numeric: tabular-nums;
-  margin: 12px;
-  color: var(--text);
 }
 
 .text-input {
@@ -538,6 +528,12 @@ select {
 .actions .primary,
 .actions .secondary {
   flex: 1;
+}
+
+/* "Back" on its own stays a side action instead of filling the row */
+.actions .secondary:only-child {
+  flex: 0 1 auto;
+  min-width: 128px;
 }
 
 /* Results */
@@ -587,39 +583,6 @@ select {
 }
 
 /* Profile Stats */
-.profile-split {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
-  gap: 24px 48px;
-  align-items: center;
-}
-
-.stat {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  padding: 12px 0;
-  border-bottom: 1px solid var(--border);
-}
-
-.stat:last-child {
-  border-bottom: 0;
-}
-
-.stat b {
-  font-family: var(--mono);
-  font-size: 15px;
-  font-weight: 500;
-  font-variant-numeric: tabular-nums;
-  color: var(--text);
-}
-
-.stat span {
-  font-size: 14px;
-  color: var(--text-muted);
-}
-
-/* Analysis / Radar chart */
 .analysis {
   background: var(--bg-card);
   border: 1px solid var(--border);
@@ -1167,10 +1130,6 @@ select {
     grid-template-columns: 1fr;
   }
 
-  .profile-split {
-    grid-template-columns: 1fr;
-  }
-
   .card {
     padding: 24px 20px;
   }
@@ -1326,20 +1285,26 @@ select {
 }
 
 /* Confidence badge */
-.confidence-badge {
+.result-check {
+  display: grid;
+  gap: 4px;
+  padding: 16px 20px;
+  margin: 0 0 16px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--bg-card);
+}
+
+.result-check h3 {
   display: flex;
   align-items: center;
   gap: 8px;
-  padding: 12px 16px;
-  border-radius: 10px;
-  font-size: 13px;
-  margin: 0 0 16px;
-  border: 1px solid var(--border);
-  background: var(--bg-card);
-  color: var(--text-muted);
+  margin: 0;
+  font-size: 15px;
+  font-weight: 500;
 }
 
-.confidence-badge::before {
+.result-check h3::before {
   content: "";
   flex-shrink: 0;
   width: 8px;
@@ -1348,12 +1313,45 @@ select {
   background: var(--text-faint);
 }
 
-.confidence-badge.clear {
-  color: var(--text);
+.result-check.solid h3::before {
+  background: var(--accent);
 }
 
-.confidence-badge.clear::before {
-  background: var(--accent);
+.result-check.close h3::before {
+  background: var(--accent-3);
+}
+
+.result-check p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+  font-size: 13px;
+  color: var(--text-faint);
+}
+
+.chip {
+  min-height: 32px;
+  padding: 0 12px;
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  background: none;
+  color: var(--text);
+  font-size: 13px;
+  cursor: pointer;
+  transition: background-color 0.15s var(--ease);
+}
+
+.chip:hover {
+  background: var(--bg-hover);
 }
 
 /* Upgrade check */
@@ -2747,5 +2745,485 @@ body:has(.racket-dialog[open]) {
   .compare-pick .buy {
     padding: 8px 4px;
     font-size: 12px;
+  }
+}
+
+/* Duel questions: two sides, five steps in between */
+.duel {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.duel-side {
+  display: grid;
+  gap: 4px;
+  align-content: start;
+  min-height: 96px;
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--bg-card-alt);
+  color: var(--text);
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.15s var(--ease), border-color 0.15s var(--ease);
+}
+
+.duel-side:last-child {
+  text-align: right;
+}
+
+.duel-side b {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.duel-side span {
+  color: var(--text-muted);
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.duel-side:hover,
+.duel-side.leading {
+  background: var(--bg-hover);
+  border-color: var(--border-strong);
+}
+
+.duel-scale {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  margin-top: 16px;
+}
+
+.duel-scale::before {
+  content: "";
+  position: absolute;
+  left: 10%;
+  right: 10%;
+  top: 23px;
+  height: 2px;
+  background: var(--border-strong);
+}
+
+.duel-step {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  gap: 8px;
+  min-height: 72px;
+  padding: 12px 2px 0;
+  border: 0;
+  border-radius: 10px;
+  background: none;
+  color: var(--text-muted);
+  font-size: 13px;
+  line-height: 1.25;
+  cursor: pointer;
+}
+
+.duel-step i {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border: 2px solid var(--text-faint);
+  border-radius: 50%;
+  background: var(--bg-card);
+  transition: border-color 0.15s var(--ease), background-color 0.15s var(--ease);
+}
+
+.duel-step:hover {
+  color: var(--text);
+}
+
+.duel-step:hover i {
+  border-color: var(--text);
+}
+
+.duel-step.selected {
+  color: var(--text);
+}
+
+.duel-step.selected i {
+  border-color: var(--accent);
+  background: var(--accent);
+}
+
+.duel-side:focus-visible,
+.duel-step:focus-visible,
+.chip:focus-visible,
+.answer-list summary:focus-visible,
+.method summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.racket-choice {
+  margin-top: 16px;
+}
+
+/* The three rackets in the lead while answering */
+.live-picks {
+  margin-top: 16px;
+}
+
+.live-title {
+  margin-bottom: 12px;
+  color: var(--text-faint);
+  font-size: 13px;
+}
+
+.live-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.live-pick {
+  display: grid;
+  grid-template-columns: 88px minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+  line-height: 1.35;
+  color: var(--text-muted);
+}
+
+.live-pick .card-image {
+  width: 88px;
+  height: 104px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Shop photos leave a wide margin around the racket, so small tiles crop into it */
+.live-pick .card-image img {
+  padding: 0;
+  scale: 1.2;
+}
+
+.live-pick.is-new {
+  animation: live-in 0.3s var(--ease);
+}
+
+@keyframes live-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+/* What to look for: target values from the answers next to the top match */
+.spec-rows {
+  margin: 0;
+}
+
+.spec-rows > div {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1.3fr) minmax(0, 1fr);
+  gap: 4px 24px;
+  align-items: start;
+  padding: 16px 0;
+  border-top: 1px solid var(--border);
+}
+
+.spec-rows dt {
+  color: var(--text-muted);
+  font-size: 14px;
+  line-height: 24px;
+}
+
+.spec-rows dd {
+  margin: 0;
+}
+
+.spec-rows b {
+  display: block;
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 24px;
+}
+
+.spec-rows small {
+  display: block;
+  color: var(--text-muted);
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.spec-rows .spec-head {
+  padding: 0 0 8px;
+  border: 0;
+  color: var(--text-faint);
+  font-size: 13px;
+}
+
+.spec-rows .spec-match small {
+  display: none;
+}
+
+.spec-match span {
+  margin-right: 8px;
+  font-size: 15px;
+}
+
+.spec-match em {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-muted);
+  font-size: 13px;
+  font-style: normal;
+}
+
+.spec-match em::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.spec-match.gap-1 em::before {
+  background: var(--text-faint);
+}
+
+.spec-match.gap-2 em::before {
+  background: var(--accent-3);
+}
+
+.caution {
+  margin: 8px 0 0;
+  color: var(--text-muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.caution b {
+  color: var(--text);
+  font-weight: 500;
+}
+
+/* Answers */
+.answer-list summary,
+.method summary {
+  cursor: pointer;
+  list-style: none;
+}
+
+.answer-list summary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 24px;
+  column-gap: 16px;
+}
+
+.answer-list summary .hint {
+  margin: 0;
+}
+
+.answer-list summary::-webkit-details-marker,
+.method summary::-webkit-details-marker {
+  display: none;
+}
+
+.answer-list summary::after {
+  content: "";
+  grid-area: 1 / 2 / 3 / 3;
+  align-self: center;
+  justify-self: center;
+  width: 8px;
+  height: 8px;
+  border: solid var(--text-muted);
+  border-width: 0 2px 2px 0;
+  transform: translateY(-2px) rotate(45deg);
+  transition: transform 0.2s var(--ease);
+}
+
+.answer-list[open] summary::after {
+  transform: translateY(2px) rotate(-135deg);
+}
+
+.answer-list ul {
+  margin: 20px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.answer-list li {
+  display: grid;
+  grid-template-columns: 176px minmax(0, 1fr) auto;
+  gap: 4px 16px;
+  align-items: center;
+  min-height: 48px;
+  padding: 8px 0;
+  border-top: 1px solid var(--border);
+  font-size: 14px;
+}
+
+.answer-list .link-btn {
+  min-height: 32px;
+  margin: 0;
+}
+
+.answer-list li > span {
+  color: var(--text-muted);
+}
+
+.answer-list li > b {
+  font-weight: 500;
+}
+
+/* Trying a racket before buying */
+.test-steps {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px 32px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+
+.test-steps li {
+  counter-increment: step;
+  display: grid;
+  grid-template-columns: 24px minmax(0, 1fr);
+  gap: 4px 8px;
+}
+
+.test-steps li::before {
+  content: counter(step);
+  grid-row: 1 / 3;
+  font-family: var(--mono);
+  font-size: 14px;
+  line-height: 22px;
+  color: var(--text-faint);
+}
+
+.test-steps b {
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 22px;
+}
+
+.test-steps span {
+  color: var(--text-muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.method {
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+}
+
+.method summary {
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-color: var(--text-faint);
+  text-underline-offset: 4px;
+}
+
+.method ul {
+  display: grid;
+  gap: 12px;
+  max-width: 72ch;
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+  color: var(--text-muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.method a {
+  color: var(--text);
+}
+
+@media (max-width: 650px) {
+  .duel-side {
+    min-height: 0;
+    padding: 16px 12px;
+  }
+
+  .duel-side b {
+    font-size: 16px;
+  }
+
+  .duel-side span {
+    font-size: 13px;
+  }
+
+  .duel-step {
+    font-size: 12px;
+  }
+
+  .live-pick {
+    grid-template-columns: 1fr;
+    align-content: start;
+    gap: 8px;
+    font-size: 12px;
+  }
+
+  .live-pick .card-image {
+    width: 100%;
+    height: 128px;
+  }
+
+  .live-pick > span {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+  }
+
+  .spec-rows > div {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+
+  .spec-match {
+    margin-top: 4px;
+  }
+
+  .spec-rows .spec-head {
+    display: none;
+  }
+
+  .spec-rows .spec-match small {
+    display: inline;
+    margin-right: 8px;
+  }
+
+  .answer-list li {
+    grid-template-columns: minmax(0, 1fr) auto;
+    padding: 12px 0;
+  }
+
+  .answer-list li > b {
+    grid-area: 2 / 1;
+  }
+
+  .answer-list li > button {
+    grid-area: 1 / 2 / 3 / 3;
+  }
+
+  .test-steps {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+/* Between phone and desktop the language toggle sits right above the progress line */
+@media (min-width: 651px) and (max-width: 1040px) {
+  .progress-top {
+    padding-right: 64px;
   }
 }

@@ -12,7 +12,7 @@
   <meta property="og:site_name" content="Padel Racket Finder">
   <meta property="og:url" content="https://gusown.github.io/padel-racket-finder-v2-mini/">
   <meta property="og:title" content="Padel Racket Finder — finde deinen perfekten Schläger">
-  <meta property="og:description" content="290 echte Schläger, 20 Marken, ein kurzer Test — kostenlos und ohne Anmeldung. Finde in ein paar Minuten den Schläger, der zu deinem Spiel passt.">
+  <meta property="og:description" content="317 echte Schläger, 22 Marken, ein kurzer Test — kostenlos und ohne Anmeldung. Finde in ein paar Minuten den Schläger, der zu deinem Spiel passt.">
   <meta property="og:image" content="https://gusown.github.io/padel-racket-finder-v2-mini/icons/og-image.png?v=2">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -20,7 +20,7 @@
   <meta property="og:locale" content="de_DE">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Padel Racket Finder — finde deinen perfekten Schläger">
-  <meta name="twitter:description" content="290 echte Schläger, 20 Marken, ein kurzer Test — kostenlos und ohne Anmeldung.">
+  <meta name="twitter:description" content="317 echte Schläger, 22 Marken, ein kurzer Test — kostenlos und ohne Anmeldung.">
   <meta name="twitter:image" content="https://gusown.github.io/padel-racket-finder-v2-mini/icons/og-image.png?v=2">
 
   <link rel="manifest" href="manifest.json">
@@ -58,18 +58,18 @@
     <section id="modeSelect" class="hidden mode-select">
       <div class="badge" data-i18n="mode.badge">Wähle deinen Test</div>
       <h1 data-i18n="mode.title">Quick oder Pro?</h1>
-      <p data-i18n="mode.desc">Beide Tests matchen dich gegen dieselbe kuratierte Schläger-Auswahl — der Pro-Test stellt nur mehr und tiefere Fragen für eine präzisere Empfehlung.</p>
+      <p data-i18n="mode.desc">Beide Tests rechnen gleich und mit denselben Schlägern. Der Pro Test fragt zusätzlich nach Vorlieben.</p>
       <div class="mode-grid">
         <button id="quickModeBtn" class="mode-card">
           <div class="mode-card-title" data-i18n="mode.quickTitle">Quick Test</div>
-          <div class="mode-card-meta" data-i18n="mode.quickMeta">17–19 Fragen · ca. 4–6 Min</div>
-          <p class="mode-card-desc" data-i18n="mode.quickDesc">Spielstil, Technik, Wünsche und Budget — eine schnelle, verlässliche Empfehlung.</p>
+          <div class="mode-card-meta" data-i18n="mode.quickMeta">13–16 Fragen · ca. 3 Min</div>
+          <p class="mode-card-desc" data-i18n="mode.quickDesc">Fragt nur nach deinem Spiel. Du brauchst kein Vorwissen über Schläger.</p>
           <span class="mode-card-cta" data-i18n="mode.quickCta">Quick Test starten →</span>
         </button>
         <button id="proModeBtn" class="mode-card mode-card-pro">
           <div class="mode-card-title" data-i18n="mode.proTitle">Pro Test</div>
-          <div class="mode-card-meta" data-i18n="mode.proMeta">bis zu 28 Fragen · ca. 8–10 Min</div>
-          <p class="mode-card-desc" data-i18n="mode.proDesc">Zusätzlich: Gewicht, Balance-Gefühl, Wettkampf-Niveau, Verletzungsdetails, Indoor/Outdoor, Markenpräferenz und Budget-Flexibilität für die präziseste Empfehlung.</p>
+          <div class="mode-card-meta" data-i18n="mode.proMeta">20–23 Fragen · ca. 5 Min</div>
+          <p class="mode-card-desc" data-i18n="mode.proDesc">Zusätzlich deine Vorlieben bei Kopfform, Gewicht, Balance und Marken, plus No-Gos. Gut, wenn du schon Schläger kennst.</p>
           <span class="mode-card-cta" data-i18n="mode.proCta">Pro Test starten →</span>
         </button>
       </div>
@@ -82,6 +82,7 @@
         <div class="progress" id="progressBar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="bar"></div></div>
       </div>
       <div id="questionCard" class="card"></div>
+      <div id="livePicks" class="live-picks hidden" aria-hidden="true"><div class="live-title"></div><div class="live-row"></div></div>
     </section>
 
     <section id="results" class="hidden"></section>

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Padel Racket Finder · Mini</title>
+  <title>Padel Racket Finder — finde deinen perfekten Schläger</title>
   <meta name="description" content="Finde den Padel-Schläger, der am besten zu deinem Spiel, Niveau und Budget passt — inkl. visueller Profil-Analyse.">
   <meta name="theme-color" content="#0a0a0b">
 
@@ -12,16 +12,16 @@
   <meta property="og:site_name" content="Padel Racket Finder">
   <meta property="og:url" content="https://gusown.github.io/padel-racket-finder-v2-mini/">
   <meta property="og:title" content="Padel Racket Finder — finde deinen perfekten Schläger">
-  <meta property="og:description" content="184 echte Schläger, 18 Marken, ein kurzer Test — kostenlos und ohne Anmeldung. Finde in ein paar Minuten den Schläger, der zu deinem Spiel passt.">
-  <meta property="og:image" content="https://gusown.github.io/padel-racket-finder-v2-mini/icons/og-image.png">
+  <meta property="og:description" content="290 echte Schläger, 20 Marken, ein kurzer Test — kostenlos und ohne Anmeldung. Finde in ein paar Minuten den Schläger, der zu deinem Spiel passt.">
+  <meta property="og:image" content="https://gusown.github.io/padel-racket-finder-v2-mini/icons/og-image.png?v=2">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Padel Racket Finder — finde deinen perfekten Schläger">
   <meta property="og:locale" content="de_DE">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Padel Racket Finder — finde deinen perfekten Schläger">
-  <meta name="twitter:description" content="184 echte Schläger, 18 Marken, ein kurzer Test — kostenlos und ohne Anmeldung.">
-  <meta name="twitter:image" content="https://gusown.github.io/padel-racket-finder-v2-mini/icons/og-image.png">
+  <meta name="twitter:description" content="290 echte Schläger, 20 Marken, ein kurzer Test — kostenlos und ohne Anmeldung.">
+  <meta name="twitter:image" content="https://gusown.github.io/padel-racket-finder-v2-mini/icons/og-image.png?v=2">
 
   <link rel="manifest" href="manifest.json">
   <link rel="icon" href="icons/icon-192.png">
@@ -48,10 +48,12 @@
         </button>
       </div>
       <div class="meta anim-in" style="animation-delay:.25s" data-i18n="hero.meta">Quick oder Pro · unabhängig · persönliches Matching</div>
+      <div id="heroResume" class="hero-resume"></div>
       <div id="heroStats" class="hero-stats anim-in" style="animation-delay:.3s"></div>
       </div>
-      <figure id="heroFeature" class="hero-feature anim-in" style="animation-delay:.2s" aria-hidden="true"></figure>
+      <figure id="heroFeature" class="hero-feature anim-in" style="animation-delay:.2s"></figure>
     </header>
+    <section id="homeNew" class="home-new"></section>
 
     <section id="modeSelect" class="hidden mode-select">
       <div class="badge" data-i18n="mode.badge">Wähle deinen Test</div>
@@ -101,13 +103,16 @@
         <select id="browseShape" class="browse-select"></select>
         <select id="browseBrand" class="browse-select"></select>
         <select id="browseLevel" class="browse-select"></select>
+        <select id="browseSeason" class="browse-select"></select>
+        <select id="browsePrice" class="browse-select"></select>
         <select id="browseSort" class="browse-select"></select>
       </div>
       <div id="browseCompareBar" class="hidden compare-bar"></div>
-      <div id="browseGrid"></div>
       <div id="browseCompareView"></div>
+      <div id="browseGrid"></div>
     </section>
   </main>
+  <dialog id="racketDialog" class="racket-dialog" aria-labelledby="racketDialogTitle"></dialog>
   <script src="app.js"></script>
   <script src="browse.js"></script>
   <script>

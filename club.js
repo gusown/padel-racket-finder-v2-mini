@@ -43,6 +43,11 @@ Object.assign(UI.de, {
   "shared.inRound": name => `${name || "Diese Person"} ist schon in deiner Runde.`,
   "shared.openRound": "Runde öffnen",
   "shared.ownResult": "Mein Ergebnis",
+  "shared.adopt": "Das ist mein Ergebnis",
+  "shared.adopted": "Übernommen. Du machst jetzt hier weiter.",
+  "reply.text": name => `Schick ${name ? `${name} ` : ""}dein Ergebnis zurück, dann steht ihr auch dort zusammen auf dem Court.`,
+  "reply.cta": "Zurückschicken",
+  "reply.dismiss": "Hinweis ausblenden",
   "save.add": "Merken",
   "save.remove": "Gemerkt",
   "save.added": "Gemerkt. Du findest ihn auf der Startseite.",
@@ -92,6 +97,7 @@ Object.assign(UI.de, {
   "round.full": "Auf dem Court ist nur Platz für vier.",
   "round.added": name => `${name} ist jetzt in deiner Runde`,
   "round.already": "Schon in deiner Runde",
+  "round.updated": name => `Ergebnis von ${name} aktualisiert`,
   "round.own": "Das ist dein eigener Link. Schick ihn deinen Mitspielern.",
   "round.paste": "Link von Mitspielern einfügen",
   "round.pasteBtn": "Hinzufügen",
@@ -111,6 +117,7 @@ Object.assign(UI.de, {
   "sheet.link": "Link teilen",
   "sheet.copy": "Link kopieren",
   "sheet.privacy": "Wer den Link öffnet, sieht dein ganzes Ergebnis. Darin stecken alle deine Antworten, auch zu Beschwerden und Budget. Das Bild enthält davon nichts.",
+  "sheet.device": "Neues Handy oder anderer Browser? Öffne dort deinen eigenen Link und mach mit deinem Ergebnis weiter.",
   "sheet.alt": name => `Vorschau: dein Match ${name}`,
   "sheet.failed": "Das Bild konnte nicht erstellt werden. Der Link funktioniert trotzdem.",
   "sheet.cardTitle": name => (name ? `Das Match von ${name}` : "Mein Padel-Match"),
@@ -175,6 +182,11 @@ Object.assign(UI.en, {
   "shared.inRound": name => `${name || "This player"} is already in your round.`,
   "shared.openRound": "Open round",
   "shared.ownResult": "My result",
+  "shared.adopt": "This is my result",
+  "shared.adopted": "Done. You can continue here now.",
+  "reply.text": name => `Send your result back${name ? ` to ${name}` : ""}, then you share the court over there too.`,
+  "reply.cta": "Send it back",
+  "reply.dismiss": "Hide this hint",
   "save.add": "Save",
   "save.remove": "Saved",
   "save.added": "Saved. You find it on the home page.",
@@ -224,6 +236,7 @@ Object.assign(UI.en, {
   "round.full": "There is only room for four on the court.",
   "round.added": name => `${name} is now in your round`,
   "round.already": "Already in your round",
+  "round.updated": name => `Updated the result of ${name}`,
   "round.own": "That is your own link. Send it to your friends.",
   "round.paste": "Paste a friend's link",
   "round.pasteBtn": "Add",
@@ -243,6 +256,7 @@ Object.assign(UI.en, {
   "sheet.link": "Share link",
   "sheet.copy": "Copy link",
   "sheet.privacy": "Anyone who opens the link sees your full result. It holds all your answers, including discomfort and budget. The picture contains none of that.",
+  "sheet.device": "New phone or another browser? Open your own link there and continue with your result.",
   "sheet.alt": name => `Preview: your match ${name}`,
   "sheet.failed": "The picture could not be created. The link still works.",
   "sheet.cardTitle": name => (name ? `${name}'s match` : "My padel match"),
@@ -467,15 +481,16 @@ function addToRound(player) {
   if (!clean) { showToast(t("round.pasteBad")); return false; }
   if (ownProfile && clean.c === encodeShortState(ownProfile.a, ownProfile.m, ownProfile.r)) { showToast(t("round.own")); return false; }
   const players = loadRound();
-  if (players.some(p => p.c === clean.c)) { showToast(t("round.already")); return true; }
-  // The same person with a new result replaces the old one
-  const same = clean.n ? players.findIndex(p => p.n === clean.n) : -1;
-  if (players.filter(p => p.on).length >= 3 && same < 0) clean.on = false;
-  if (same >= 0) players[same] = { ...clean, on: players[same].on };
-  else players.push(clean);
+  const known = players.findIndex(p => p.c === clean.c);
+  if (known >= 0 && players[known].t === clean.t) { showToast(t("round.already")); return true; }
+  // The same answers with new test notes, or the same name with a new result, replace the old entry
+  const same = known >= 0 ? known : clean.n ? players.findIndex(p => p.n === clean.n) : -1;
+  if (same >= 0) players[same] = { ...clean, n: clean.n || players[same].n, on: players[same].on };
+  else players.push({ ...clean, on: players.filter(p => p.on).length < 3 });
   saveRound(players);
   splitIndex = 0;
-  showToast(t("round.added")(playerName(clean, players.length - 1)));
+  const index = same >= 0 ? same : players.length - 1;
+  showToast(t(same >= 0 ? "round.updated" : "round.added")(playerName(players[index], index)));
   return true;
 }
 
@@ -609,7 +624,7 @@ function renderRound() {
       const player = sorted[i];
       const top = (side === 0) === (i === 0) ? 27 : 73;
       const style = `left:${side === 0 ? 27 : 73}%;top:${top}%`;
-      if (!player) return `<button type="button" class="spot is-free" style="${style}" onclick="openShareSheet()"><i>${STEP_ICON("M12 5v14M5 12h14")}</i><b>${t("round.free")}</b></button>`;
+      if (!player) return `<button type="button" class="spot is-free" style="${style}" onclick="openShareSheet(true)"><i>${STEP_ICON("M12 5v14M5 12h14")}</i><b>${t("round.free")}</b></button>`;
       return `<div class="spot${player.me ? " is-me" : ""}" style="${style}" data-player="${escapeAttr(player.key)}">
         <button type="button" data-racket="${escapeAttr(player.top.name)}" onclick="openRacket(this.dataset.racket)" aria-label="${escapeAttr(player.name)}: ${escapeAttr(player.top.name)}">${racketImageBlock(player.top)}</button>
         <b>${escapeAttr(player.name)}</b><small>${sorted.length > 1 ? t(i === 0 ? "round.left" : "round.right") : player.level}</small></div>`;
@@ -634,7 +649,7 @@ function renderRound() {
         <span class="round-tools">${saved.length > 3 ? `<button type="button" class="chip" aria-pressed="${player.on}" onclick="changePlayer(${i}, 'toggle')">${t("round.plays")}</button>` : ""}<button type="button" class="link-btn" onclick="openPlayer(${i})">${t("round.view")}</button><button type="button" class="round-remove" aria-label="${t("round.remove")(name)}" onclick="changePlayer(${i}, 'remove')">${STEP_ICON("M6 6l12 12M18 6L6 18")}</button></span></li>`;
     }).join("")}</ul>` : ""}
     <div class="round-actions">
-      <button type="button" class="primary" onclick="openShareSheet()">${t("round.invite")}</button>
+      <button type="button" class="primary" onclick="openShareSheet(true)">${t("round.invite")}</button>
       <form onsubmit="addPastedPlayer(event)"><input type="text" id="roundPaste" class="text-input" placeholder="${t("round.paste")}" aria-label="${t("round.paste")}" autocomplete="off"><button type="submit" class="secondary">${t("round.pasteBtn")}</button></form>
     </div>`;
 
@@ -659,16 +674,43 @@ function openPlayer(index) {
 
 function buildSharedBanner() {
   const { n: name, c: code } = sharedPlayer;
-  const known = loadRound().some(player => player.c === code);
+  const known = loadRound().some(player => player.c === code && player.t === sharedPlayer.t);
   const safe = escapeAttr(name);
-  if (!ownProfile) return `<div class="shared-banner"><p>${t("shared.newText")}</p><button type="button" class="primary" onclick="testAfterShared()">${t("shared.newCta")}</button></div>`;
+  if (!ownProfile) return `<div class="shared-banner"><p>${t("shared.newText")}</p><button type="button" class="primary" onclick="testAfterShared()">${t("shared.newCta")}</button>
+    <button type="button" class="secondary" onclick="adoptShared()">${t("shared.adopt")}</button></div>`;
   return `<div class="shared-banner"><p>${t(known ? "shared.inRound" : "shared.addText")(safe)}</p>
     <button type="button" class="primary" onclick="joinRound()">${t(known ? "shared.openRound" : "shared.addCta")}</button>
     <button type="button" class="secondary" onclick="leaveShared('match')">${t("shared.ownResult")}</button></div>`;
 }
 
+// The own link opened on another device: continue there with the same answers and notes
+function adoptShared() {
+  ownProfile = { m: testMode, a: { ...answers }, r: { ...refineWeights }, top: lastResults.topThree[0].name };
+  safeSet(LAST_KEY, JSON.stringify(ownProfile));
+  if (sharedPlayer.n && !ownName()) safeSet(NAME_KEY, sharedPlayer.n);
+  decodeTests(sharedPlayer.t).forEach(test => updateListEntry(test.name, { v: test.v, g: test.tags }));
+  leaveShared("match");
+  showToast(t("shared.adopted"));
+}
+
+// After a friend's link was opened the friend still needs the own one, so the result page reminds of it once
+const REPLY_KEY = "padelFinderReply";
+
+function buildReplyBanner() {
+  const name = safeGet(REPLY_KEY);
+  if (isSharedView || name === null) return "";
+  return `<div class="shared-banner" id="replyBanner"><p>${t("reply.text")(escapeAttr(cleanName(name)))}</p>
+    <button type="button" class="secondary" onclick="openShareSheet(true)">${t("reply.cta")}</button>
+    <button type="button" class="round-remove" onclick="replyDone()" aria-label="${t("reply.dismiss")}">${STEP_ICON("M6 6l12 12M18 6L6 18")}</button></div>`;
+}
+
+function replyDone() {
+  safeRemove(REPLY_KEY);
+  if (getElement("replyBanner")) getElement("replyBanner").remove();
+}
+
 function testAfterShared() {
-  addToRound(sharedPlayer);
+  if (addToRound(sharedPlayer)) safeSet(REPLY_KEY, sharedPlayer.n);
   isSharedView = false;
   playerTests = ownTests();
   history.pushState({ screen: "mode" }, "", location.pathname + location.search);
@@ -677,7 +719,11 @@ function testAfterShared() {
 }
 
 function joinRound() {
-  if (loadRound().some(player => player.c === sharedPlayer.c) || addToRound(sharedPlayer)) leaveShared("game");
+  if (loadRound().some(player => player.c === sharedPlayer.c && player.t === sharedPlayer.t)) leaveShared("game");
+  else if (addToRound(sharedPlayer)) {
+    safeSet(REPLY_KEY, sharedPlayer.n);
+    leaveShared("game");
+  }
 }
 
 function leaveShared(tab) {
@@ -689,10 +735,13 @@ function leaveShared(tab) {
 
 let shareImage = null; // { blob, url }
 
-function openShareSheet() {
+// linkFirst: for the round, where friends need the link and not the picture
+function openShareSheet(linkFirst) {
   if (!lastResults) return;
   const dialog = getElement("racketDialog");
   const top = lastResults.topThree[0];
+  const imageButton = `<button type="button" class="${linkFirst ? "secondary" : "primary"}" id="shareImageBtn" onclick="shareCard()" disabled>${t(canShareFiles() ? "sheet.image" : "sheet.download")}</button>`;
+  const linkButton = `<button type="button" class="${linkFirst ? "primary" : "secondary"}" onclick="shareLink()">${t(navigator.share ? "sheet.link" : "sheet.copy")}</button>`;
   dialog.innerHTML = `<button type="button" class="dialog-close" onclick="closeRacket()" aria-label="${t("detail.close")}">${STEP_ICON("M6 6l12 12M18 6L6 18")}</button>
     <div class="share-sheet">
       <div class="share-preview"><img id="shareImg" alt="${escapeAttr(t("sheet.alt")(top.name))}" hidden></div>
@@ -701,10 +750,10 @@ function openShareSheet() {
         <p class="hint">${t("sheet.desc")}</p>
         ${isSharedView ? "" : `<label class="share-name"><span>${t("sheet.name")}</span><input type="text" id="shareName" class="text-input" maxlength="16" autocomplete="given-name" value="${escapeAttr(ownName())}"></label>`}
         <div class="share-buttons">
-          <button type="button" class="primary" id="shareImageBtn" onclick="shareCard()" disabled>${t(canShareFiles() ? "sheet.image" : "sheet.download")}</button>
-          <button type="button" class="secondary" onclick="shareLink()">${t(navigator.share ? "sheet.link" : "sheet.copy")}</button>
+          ${linkFirst ? linkButton + imageButton : imageButton + linkButton}
         </div>
         <p class="share-privacy">${t("sheet.privacy")}</p>
+        ${isSharedView ? "" : `<p class="share-privacy">${t("sheet.device")}</p>`}
       </div>
     </div>`;
   if (!dialog.open) {
@@ -779,7 +828,7 @@ function drawShareCard({ name, top, type, photo }) {
   c.fillRect(0, 0, 1080, 1350);
 
   // Tile with court lines
-  const tile = [56, 56, 968, 812];
+  const tile = [56, 56, 968, 776];
   c.save();
   c.beginPath();
   c.roundRect(...tile, 40);
@@ -791,15 +840,15 @@ function drawShareCard({ name, top, type, photo }) {
   c.fillRect(...tile);
   c.strokeStyle = "rgba(20, 23, 10, 0.09)";
   c.lineWidth = 4;
-  c.strokeRect(112, 112, 856, 700);
+  c.strokeRect(112, 112, 856, 664);
   c.beginPath();
-  [[240, 112, 240, 812], [840, 112, 840, 812], [540, 112, 540, 812], [240, 462, 840, 462]].forEach(([x1, y1, x2, y2]) => { c.moveTo(x1, y1); c.lineTo(x2, y2); });
+  [[240, 112, 240, 776], [840, 112, 840, 776], [540, 112, 540, 776], [240, 444, 840, 444]].forEach(([x1, y1, x2, y2]) => { c.moveTo(x1, y1); c.lineTo(x2, y2); });
   c.stroke();
   if (photo) {
-    const scale = Math.min(900 / photo.width, 772 / photo.height);
+    const scale = Math.min(900 / photo.width, 736 / photo.height);
     const [w, h] = [photo.width * scale, photo.height * scale];
     c.globalCompositeOperation = "multiply";
-    c.drawImage(photo, 540 - w / 2, 462 - h / 2, w, h);
+    c.drawImage(photo, 540 - w / 2, 444 - h / 2, w, h);
   }
   c.restore();
 
@@ -826,7 +875,7 @@ function drawShareCard({ name, top, type, photo }) {
   c.textAlign = "left";
   c.fillStyle = "#a1a1a6";
   c.font = sans(400, 36);
-  c.fillText(t("sheet.cardTitle")(name), 56, 946);
+  c.fillText(t("sheet.cardTitle")(name), 56, 910);
   c.fillStyle = "#ededed";
   if ("letterSpacing" in c) c.letterSpacing = "-2px";
   let size = 84, lines;
@@ -839,27 +888,26 @@ function drawShareCard({ name, top, type, photo }) {
       return all;
     }, [""]);
   } while (lines.length > 2 && size > 48);
-  lines.forEach((line, i) => c.fillText(line, 56, 946 + (size + 10) * (i + 1)));
+  lines.forEach((line, i) => c.fillText(line, 56, 910 + (size + 10) * (i + 1)));
   if ("letterSpacing" in c) c.letterSpacing = "0px";
-  const below = 946 + (size + 10) * lines.length + 62;
+  const below = 910 + (size + 10) * lines.length + 62;
   c.fillStyle = "#a1a1a6";
   c.font = sans(400, 34);
   c.fillText(`${type} · ${t("shape." + top.form)} · ${formatNumber(top.weight)} g`, 56, below);
 
   // Foot
   c.fillStyle = "rgba(237, 237, 237, 0.12)";
-  c.fillRect(56, 1226, 968, 2);
+  c.fillRect(56, 1184, 968, 2);
   c.fillStyle = "#d7f229";
   c.beginPath();
-  c.arc(66, 1283, 10, 0, 7);
+  c.arc(66, 1231, 10, 0, 7);
   c.fill();
   c.fillStyle = "#ededed";
   c.font = sans(500, 34);
-  c.fillText(t("sheet.cardQuestion"), 92, 1295);
+  c.fillText(t("sheet.cardQuestion"), 92, 1243);
   c.fillStyle = "#a1a1a6";
-  c.textAlign = "right";
-  c.font = '400 22px "Geist Mono", monospace';
-  c.fillText("gusown.github.io/padel-racket-finder-v2-mini", 1024, 1291);
+  c.font = '400 31px "Geist Mono", monospace';
+  c.fillText("gusown.github.io/padel-racket-finder-v2-mini", 56, 1292);
   return canvas;
 }
 
@@ -886,12 +934,14 @@ async function shareLink() {
   if (navigator.share) {
     try {
       await navigator.share({ title: t("share.native"), text: t("sheet.text")(top.name, top.score), url: buildShareUrl() });
+      if (!isSharedView) replyDone();
       return;
     } catch (e) {
       if (e && e.name === "AbortError") return;
     }
   }
   const copied = await copyToClipboard(buildShareUrl());
+  if (copied && !isSharedView) replyDone();
   showToast(copied ? t("share.copiedLink") : t("share.copyFailed"));
 }
 

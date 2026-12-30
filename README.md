@@ -23,12 +23,12 @@ Ein persönlicher Finder für den passenden Padel-Schläger — mit echten Model
 - **Top 3 Empfehlungen** mit großem Produktbild, Stat-Vergleich und nachvollziehbarer Begründung — dazu Tipps: ein günstigeres Modell, eins knapp über dem Budget oder das fast gleiche Vorjahresmodell
 - **Detailansicht für jeden Schläger:** Bild, technische Daten, Testwerte, Preis, dein persönlicher Score und ähnliche Modelle
 - **Nichts geht verloren:** Ein angefangener Test lässt sich später fortsetzen, dein letztes Ergebnis bleibt auf dem Gerät gespeichert
-- **Ergebnis teilen:** Als Bild für WhatsApp und Instagram, auf Wunsch mit deinem Namen, oder als kurzer Link, der dein Ergebnis 1:1 öffnet
+- **Ergebnis teilen:** Als Bild für WhatsApp und Instagram, auf Wunsch mit deinem Namen, oder als kurzer Link, der dein Ergebnis 1:1 öffnet. Öffnest du deinen eigenen Link auf einem anderen Gerät, machst du dort mit deinem Ergebnis weiter
 - **Vier Bereiche statt einer langen Seite:** Match, Warum, Testen und Runde, auf dem Handy als Leiste am unteren Rand
 - **Alle Schläger auf einem Court:** Jeder Punkt ist ein Modell, sortiert nach Kontrolle, Power und Fehlertoleranz. Nach dem Test leuchten die Schläger umso heller, je besser sie zu dir passen
 - **Testtagebuch:** Notiere nach dem Probespielen, ob ein Schläger passt und was gestört hat. Die Empfehlung rechnet das sofort ein
 - **Merkliste:** Schläger merken und auf der Startseite sehen, ob sich der Preis in den Daten seitdem geändert hat
-- **Deine Runde:** Freunde schicken dir ihren Ergebnis-Link und stehen dann mit auf dem Court. Bei vier Leuten gibt es faire Teams und einen Vorschlag, wer links und wer rechts spielt
+- **Deine Runde:** Freunde schicken dir ihren Ergebnis-Link und stehen dann mit auf dem Court. Wer über deinen Link kommt und den Test macht, wird ans Zurückschicken erinnert. Bei vier Leuten gibt es faire Teams und einen Vorschlag, wer links und wer rechts spielt
 - **Startseite für Wiederkehrer:** Dein Top-Match, deine Schläger und Hinweise auf neue Modelle seit dem letzten Besuch
 - **Doppel-Check:** Sitzt dein:e Partner:in neben dir, reichen 11 kurze Fragen für ein gemeinsames Team-Profil und den passenden Schläger für beide
 - **Schläger vergleichen** direkt als Button auf der Startseite und der Ergebnisseite (mit deinem persönlichen Score)

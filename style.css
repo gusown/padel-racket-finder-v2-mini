@@ -4126,7 +4126,7 @@ body:has(.racket-dialog[open]) {
   margin-top: 16px;
 }
 
-.primary:disabled {
+.share-buttons .secondary:disabled {
   opacity: 0.45;
   cursor: default;
 }
@@ -4295,5 +4295,18 @@ body:has(.racket-dialog[open]) {
   .shared-banner .primary,
   .shared-banner .secondary {
     flex: 1 1 100%;
+  }
+
+  #replyBanner p {
+    flex-basis: 0;
+  }
+
+  #replyBanner .round-remove {
+    order: -1;
+    margin-left: auto;
+  }
+
+  #replyBanner p {
+    order: -2;
   }
 }
